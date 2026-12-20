@@ -1,0 +1,15 @@
+{
+  "name": "sculptural-3d-blob-web-effect",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --outfile=effect.bundle.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}
