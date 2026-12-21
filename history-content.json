@@ -63,6 +63,15 @@
     "1"
   ],
   [
+    "-1200",
+    "Shang ritual specialists consult ancestors through oracle-bone divination",
+    "East Asia",
+    "milestone",
+    "Inscriptions from late Shang China record ritual divination concerning ancestors, kingship and worldly affairs. They offer archaeological evidence of enduring bonds between living communities and deceased ancestors, not independent evidence that communication occurred.",
+    "https://resources.metmuseum.org/resources/metpublications/pdf/The_Arts_of_Ancient_China_The_Metropolitan_Museum_of_Art_Bulletin_v_32_no_2_1973_1974.pdf#page=7",
+    "223"
+  ],
+  [
     "-1000",
     "Ancient Iranian religion develops beliefs about judgment after death",
     "Philosophy",
@@ -288,15 +297,6 @@
     "175"
   ],
   [
-    "0050",
-    "Nāgārjuna challenges the idea of an independent self",
-    "South Asia",
-    "milestone",
-    "Nāgārjuna's Madhyamaka philosophy developed an account of emptiness and dependent existence, questioning the idea of independently existing things, including a fixed self. Scholars differ on his precise dates; this is an approximate placement.",
-    "https://plato.stanford.edu/entries/twotruths-india/",
-    "68"
-  ],
-  [
     "0055",
     "Paul articulates bodily resurrection in First Corinthians",
     "Mediterranean",
@@ -324,6 +324,15 @@
     "178"
   ],
   [
+    "0200",
+    "Nāgārjuna develops a critique of an independent self",
+    "South Asia",
+    "milestone",
+    "Nāgārjuna’s Madhyamaka philosophy examines emptiness and dependent existence, questioning the independent existence of things and selves. The philosopher lived approximately 150–250 CE; the timeline uses a midpoint, not a known publication date.",
+    "https://plato.stanford.edu/archives/fall2024/entries/nagarjuna/",
+    "68"
+  ],
+  [
     "0250",
     "Plotinus develops a hierarchy of soul and intellect",
     "Mediterranean",
@@ -331,6 +340,15 @@
     "Plotinus explored the relations of embodied life, soul and intellect within a broader metaphysical account. His ideas shaped later philosophical and religious discussions about inward awareness and the relation of mind to the body.",
     "https://plato.stanford.edu/entries/plotinus/",
     "69"
+  ],
+  [
+    "0320",
+    "Ge Hong systematizes Daoist paths to longevity and immortality",
+    "East Asia",
+    "milestone",
+    "The physician and Daoist scholar Ge Hong described practices and ideas aimed at prolonging life and achieving transcendence. His work illustrates the historical intersection of medicine, transformation, and spiritual aspirations; it is not evidence that immortality was achieved.",
+    "https://plato.stanford.edu/entries/chinese-phil-medicine/",
+    "224"
   ],
   [
     "0400",
@@ -423,6 +441,24 @@
     "78"
   ],
   [
+    "1220",
+    "Ibn Arabi describes imagination as a bridge between levels of reality",
+    "Islamic philosophy",
+    "milestone",
+    "The Sufi thinker develops an account of imagination, divine manifestation and human knowing. His teachings frame experiential knowledge as central to spiritual understanding; the date represents his mature intellectual period.",
+    "https://plato.stanford.edu/entries/ibn-arabi/",
+    "225"
+  ],
+  [
+    "1260",
+    "Rumi explores the transformation of self in Sufi mystical poetry",
+    "Islamic philosophy",
+    "milestone",
+    "Rumi’s writings explore fana and baqa, the dissolution of ego-centered identity and abiding in God. This is a historically influential account of mystical transformation, not a neurological experiment.",
+    "https://www.jstage.jst.go.jp/article/jorient1962/20/1/20_1_79/_pdf#page=17",
+    "226"
+  ],
+  [
     "1270",
     "Aquinas develops an account of embodied soul and intellect",
     "Philosophy",
@@ -430,6 +466,15 @@
     "Aquinas drew on Aristotle to examine the unity of the living person, how perception and intellectual thought relate, and which capacities belong to the embodied person. His work became a major reference point in later mind-body debates.",
     "https://plato.stanford.edu/archives/win2022/entries/aquinas/",
     "79"
+  ],
+  [
+    "1290",
+    "Kabbalistic traditions develop accounts of the soul and reincarnation",
+    "Mediterranean",
+    "milestone",
+    "Medieval Jewish mystical communities elaborated the journey and possible transmigration of souls, diverging from some other Jewish interpretations of death and resurrection. The date signifies the late medieval development, not the origin of all Jewish mystical traditions.",
+    "https://www.saet.ac.uk/Judaism/DeathandAfterlife",
+    "227"
   ],
   [
     "1350",
@@ -457,6 +502,15 @@
     "Wang Yangming developed a different Neo-Confucian approach emphasizing the mind and the relationship of knowing to moral action, challenging contemporaneous debates about the nature of self-cultivation.",
     "https://plato.stanford.edu/entries/ethics-chinese/",
     "81"
+  ],
+  [
+    "1577",
+    "Teresa of Ávila writes The Interior Castle",
+    "Philosophy",
+    "milestone",
+    "Teresa maps contemplative experience as an inward journey through stages of spiritual development and union with God. Her work is a major Christian account of subjective mystical experience.",
+    "https://www.ebsco.com/research-starters/literature-and-writing/interior-castle-saint-teresa-avila/",
+    "228"
   ],
   [
     "1630",
@@ -567,6 +621,24 @@
     "222"
   ],
   [
+    "1846-10-16",
+    "Morton publicly demonstrates surgical ether anesthesia",
+    "Science",
+    "milestone",
+    "At Massachusetts General Hospital, a public surgical demonstration showed how a substance could suppress awareness and pain sufficiently for surgery. Anesthesia later became a powerful experimental and clinical tool for studying states of consciousness.",
+    "https://www.massgeneral.org/anesthesia/about/crnas",
+    "229"
+  ],
+  [
+    "1848",
+    "Phineas Gage’s brain injury advances study of personality and the brain",
+    "Science",
+    "milestone",
+    "Gage survived a penetrating frontal brain injury, and later reports described changes in his behavior. His case helped motivate investigation of how specific brain regions contribute to personality; dramatic popular retellings can overstate the historical evidence.",
+    "https://ubneuro-ccohan.webapps.buffalo.edu/readings/PhineasGage.pdf#page=2",
+    "230"
+  ],
+  [
     "1848-03-31",
     "The Fox sisters’ alleged spirit raps ignite modern Spiritualism",
     "Survival research",
@@ -619,6 +691,15 @@
     "Kardec systematized his movement’s account of mediumship, alleged spirit manifestations and how practitioners might evaluate communications. This was a doctrinal and methodological contribution to Spiritism, not scientific validation of mediumship.",
     "https://cei-spiritistcouncil.com/wp-content/uploads/2020/03/The-Spirits-Book.pdf#page=21",
     "186"
+  ],
+  [
+    "1861",
+    "Paul Broca connects impaired language with a specific brain region",
+    "Science",
+    "milestone",
+    "Broca’s clinical and anatomical investigations related speech production deficits to brain injury, advancing the idea that specific brain regions support particular aspects of cognition. The work became important to the later search for neural correlates of conscious functions.",
+    "https://pubmed.ncbi.nlm.nih.gov/6399215/",
+    "303"
   ],
   [
     "1864",
@@ -711,6 +792,15 @@
     "192"
   ],
   [
+    "1885",
+    "William James begins investigating medium Leonora Piper",
+    "Survival research",
+    "milestone",
+    "James investigated Piper’s reported knowledge of deceased persons and other information through trance sittings. He considered whether ordinary or unusual information acquisition could account for the reports; the cases did not uniquely establish survival after death.",
+    "https://psi-encyclopedia.spr.ac.uk/articles/leonora-piper/",
+    "231"
+  ],
+  [
     "1886",
     "Psychical researchers publish over 700 reports in Phantasms of the Living",
     "Survival research",
@@ -765,6 +855,24 @@
     "94"
   ],
   [
+    "1900",
+    "Sigmund Freud publishes The Interpretation of Dreams",
+    "Psychology",
+    "milestone",
+    "Freud interpreted dreams as expressions of unconscious mental processes and personal meaning. His psychoanalytic framework influenced research and culture, although its specific interpretive mechanisms were not established by controlled experiments. The volume carries a 1900 publication date, with copies appearing in late 1899.",
+    "https://www.freud.org.uk/schools/resources/the-interpretation-of-dreams/",
+    "232"
+  ],
+  [
+    "1902",
+    "William James publishes The Varieties of Religious Experience",
+    "Psychology",
+    "milestone",
+    "James examines mystical states, conversion, religious experiences and their effects on people’s lives. The lectures brought first-person spiritual reports into psychological and philosophical inquiry without requiring agreement on their metaphysical origins.",
+    "https://giffordarchives.org/lectures/varieties-religious-experience",
+    "233"
+  ],
+  [
     "1903",
     "Myers's work proposes a subliminal self",
     "Survival research",
@@ -774,6 +882,24 @@
     "95"
   ],
   [
+    "1903",
+    "SPR investigators begin comparing the cross-correspondences",
+    "Survival research",
+    "milestone",
+    "After Frederic Myers’ death in 1901, investigators compared fragments of automatic writing produced by several mediums, seeking links that might be difficult to explain independently. The early twentieth-century series raised questions about chance, interpretation and information leakage.",
+    "https://open-data.spr.ac.uk/articles/cross-correspondences/",
+    "234"
+  ],
+  [
+    "1909",
+    "William James develops a psychical account of the constitution of reality",
+    "Philosophy",
+    "milestone",
+    "James explored neutral monism and panpsychist ideas, considering whether mind and matter could emerge from more fundamental experience-like constituents. This was a philosophical proposal rather than an experimental demonstration of a universal mind.",
+    "https://plato.stanford.edu/entries/panpsychism/",
+    "235"
+  ],
+  [
     "1913",
     "Van Eeden introduces the term lucid dreaming",
     "Sleep & dreams",
@@ -781,6 +907,24 @@
     "Frederik van Eeden described experiences of dreams in which the dreamer knows they are dreaming. Decades later, researchers would test dream awareness using deliberate signals during REM sleep.",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6451677/",
     "96"
+  ],
+  [
+    "1913",
+    "John B. Watson promotes behaviorism as an experimental psychology",
+    "Psychology",
+    "milestone",
+    "Watson’s program emphasized publicly observable behavior over introspection. For decades behaviorist approaches changed the scientific place of subjective consciousness, before cognitive psychology reintroduced internal mental processes as investigable phenomena.",
+    "https://plato.stanford.edu/entries/behaviorism/",
+    "236"
+  ],
+  [
+    "1916",
+    "Oliver Lodge publishes Raymond, or Life and Death",
+    "Survival research",
+    "milestone",
+    "The physicist described mediumship sittings he interpreted as communications from his deceased son Raymond. The book brought survival claims into public debate during World War I; personal reports and interpretive correspondences are not proof of the communicator’s identity.",
+    "https://wellcomecollection.org/works/ru4uta3b",
+    "237"
   ],
   [
     "1924",
@@ -817,6 +961,15 @@
     "Le Roy introduced the noosphere in lectures at the Collège de France, building on discussions with Teilhard and the work of Vladimir Vernadsky. The concept describes human thought and collective activity as an emerging planetary layer; its formulations differed among the thinkers.",
     "https://www.zfl-berlin.org/files/zfl/downloads/publikationen/forum_begriffsgeschichte/ZfL_FIB_3_2014_2_Nordblad.pdf#page=5",
     "198"
+  ],
+  [
+    "1929",
+    "Alfred North Whitehead develops an experience-centered process philosophy",
+    "Philosophy",
+    "milestone",
+    "In Process and Reality, Whitehead understands reality through processes or events with experiential aspects. This became a major form of process philosophy and a precursor to contemporary panexperiential approaches.",
+    "https://plato.stanford.edu/entries/whitehead/",
+    "238"
   ],
   [
     "1930",
@@ -864,6 +1017,15 @@
     "202"
   ],
   [
+    "1943",
+    "Albert Hofmann discovers the psychoactive effects of LSD",
+    "Psychology",
+    "milestone",
+    "Hofmann’s discovery provided researchers with a new way to investigate alterations in perception, feeling and the experience of self. It initiated a period of scientific and cultural interest in psychedelic states.",
+    "https://escholarship.org/content/qt0vj0f6nx/qt0vj0f6nx_noSplash_45e3332d1ca0cffb2704440957c9d6d1.pdf#page=2",
+    "239"
+  ],
+  [
     "1949",
     "Moruzzi and Magoun link brainstem activity to arousal",
     "Science",
@@ -871,6 +1033,24 @@
     "Moruzzi and Magoun investigated the brainstem systems associated with arousal and EEG activation, helping clarify physiological mechanisms of wakefulness and altered consciousness.",
     "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.00050/full",
     "98"
+  ],
+  [
+    "1949",
+    "Gilbert Ryle challenges Cartesian mind-body dualism",
+    "Philosophy",
+    "milestone",
+    "In The Concept of Mind, Ryle criticized the idea of the mind as an inner entity separate from bodily activity and analyzed the conceptual use of mental terms. This provided a major alternative to substance dualism.",
+    "https://plato.stanford.edu/entries/ryle/",
+    "240"
+  ],
+  [
+    "1951",
+    "Mircea Eliade publishes a comparative study of shamanic ecstasy",
+    "Philosophy",
+    "milestone",
+    "Eliade compared traditions involving trance, spirit journeys and ritual specialists. His sweeping comparative framework became influential but is also debated because culturally distinct practices cannot be reduced to one universal tradition.",
+    "https://www.ncbi.nlm.nih.gov/nlmcatalog/394294",
+    "241"
   ],
   [
     "1952",
@@ -889,6 +1069,15 @@
     "Eugene Aserinsky and Nathaniel Kleitman published observations of regularly recurring rapid eye movements during sleep. Their findings created a physiological basis for subsequent laboratory research on dreaming.",
     "https://pubmed.ncbi.nlm.nih.gov/13089671/",
     "99"
+  ],
+  [
+    "1954",
+    "Aldous Huxley publishes The Doors of Perception",
+    "Psychology",
+    "milestone",
+    "Huxley describes altered perception and self-experience and proposes that normal consciousness may restrict the wider range of experience. His account influenced public thinking and later hypotheses about altered states, but is not a controlled study.",
+    "https://escholarship.org/content/qt0vj0f6nx/qt0vj0f6nx_noSplash_45e3332d1ca0cffb2704440957c9d6d1.pdf#page=2",
+    "242"
   ],
   [
     "1955",
@@ -918,6 +1107,15 @@
     "17"
   ],
   [
+    "1959",
+    "Friedrich Jürgenson reports purported voices in audio recordings",
+    "Survival research",
+    "milestone",
+    "Jürgenson’s reports helped popularize electronic voice phenomena, which some interpreted as communication with the deceased. No controlled verification established the source; noise, artifacts and perceptual interpretation remain ordinary alternatives.",
+    "https://scholarsbank.uoregon.edu/server/api/core/bitstreams/f3af1134-aa7a-4221-9d7c-ded509c8eac9/content#page=14",
+    "243"
+  ],
+  [
     "1960-07-09",
     "Kouwenhoven, Jude and Knickerbocker publish modern closed-chest CPR",
     "Science",
@@ -945,6 +1143,33 @@
     "100"
   ],
   [
+    "1962",
+    "Walter Pahnke investigates psychedelic mystical experiences in the Good Friday Experiment",
+    "Psychology",
+    "milestone",
+    "A small controlled study of theology students compared psilocybin and placebo during a religious service. Subsequent follow-up reported enduring meaning for some participants, but blinding and sample limitations constrain conclusions.",
+    "https://www.atpweb.org/jtparchive/trps-23-91-01-001.pdf#page=1",
+    "244"
+  ],
+  [
+    "1962",
+    "Robert Ettinger proposes preserving bodies for possible future revival",
+    "Science",
+    "milestone",
+    "Ettinger’s cryonics proposal argued that future medicine might repair damage after low-temperature preservation. This was a speculative technological proposal, not a demonstrated way of restoring a deceased individual or their consciousness.",
+    "https://cryonics.org/about-cryonics/",
+    "245"
+  ],
+  [
+    "1966",
+    "Ian Stevenson publishes Twenty Cases Suggestive of Reincarnation",
+    "Survival research",
+    "milestone",
+    "Stevenson documented children’s spontaneous reports of previous lives and compared some claims with biographical records. This case-based approach influenced international research; chance, transmission of information and selection effects limit causal inference.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/publications/books-by-dops-faculty/study-of-reincarnation/twenty-cases-suggestive-of-reincarnation",
+    "246"
+  ],
+  [
     "1967",
     "Ian Stevenson founds UVA Division of Perceptual Studies",
     "Survival research",
@@ -952,6 +1177,33 @@
     "Psychiatrist Ian Stevenson left the chair of psychiatry at the University of Virginia to lead a dedicated medical-school research division. Its investigations include unusual experiences, reports of past-life memories and the possible continuation of consciousness after bodily death. Its founding established an institutional home for a question that remained controversial.",
     "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are",
     "22"
+  ],
+  [
+    "1967",
+    "James Bedford becomes the first person placed into long-term cryonics preservation",
+    "Science",
+    "milestone",
+    "Bedford’s preservation turned Ettinger’s proposal into an actual preservation attempt. No cryonically preserved deceased human has been revived; the event records a technological aspiration rather than a successful restoration.",
+    "https://www.alcor.org/about/",
+    "247"
+  ],
+  [
+    "1968",
+    "Charles Tart publishes a laboratory investigation of reported out-of-body experience",
+    "Survival research",
+    "milestone",
+    "Tart monitored a selected participant’s sleep and used a concealed target to investigate whether unusual information could be reported during an apparent OBE. The single-case design and possible ordinary information access prevent a conclusive interpretation.",
+    "https://digital.library.unt.edu/ark%3A/67531/metadc1051977/m2/1/high_res_d/vol4-no1-21.pdf#page=11",
+    "248"
+  ],
+  [
+    "1968-08-05",
+    "Harvard committee proposes neurological criteria for determining death",
+    "Science",
+    "milestone",
+    "The Harvard report proposed criteria for irreversible coma in the context of advances in ventilation and transplantation. It marks a clinical redefinition of death determination rather than a finding about an afterlife.",
+    "https://pubmed.ncbi.nlm.nih.gov/6376839/",
+    "249"
   ],
   [
     "1969",
@@ -972,6 +1224,51 @@
     "207"
   ],
   [
+    "1969",
+    "Elisabeth Kübler-Ross publishes On Death and Dying",
+    "Bereavement & ADC",
+    "milestone",
+    "Kübler-Ross listened to seriously ill patients and described experiences and attitudes surrounding impending death. Her work helped change clinical conversations about dying and grief; her stages should not be treated as a universal, fixed sequence.",
+    "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_elisabeth_kubler_ross.html",
+    "250"
+  ],
+  [
+    "1970-03",
+    "Maimonides researchers publish EEG-monitored dream telepathy experiments",
+    "Survival research",
+    "milestone",
+    "Montague Ullman and Stanley Krippner published three studies using random art targets and blinded comparisons with recorded dream reports. They reported significant correspondence; independent replication and controls are necessary to establish whether any anomalous information transfer occurred.",
+    "https://psychiatryonline.org/doi/10.1176/ajp.126.9.1282",
+    "304"
+  ],
+  [
+    "1971",
+    "Robert Monroe publishes Journeys Out of the Body",
+    "Survival research",
+    "milestone",
+    "Monroe describes first-person experiences of apparent separation from his physical body. His account helped popularize deliberate exploration of altered states, but subjective reports alone cannot establish that awareness traveled outside the body.",
+    "https://www.monroeinstitute.org/blogs/blog/out-of-body-myths-legends-facts",
+    "251"
+  ],
+  [
+    "1971",
+    "Robert Monroe establishes the Monroe Institute",
+    "Survival research",
+    "milestone",
+    "The institute developed sound-based and guided practices for exploring altered states and reported OBEs. Its establishment provided an institutional setting for experiential investigation; the practices do not prove literal separation of mind and body.",
+    "https://www.monroeinstitute.org/pages/our-purpose",
+    "252"
+  ],
+  [
+    "1971",
+    "Konstantin Raudive publishes research claims about electronic voices in English",
+    "Survival research",
+    "milestone",
+    "Raudive’s Breakthrough popularized recordings interpreted as disembodied voices. The reports stimulated later instrumental transcommunication experiments, without establishing that any voices originated with deceased people.",
+    "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/raudive-voices",
+    "253"
+  ],
+  [
     "1971-10-02",
     "Rees finds nearly half of widowed people report encounters",
     "Bereavement & ADC",
@@ -988,6 +1285,15 @@
     "Declassified CIA records trace a sequence of government-sponsored projects investigating whether people could describe distant or hidden targets without ordinary sensory access. The projects used several names, including SCANATE, GRILL FLAME, CENTER LANE, SUN STREAK and STAR GATE. The existence of the research is documented; effectiveness is disputed.",
     "https://www.cia.gov/readingroom/docs/DOC_0005284227.pdf#page=2",
     "208"
+  ],
+  [
+    "1972-04-01",
+    "Jennett and Plum define the persistent vegetative state",
+    "Science",
+    "milestone",
+    "The clinicians distinguished a condition of wakefulness without observable evidence of awareness from coma. Later studies of covert cognition challenged assumptions derived solely from behavior.",
+    "https://pubmed.ncbi.nlm.nih.gov/4111204/",
+    "254"
   ],
   [
     "1973",
@@ -1008,6 +1314,15 @@
     "102"
   ],
   [
+    "1974",
+    "Charles Honorton and colleagues introduce Ganzfeld protocols to ESP research",
+    "Survival research",
+    "milestone",
+    "Researchers developed free-response experiments using uniform sensory stimulation to reduce distraction and compare reported imagery with randomly selected targets. These methods became central to debates about anomalous information transfer and experimental controls.",
+    "https://psi-encyclopedia.spr.ac.uk/articles/experimental-parapsychology/",
+    "305"
+  ],
+  [
     "1974-10-18",
     "Targ and Puthoff publish sensory-shielded experiments in Nature",
     "Survival research",
@@ -1015,6 +1330,15 @@
     "Researchers at Stanford Research Institute reported tests of allegedly anomalous information transfer under sensory shielding. Publication helped bring the subject into a prominent scientific journal; subsequent assessments disputed whether the results established a reliable phenomenon.",
     "https://pubmed.ncbi.nlm.nih.gov/4423858/",
     "210"
+  ],
+  [
+    "1974-12",
+    "Weiskrantz documents visual discrimination without reported visual awareness",
+    "Science",
+    "milestone",
+    "Investigators showed that visual discrimination could occur in an affected visual field even when the participant did not report seeing stimuli. Blindsight became an important model for separating information processing from subjective perception.",
+    "https://pubmed.ncbi.nlm.nih.gov/4434190/",
+    "255"
   ],
   [
     "1975",
@@ -1026,6 +1350,24 @@
     "103"
   ],
   [
+    "1975",
+    "Stanislav Grof publishes observations from LSD psychotherapy",
+    "Psychology",
+    "milestone",
+    "Grof’s Realms of the Human Unconscious classified experiences reported during psychedelic therapy, including imagery associated with birth, death and transcendence. His proposed interpretation is contested and does not establish the factual origin of reported imagery.",
+    "https://ofj.org/library/realms-of-the-human-unconscious/",
+    "256"
+  ],
+  [
+    "1975-03",
+    "Herbert Benson describes the physiology of the relaxation response",
+    "Psychology",
+    "milestone",
+    "Benson and colleagues examined changes associated with practices that elicit relaxation. Their work helped link contemplative practice and measurable physiological states, without assuming any particular metaphysical interpretation.",
+    "https://pubmed.ncbi.nlm.nih.gov/773864/",
+    "257"
+  ],
+  [
     "1977",
     "Osis and Haraldsson publish cross-cultural deathbed observations",
     "Near-death research",
@@ -1033,6 +1375,15 @@
     "In At the Hour of Death and associated research, Karlis Osis and Erlendur Haraldsson compared observations from physicians and nurses in the United States and India. The research broadened deathbed vision inquiry beyond individual Western reports; the data were observational and retrospective.",
     "https://psi-encyclopedia.spr.ac.uk/articles/karlis-osis/",
     "211"
+  ],
+  [
+    "1977",
+    "Karl Popper and John Eccles propose mind-brain interactionism",
+    "Philosophy",
+    "milestone",
+    "In The Self and Its Brain, the philosopher and Nobel-winning neuroscientist argue for interaction between conscious mind and brain. Their theory joined philosophical dualism with neurophysiology, but it remains a competing proposal, not empirical demonstration of independent consciousness.",
+    "https://link.springer.com/book/10.1007/978-3-642-61891-8",
+    "258"
   ],
   [
     "1977-11",
@@ -1125,6 +1476,33 @@
     "12"
   ],
   [
+    "1983-06-09",
+    "U.S. Army officer analyzes the Gateway Process",
+    "Survival research",
+    "milestone",
+    "An Army memorandum assesses the Monroe Institute’s Gateway practices, incorporating speculative explanations involving altered states and consciousness. The report records an evaluation by its author; declassification does not mean the CIA endorsed its claims.",
+    "https://documents2.theblackvault.com/documents/cia/stargate/STARGATE%20%2313%20587/Part0002/CIA-RDP96-00788R001700210016-5.pdf#page=1",
+    "260"
+  ],
+  [
+    "1983-08-26",
+    "Army CENTER LANE program documents involvement with the Monroe Institute",
+    "Survival research",
+    "milestone",
+    "A separate military executive summary documents CENTER LANE involvement with the institute, linking altered-state training with intelligence research. It establishes historical program activity rather than the reliability of alleged psychic abilities.",
+    "https://www.cia.gov/readingroom/docs/CIA-RDP96-00788R001700220013-7.pdf#page=1",
+    "261"
+  ],
+  [
+    "1983-09",
+    "Benjamin Libet measures brain activity preceding reported conscious intention",
+    "Science",
+    "milestone",
+    "Libet and colleagues compared readiness potentials with participants’ reports of when they intended to move. The finding provoked debate about agency and free will; it does not establish that all conscious choices are predetermined.",
+    "https://pubmed.ncbi.nlm.nih.gov/6640273/",
+    "259"
+  ],
+  [
     "1985",
     "61% of interviewed nursing-home widows report encounters",
     "Bereavement & ADC",
@@ -1134,6 +1512,33 @@
     "106"
   ],
   [
+    "1985",
+    "Edinburgh appoints Robert Morris as first Koestler Professor of Parapsychology",
+    "Survival research",
+    "milestone",
+    "The University of Edinburgh established a university-based research program addressing purported psi and the psychology of paranormal beliefs. Morris’ appointment provided an academic setting for testing and methodological critique.",
+    "https://www.koestler-parapsychology.psy.ed.ac.uk/cwatt/Morris.html",
+    "262"
+  ],
+  [
+    "1986",
+    "Ray Hyman and Charles Honorton agree on standards for Ganzfeld experiments",
+    "Survival research",
+    "milestone",
+    "The researchers issued a joint communiqué following disagreement about earlier sensory-isolation experiments. They specified safeguards for future tests of purported telepathy, illustrating how competing investigators can agree on methods without agreeing on conclusions.",
+    "https://archives.parapsych.org/bitstream/123456789/17/1/JP%2082%20Supplement.pdf#page=107",
+    "263"
+  ],
+  [
+    "1987",
+    "Princeton PEAR researchers publish an engineering overview of anomalous cognition experiments",
+    "Survival research",
+    "milestone",
+    "Robert Jahn and colleagues reported an experimental program testing associations between human intention and physical devices. The results were interpreted as anomalous correlations, but statistical design, small effects and independent reproducibility remain disputed.",
+    "https://noosphere.princeton.edu/papers/pear/engr.anom.rsch.pdf#page=1",
+    "306"
+  ],
+  [
     "1988",
     "Baars proposes the global workspace theory",
     "Science",
@@ -1141,6 +1546,24 @@
     "Bernard Baars proposed a model in which information becomes globally available to multiple cognitive processes.",
     "https://plato.stanford.edu/entries/consciousness-neuroscience/",
     "13"
+  ],
+  [
+    "1988",
+    "Bill and Judy Guggenheim launch the After-Death Communication Project",
+    "Bereavement & ADC",
+    "milestone",
+    "The Guggenheims began gathering personal accounts of experiences understood as spontaneous encounters with deceased loved ones. This created a dedicated collection of reported ADCs distinct from mediumship sittings; self-selected interviews cannot independently establish their cause.",
+    "https://www.billguggenheim.com/the-book.html",
+    "264"
+  ],
+  [
+    "1989",
+    "Roger Penrose challenges computational explanations of consciousness",
+    "Philosophy",
+    "milestone",
+    "In The Emperor’s New Mind, Penrose argues that human understanding may involve processes not captured by conventional computation. His argument helped generate later quantum-consciousness hypotheses; it remains controversial.",
+    "https://plato.stanford.edu/entries/consciousness/",
+    "265"
   ],
   [
     "1990",
@@ -1161,6 +1584,15 @@
     "142"
   ],
   [
+    "1991",
+    "Rick Doblin publishes a long-term follow-up to the Good Friday Experiment",
+    "Psychology",
+    "milestone",
+    "The follow-up examines participants’ recollections decades after Pahnke’s experiment and discusses methodological shortcomings. Some participants reported persistent spiritual significance, but retrospective interpretation and blinding limitations remain.",
+    "https://www.atpweb.org/jtparchive/trps-23-91-01-001.pdf#page=1",
+    "266"
+  ],
+  [
     "1994",
     "Scientists found the Association for the Scientific Study of Consciousness",
     "Science",
@@ -1170,6 +1602,24 @@
     "143"
   ],
   [
+    "1994",
+    "Bem and Honorton report positive autoganzfeld results",
+    "Survival research",
+    "milestone",
+    "Their Psychological Bulletin paper presented controlled sensory-isolation studies interpreted as evidence of anomalous information transfer. The interpretation was disputed, and later reviews tested whether the findings replicated.",
+    "https://www.cia.gov/readingroom/docs/CIA-RDP96-00789R003200110001-4.pdf#page=1",
+    "267"
+  ],
+  [
+    "1994",
+    "University of Arizona convenes the first Toward a Science of Consciousness conference",
+    "Science",
+    "milestone",
+    "The conference gathered researchers across neuroscience, philosophy, psychology and other disciplines to examine subjective experience. Its interdisciplinary structure created a prominent venue for competing theories, not a consensus on any single theory.",
+    "https://archive.consciousness.arizona.edu/documents/UA_ccs2014_POSTER_18x24_300cmyk.pdf#page=1",
+    "268"
+  ],
+  [
     "1995",
     "Chalmers defines the hard problem of consciousness",
     "Philosophy",
@@ -1177,6 +1627,15 @@
     "David Chalmers distinguished explaining cognitive functions from explaining why physical processes are accompanied by subjective experience. That distinction continues to shape consciousness theory.",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9185404/",
     "108"
+  ],
+  [
+    "1995",
+    "Ernst Senkowski publishes expanded work on instrumental transcommunication",
+    "Survival research",
+    "milestone",
+    "Senkowski assembled reports involving recordings and other electronic media interpreted as communication with deceased people. The publication shows how the field evolved beyond audio-only EVP; such reports do not independently verify the identity or existence of a communicator.",
+    "https://www.paranormalstudy.com/wp-content/uploads/2017/07/Senkowski-Ernst-Instrumental-Transcommunication.pdf#page=1",
+    "307"
   ],
   [
     "1995-07-01",
@@ -1197,6 +1656,33 @@
     "214"
   ],
   [
+    "1996",
+    "Hameroff and Penrose propose orchestrated objective reduction",
+    "Science",
+    "milestone",
+    "The Orch-OR model links proposed quantum processes in neuronal microtubules with conscious experience. It offers a testable theoretical framework but its core biological and physical assumptions remain disputed; it is not an established mechanism of consciousness.",
+    "https://www.sciencedirect.com/science/article/pii/0378475496804769",
+    "269"
+  ],
+  [
+    "1996",
+    "Guggenheims publish Hello from Heaven!",
+    "Bereavement & ADC",
+    "milestone",
+    "Bill and Judy Guggenheim synthesize interviews about reported encounters with deceased loved ones, popularizing the term after-death communication. The book documents experiences and interpretations rather than establishing their source.",
+    "https://www.billguggenheim.com/the-book.html",
+    "270"
+  ],
+  [
+    "1996",
+    "Continuing Bonds reframes grief as an ongoing relationship",
+    "Bereavement & ADC",
+    "milestone",
+    "Dennis Klass, Phyllis Silverman and Steven Nickman assembled research challenging the assumption that adapting to loss requires relinquishing the bond with the deceased. The continuing-bonds framework concerns relationships and meaning after bereavement, not proof of literal communication.",
+    "https://www.ncbi.nlm.nih.gov/nlmcatalog/9610182",
+    "271"
+  ],
+  [
     "1996-04-18",
     "Logothetis shows visual awareness can persist across eye switches",
     "Science",
@@ -1213,6 +1699,33 @@
     "Neuropsychiatrist Peter Fenwick and Elizabeth Fenwick collected accounts from hundreds of experiencers, extending the documentary record and helping stimulate research in the United Kingdom.",
     "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/recommended-books",
     "144"
+  ],
+  [
+    "1997",
+    "Ian Stevenson publishes Reincarnation and Biology",
+    "Survival research",
+    "milestone",
+    "Stevenson compiled cases in which birthmarks or birth defects appeared to correspond to injuries associated with a reportedly remembered previous life. The comparisons are observational and cannot independently establish reincarnation or exclude alternative mechanisms.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/publications/books-by-dops-faculty/study-of-reincarnation/reincarnation-and-biology-a-contribution-to-the-etiology-of-birthmarks-and-birth-defects-volumes-i-and-ii",
+    "272"
+  ],
+  [
+    "1997",
+    "Kenneth Ring and Sharon Cooper investigate NDEs and OBEs reported by blind people",
+    "Near-death research",
+    "milestone",
+    "The researchers interviewed blind individuals about apparent visual experiences during NDEs and OBEs. Their reports helped broaden NDE research beyond sighted participants; interviews cannot establish whether accurate information was obtained through nonvisual means.",
+    "https://medecineetconscience.com/wp-content/uploads/2021/05/Cooper-Ring-1997.pdf#page=1",
+    "273"
+  ],
+  [
+    "1997",
+    "Dean Radin publishes The Conscious Universe",
+    "Survival research",
+    "milestone",
+    "Radin summarizes experimental parapsychology and argues for the existence of anomalous effects. The book helped communicate the research to a wider audience, but the strength of the aggregated evidence and its replication remain disputed.",
+    "https://books.google.com/books/about/The_Conscious_Universe.html?id=AlCzQgAACAAJ",
+    "274"
   ],
   [
     "1998",
@@ -1240,6 +1753,24 @@
     "Roger Nelson and collaborators set up a network of random-number generators to test associations with collective events. The project’s reported statistical patterns remain disputed and do not establish a shared consciousness field.",
     "https://noosphere.princeton.edu/papers/pdf/GCP.exec.summary.pdf#page=1",
     "215"
+  ],
+  [
+    "1999-07",
+    "Milton and Wiseman report lack of Ganzfeld replication",
+    "Survival research",
+    "milestone",
+    "A meta-analysis of newer studies reported that results did not replicate the earlier claimed effect. The finding highlights ongoing disagreement about research design, analysis and reproducibility.",
+    "https://pubmed.ncbi.nlm.nih.gov/10414223/",
+    "275"
+  ],
+  [
+    "1999-09",
+    "Dennis Klass compares spiritual bonds to the dead across cultures",
+    "Bereavement & ADC",
+    "milestone",
+    "Klass considers how religious and historical contexts shape ongoing relationships with deceased loved ones. The work connects grief psychology with cross-cultural understandings and does not settle the ontological status of perceived encounters.",
+    "https://pubmed.ncbi.nlm.nih.gov/10558614/",
+    "276"
   ],
   [
     "2001-02",
@@ -1287,6 +1818,15 @@
     "110"
   ],
   [
+    "2003-07",
+    "Cardiac-care researchers report incidence and correlates of near-death experiences",
+    "Near-death research",
+    "milestone",
+    "A 30-month survey examined NDE reports in a tertiary cardiac inpatient service. This extended clinical study of reported experiences beyond individual retrospective case collections.",
+    "https://pubmed.ncbi.nlm.nih.gov/12850659/",
+    "277"
+  ],
+  [
     "2003-12-05",
     "Griffin and Speck identify evidence for animal awareness",
     "Animal consciousness",
@@ -1294,6 +1834,24 @@
     "Griffin and Speck reviewed convergent evidence from flexible behavior, memory, metacognition and communication, arguing that some animals likely have conscious experiences.",
     "https://pubmed.ncbi.nlm.nih.gov/14658059/",
     "128"
+  ],
+  [
+    "2004",
+    "Long-term meditators show altered gamma-band activity during practice",
+    "Science",
+    "milestone",
+    "Lutz and colleagues compared experienced meditators with controls and reported elevated gamma-band synchrony during meditation. The findings connect contemplative experience with measurable neural activity without establishing a supernatural explanation.",
+    "https://ora.ox.ac.uk/bookmarks/uuid%3A95ba89fc-201e-41ba-b5d6-50fa2f50e002",
+    "278"
+  ],
+  [
+    "2005",
+    "Jim Tucker publishes Life Before Life",
+    "Survival research",
+    "milestone",
+    "Tucker synthesizes the University of Virginia case research on children who report previous lives, extending Stevenson’s work to additional settings. The book is a case-based synthesis rather than a controlled demonstration of reincarnation.",
+    "https://us.macmillan.com/books/9781429969093/lifebeforelife/",
+    "279"
   ],
   [
     "2005-05",
@@ -1323,6 +1881,33 @@
     "147"
   ],
   [
+    "2006-04-11",
+    "Kevin Nelson examines REM intrusion as an explanation for NDEs",
+    "Near-death research",
+    "milestone",
+    "Nelson and colleagues investigate whether features of the brain’s arousal system and REM intrusion are associated with NDE reports. The association suggests a possible mechanism, but it does not establish that every NDE arises this way.",
+    "https://pubmed.ncbi.nlm.nih.gov/16606911/",
+    "280"
+  ],
+  [
+    "2006-07-07",
+    "Johns Hopkins researchers report mystical-type experiences under psilocybin",
+    "Psychology",
+    "milestone",
+    "Griffiths and colleagues report that participants in a controlled study described mystical-type experiences and lasting personal meaning. The study measures subjective and behavioral outcomes rather than proving the metaphysical content of the experiences.",
+    "https://pubmed.ncbi.nlm.nih.gov/16826400/",
+    "281"
+  ],
+  [
+    "2006-07-13",
+    "Implanted brain interface enables voluntary prosthetic device control",
+    "Science",
+    "milestone",
+    "A person with tetraplegia used signals from motor cortex to operate external devices in an experimental study. This demonstrates decoding of intentional neural activity, not extraction or transfer of consciousness.",
+    "https://pubmed.ncbi.nlm.nih.gov/16838014/",
+    "282"
+  ],
+  [
     "2006-09-08",
     "Owen detects covert task-following through brain imaging",
     "Science",
@@ -1330,6 +1915,15 @@
     "Adrian Owen and colleagues reported a patient diagnosed as being in a vegetative state who showed task-specific fMRI activation when instructed to imagine particular activities. This advanced investigation beyond behavioral assessment.",
     "https://pubmed.ncbi.nlm.nih.gov/16959998/",
     "112"
+  ],
+  [
+    "2007-01",
+    "University of Arizona VERITAS researchers test mediumship using triple blinding",
+    "Survival research",
+    "milestone",
+    "Julie Beischel and Gary Schwartz reported an experiment designed to reduce sensory leakage, prior knowledge and judging bias. Their results were interpreted as anomalous information reception; replication and alternative explanations remain important.",
+    "https://pubmed.ncbi.nlm.nih.gov/17234565/",
+    "283"
   ],
   [
     "2007-08",
@@ -1368,6 +1962,15 @@
     "217"
   ],
   [
+    "2008",
+    "University of Wisconsin develops the Center for Healthy Minds research program",
+    "Psychology",
+    "milestone",
+    "Richard Davidson’s research center brings neuroscience, psychology and contemplative practice together to investigate well-being and the effects of mental training. Its work provides an institutional setting for the study of subjective experience and neural change.",
+    "https://www.centerhealthyminds.org/assets/files-resources/Web_CHMHMI_AnnualReport_2023_Dig-F_Website_2-21-24.pdf#page=3",
+    "308"
+  ],
+  [
     "2008-09-10",
     "University of Southampton announces the international AWARE study",
     "Near-death research",
@@ -1375,6 +1978,15 @@
     "After a pilot phase, the Human Consciousness Project announced expansion of Sam Parnia’s AWARE study across hospitals in the UK, continental Europe and North America. Parnia worked with Peter Fenwick and clinicians at Southampton to investigate reports of awareness during resuscitation.",
     "https://www.southampton.ac.uk/news/2008/09/worlds-largest-ever-study-of-near-death-experiences.page",
     "148"
+  ],
+  [
+    "2009",
+    "Smithsonian documents Yoruba ancestral masquerade tradition",
+    "Philosophy",
+    "milestone",
+    "A Smithsonian collection object documents Yoruba Egungun masquerade, a tradition that gives ritual form to continuing relationships with ancestors. The date marks collection documentation, not the beginning of the tradition; it represents cultural evidence, not a test of literal spirit presence.",
+    "https://africa.si.edu/collection/object/nmafa_2009-15-1",
+    "284"
   ],
   [
     "2009-07",
@@ -1413,6 +2025,24 @@
     "131"
   ],
   [
+    "2010",
+    "Raymond Moody publishes a study of reported shared-death experiences",
+    "Near-death research",
+    "milestone",
+    "Moody and Paul Perry describe accounts from people who reported unusual experiences accompanying another person’s death. The book helped distinguish shared-death accounts from experiences of the dying person, but the reports remain retrospective.",
+    "https://www.spr.ac.uk/book-review/glimpses-eternity-investigation-shared-death-experiences-raymond-moody-paul-perry",
+    "285"
+  ],
+  [
+    "2010",
+    "Pim van Lommel publishes Consciousness Beyond Life in English",
+    "Near-death research",
+    "milestone",
+    "The cardiologist presents his interpretation of clinical NDE research and argues for a nonlocal account of consciousness. This is his theoretical interpretation of the evidence, not an independently confirmed finding that consciousness survives bodily death.",
+    "https://books.google.com/books/about/Consciousness_Beyond_Life.html?id=AzRFmAZnJCMC",
+    "286"
+  ],
+  [
     "2010-02-18",
     "Five unresponsive patients demonstrate voluntary brain responses",
     "Science",
@@ -1429,6 +2059,15 @@
     "Bem reported experiments interpreted as evidence of precognition, provoking widespread debate about statistical methods and reproducibility. This is a reported experimental claim, not established evidence of future perception.",
     "https://pubmed.ncbi.nlm.nih.gov/21280961/",
     "218"
+  ],
+  [
+    "2011-06-15",
+    "Researchers examine persisting effects of psilocybin-associated mystical experiences",
+    "Psychology",
+    "milestone",
+    "A controlled study from Griffiths and colleagues examined dose-related subjective experiences and longer-term changes in participants’ ratings of meaning and significance. These are reported psychological effects, not evidence that the experiences revealed an external spiritual reality.",
+    "https://pubmed.ncbi.nlm.nih.gov/21674151/",
+    "287"
   ],
   [
     "2011-07-20",
@@ -1458,6 +2097,15 @@
     "219"
   ],
   [
+    "2012-05",
+    "Dean Radin reports experiments testing attention and double-slit interference",
+    "Survival research",
+    "milestone",
+    "Radin and colleagues reported statistical associations between attention conditions and optical interference measurements. Their interpretation was disputed; subsequent control experiments investigated whether the experimental system could generate false positives.",
+    "https://noetic.org/blog/double-slit-experiment-published-in-physics-essays/",
+    "288"
+  ],
+  [
     "2013",
     "Researchers introduce a brain-complexity index of consciousness",
     "Science",
@@ -1467,6 +2115,15 @@
     "24"
   ],
   [
+    "2013-08-12",
+    "Borjigin detects transient organized gamma activity in dying rats",
+    "Science",
+    "milestone",
+    "In a rat cardiac-arrest model, researchers detected brief changes in structured neural oscillations after arrest. The study provides a possible neurophysiological avenue for investigation; it cannot establish whether animals had conscious experiences or what human NDEs mean.",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3761619/",
+    "289"
+  ],
+  [
     "2014-01",
     "Hospice patients report comforting dreams of the deceased",
     "Lucidity",
@@ -1474,6 +2131,15 @@
     "Of 59 hospice participants in the final sample, most reported at least one dream or vision. Encounters featuring deceased people or pets were rated more comforting than other experiences.",
     "https://pubmed.ncbi.nlm.nih.gov/24410369/",
     "119"
+  ],
+  [
+    "2014-03",
+    "Hameroff and Penrose review their quantum consciousness theory",
+    "Science",
+    "milestone",
+    "The authors update Orch-OR, describing hypothesized quantum processes in microtubules and proposed empirical implications. The theory remains controversial and no verified result establishes that it explains subjective consciousness.",
+    "https://pubmed.ncbi.nlm.nih.gov/24070914/",
+    "290"
   ],
   [
     "2014-09",
@@ -1557,6 +2223,24 @@
     "122"
   ],
   [
+    "2019-04-17",
+    "Yale BrainEx restores selected cellular functions hours after death in pig brains",
+    "Science",
+    "milestone",
+    "Researchers restored circulation and certain cellular functions in isolated pig brains hours after death. They did not observe organized global electrical activity associated with awareness; the result concerns cellular viability rather than restoration of conscious life.",
+    "https://pubmed.ncbi.nlm.nih.gov/30996318/",
+    "291"
+  ],
+  [
+    "2019-08",
+    "Independent investigators identify false positives in a double-slit consciousness protocol",
+    "Survival research",
+    "milestone",
+    "Walleczek and von Stillfried tested the Radin-style experimental system with an additional control protocol and reported false-positive effects. This challenges attribution of the observed statistical effects to consciousness.",
+    "https://pubmed.ncbi.nlm.nih.gov/31507481/",
+    "292"
+  ],
+  [
     "2019-08-27",
     "Neurologists study NDE reports across 35 countries",
     "Near-death research",
@@ -1573,6 +2257,24 @@
     "Templeton World Charity Foundation funded Lucia Melloni’s international adversarial collaboration, with Max Planck as the grantee. Opposing research groups agreed to test predictions of global neuronal workspace and integrated information theories, paving the way for the 2025 published results.",
     "https://www.templetonworldcharity.org/projects-resources/project-database/0389",
     "152"
+  ],
+  [
+    "2019-09-04",
+    "Johns Hopkins launches its Center for Psychedelic and Consciousness Research",
+    "Science",
+    "milestone",
+    "Johns Hopkins announced $17 million in private support for a center directed by Roland Griffiths to investigate psychedelic effects on brain function, experience, behavior and health. The initiative reflects increased institutional commitment to studying altered states.",
+    "https://www.hopkinsmedicine.org/news/newsroom/news-releases/2019/09/johns-hopkins-launches-center-for-psychedelic-research",
+    "309"
+  ],
+  [
+    "2019-10",
+    "Cortical organoids develop complex oscillatory network activity",
+    "Science",
+    "milestone",
+    "Trujillo and colleagues report that laboratory-grown cortical organoids develop rhythmic electrical activity with some similarities to early developmental EEG features. Network activity does not establish that organoids possess subjective experience.",
+    "https://escholarship.org/uc/item/9093x51q",
+    "293"
   ],
   [
     "2020-10-25",
@@ -1638,6 +2340,15 @@
     "155"
   ],
   [
+    "2021-04",
+    "Researchers publish a study of shared-death experiences reported by caregivers",
+    "Near-death research",
+    "milestone",
+    "A publication examines accounts of unusual experiences reported by caregivers and loved ones at the time of another person’s death. The work establishes a researchable category of reports; it is not verification of a shared journey beyond death.",
+    "https://pubmed.ncbi.nlm.nih.gov/33813876/",
+    "294"
+  ],
+  [
     "2021-05-21",
     "Survey examines how bereaved spouses perceive the deceased",
     "Bereavement & ADC",
@@ -1665,6 +2376,15 @@
     "28"
   ],
   [
+    "2022-02-10",
+    "NYU registers prospective research on paradoxical lucidity in severe dementia",
+    "Lucidity",
+    "milestone",
+    "Sam Parnia’s team registered an NIA-collaborating observational study intended to develop measurement methods and investigate potential EEG biomarkers of unexpectedly lucid episodes. Registry enrollment is estimated at 520, with no posted results when checked.",
+    "https://clinicaltrials.gov/study/NCT05234866",
+    "295"
+  ],
+  [
     "2022-02-18",
     "Parnia, Greyson and international colleagues propose NDE research standards",
     "Near-death research",
@@ -1672,6 +2392,33 @@
     "A multidisciplinary group with affiliations including NYU, UVA, Southampton, Harvard and King’s College London proposed terminology, methodological standards and future research priorities for recalled experiences of death. Subsequent published commentaries disputed aspects of the proposal, demonstrating an active methodological debate.",
     "https://pubmed.ncbi.nlm.nih.gov/35181885/",
     "156"
+  ],
+  [
+    "2022-02-22",
+    "Researchers publish EEG recorded across the dying process in a human patient",
+    "Science",
+    "milestone",
+    "Vicente and colleagues analyzed a clinical EEG recording encompassing cardiac arrest and reported changes in the coupling of oscillatory activity. It was a single medically complicated case with no verbal account of experience, so it cannot establish consciousness or recall after arrest.",
+    "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2022.813531/full",
+    "296"
+  ],
+  [
+    "2022-08",
+    "Yale OrganEx restores selected organ functions after prolonged circulatory arrest",
+    "Science",
+    "milestone",
+    "Researchers reported cellular and metabolic recovery in multiple organs in a pig model after prolonged warm ischemia. The work challenges assumptions about the speed of cellular deterioration but did not restore a conscious animal or establish human revival.",
+    "https://pubmed.ncbi.nlm.nih.gov/35922506/",
+    "297"
+  ],
+  [
+    "2022-11",
+    "Bigelow Institute opens proposals for its 2023 survival-research grants",
+    "Survival research",
+    "milestone",
+    "BICS announced up to one million dollars in funding for proposed studies of purported postmortem communication, with projects scheduled for 2023–24. The announcement represents a private funding initiative, not evidence that the proposed hypothesis is correct.",
+    "https://www.bigelowinstitute.org/wp-content/uploads/2022/10/bigelow-institute-research-funding-2023.pdf#page=1",
+    "298"
   ],
   [
     "2022-11-06",
@@ -1690,6 +2437,15 @@
     "Authors reported 65% identification of intended readings and higher mean global scores for intended than control readings.",
     "https://pubmed.ncbi.nlm.nih.gov/36507932/",
     "29"
+  ],
+  [
+    "2023",
+    "BICS launches its research challenge into purported postmortem communication",
+    "Survival research",
+    "milestone",
+    "Following its prior grant announcement, BICS initiated a challenge involving mediums and teams to investigate whether useful information could be obtained by purported contact with deceased persons. The institute’s own initiative is documented, but its premise is not proof and the program should be evaluated on its methods and independently verifiable results.",
+    "https://www.bigelowinstitute.org/challenge.html",
+    "310"
   ],
   [
     "2023-03",
@@ -1717,6 +2473,33 @@
     "Led by Sam Parnia at NYU Grossman School of Medicine, AWARE II followed 567 in-hospital arrests in the United States and United Kingdom. Of 28 interviewed survivors, 11 recalled experiences suggestive of awareness. None identified the visual stimulus; one identified the auditory stimulus. EEG activity compatible with consciousness sometimes appeared during CPR. The study built on AWARE I by adding physiological measurements and systematic perception tests; it did not establish awareness after irreversible death.",
     "https://pubmed.ncbi.nlm.nih.gov/37423492/",
     "16"
+  ],
+  [
+    "2023-08-17",
+    "Interdisciplinary researchers propose indicators for assessing AI consciousness",
+    "Science",
+    "milestone",
+    "A multidisciplinary report evaluates indicators derived from leading theories of consciousness and discusses how they might apply to artificial systems. The authors distinguish theoretical possibility from evidence of current machine consciousness.",
+    "https://arxiv.org/abs/2308.08708",
+    "299"
+  ],
+  [
+    "2023-08-23",
+    "Brain-computer interface decodes intended speech at higher speed",
+    "Science",
+    "milestone",
+    "A high-performance speech neuroprosthesis decoded intended speech from neural activity in a participant with paralysis. This demonstrates a new way of restoring communication, not mind reading in general or extraction of consciousness.",
+    "https://www.nature.com/articles/s41586-023-06377-x",
+    "300"
+  ],
+  [
+    "2023-12",
+    "Brainoware uses a cortical organoid as a computational reservoir",
+    "Science",
+    "milestone",
+    "Researchers combined brain organoids and electronic interfaces for experimental information processing. The work advances biological computing; computational capacity and electrical activity alone do not demonstrate sentience.",
+    "https://www.nature.com/articles/s41928-023-01069-w",
+    "301"
   ],
   [
     "2024-04-19",
@@ -1996,5 +2779,14 @@
     "A computational study used personalized whole-brain models to simulate sustained effects following stimulation in disorders of consciousness. The findings concern computer simulations, not established clinical recovery.",
     "https://www.nature.com/articles/s43856-026-01848-4",
     "56"
+  ],
+  [
+    "2027-05-31",
+    "PLANNED: NYU anticipates completing its prospective paradoxical-lucidity study",
+    "Lucidity",
+    "milestone",
+    "The registry lists estimated completion of May 31, 2027 for NCT05234866. As of the December 2026 review, the record listed recruiting status and no posted results. The date is sponsor-estimated and may change; this entry is a research watch milestone, not a completed finding.",
+    "https://clinicaltrials.gov/study/NCT05234866",
+    "302"
   ]
 ]
