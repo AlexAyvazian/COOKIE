@@ -5,7 +5,8 @@
     "Egypt",
     "milestone",
     "Egyptian funerary traditions distinguished multiple aspects of personhood, including the ka, ba and akh. Burial rituals expressed hopes for continuity after death.",
-    "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=118"
+    "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=118",
+    "1"
   ],
   [
     "-0800",
@@ -13,7 +14,8 @@
     "South Asia",
     "milestone",
     "The early Upanishadic traditions explore the relationship of the self, experience and ultimate reality. Different schools later interpreted these ideas in different ways.",
-    "https://plato.stanford.edu/entries/personhood-india/"
+    "https://plato.stanford.edu/entries/personhood-india/",
+    "2"
   ],
   [
     "-0500",
@@ -21,7 +23,17 @@
     "South Asia",
     "minor",
     "Early Buddhist teachings examine changing mental processes and challenge the notion of a permanent, independent self.",
-    "https://plato.stanford.edu/entries/mind-indian-buddhism/"
+    "https://plato.stanford.edu/entries/mind-indian-buddhism/",
+    "3"
+  ],
+  [
+    "-0500",
+    "Jainism and the conscious self",
+    "South Asia",
+    "minor",
+    "Jain philosophy identifies consciousness as a defining quality of jīva (living soul), distinct from matter. Different beings are considered to possess forms of consciousness.",
+    "https://plato.stanford.edu/entries/jaina-philosophy/",
+    "18"
   ],
   [
     "-0400",
@@ -29,7 +41,8 @@
     "Mediterranean",
     "milestone",
     "Plato considered the soul in relation to knowledge, identity and the body, including arguments about its possible survival.",
-    "https://plato.stanford.edu/entries/ancient-soul/"
+    "https://plato.stanford.edu/entries/ancient-soul/",
+    "4"
   ],
   [
     "-0350",
@@ -37,7 +50,17 @@
     "Mediterranean",
     "minor",
     "Aristotle understood the soul as the organizing principle of a living being, investigating perception, thought and life together.",
-    "https://plato.stanford.edu/entries/aristotle/"
+    "https://plato.stanford.edu/entries/aristotle/",
+    "5"
+  ],
+  [
+    "-0350",
+    "Mencius and the heart-mind",
+    "East Asia",
+    "minor",
+    "Early Chinese philosophy examined the heart-mind as the center of thought, feeling and moral awareness.",
+    "https://plato.stanford.edu/entries/chinese-mind/",
+    "19"
   ],
   [
     "-0300",
@@ -45,7 +68,8 @@
     "Mediterranean",
     "minor",
     "Stoic thinkers regarded the soul as corporeal and explained mental faculties within their account of nature.",
-    "https://plato.stanford.edu/entries/stoicism/"
+    "https://plato.stanford.edu/entries/stoicism/",
+    "6"
   ],
   [
     "-0300",
@@ -53,7 +77,8 @@
     "East Asia",
     "minor",
     "The Daoist text uses a dream of being a butterfly to question the boundaries of experience, waking life and identity.",
-    "https://plato.stanford.edu/entries/zhuangzi/"
+    "https://plato.stanford.edu/entries/zhuangzi/",
+    "7"
   ],
   [
     "1020",
@@ -61,7 +86,8 @@
     "Islamic philosophy",
     "minor",
     "Avicenna imagined a human suspended without sensory input who would nevertheless recognize their own existence, exploring the nature of self-awareness.",
-    "https://plato.stanford.edu/entries/self-consciousness/"
+    "https://plato.stanford.edu/entries/self-consciousness/",
+    "8"
   ],
   [
     "1641",
@@ -69,7 +95,8 @@
     "Philosophy",
     "milestone",
     "Descartes placed immediate awareness of thinking at the center of his inquiry into knowledge and the distinction between mind and body.",
-    "https://plato.stanford.edu/entries/consciousness-17th/"
+    "https://plato.stanford.edu/entries/consciousness-17th/",
+    "9"
   ],
   [
     "1690",
@@ -77,7 +104,17 @@
     "Philosophy",
     "minor",
     "Locke connected personal identity to continuity of consciousness, rather than assuming an unchanged underlying substance.",
-    "https://plato.stanford.edu/entries/locke-personal-identity/"
+    "https://plato.stanford.edu/entries/locke-personal-identity/",
+    "10"
+  ],
+  [
+    "1882",
+    "Society for Psychical Research",
+    "Survival research",
+    "milestone",
+    "The Society for Psychical Research was founded in London to investigate reports of unusual mental phenomena through systematic inquiry.",
+    "https://www.spr.ac.uk/about/our-history",
+    "20"
   ],
   [
     "1890",
@@ -85,15 +122,35 @@
     "Psychology",
     "milestone",
     "James examined experience as an ongoing stream, helping establish consciousness as a subject of psychology.",
-    "https://plato.stanford.edu/entries/consciousness/"
+    "https://plato.stanford.edu/entries/consciousness/",
+    "11"
+  ],
+  [
+    "1924",
+    "First human EEG recording",
+    "Science",
+    "minor",
+    "Hans Berger recorded electrical activity from the human brain, opening a new way to examine brain activity during different mental states.",
+    "https://pubmed.ncbi.nlm.nih.gov/39718051/",
+    "21"
+  ],
+  [
+    "1967",
+    "UVA Division of Perceptual Studies",
+    "Survival research",
+    "milestone",
+    "Ian Stevenson established a research division at the University of Virginia for investigating experiences relevant to the mind–brain relationship and possible survival after death. The research program does not establish survival as a fact.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are/",
+    "22"
   ],
   [
     "1983",
     "A standardized NDE scale",
-    "Science",
-    "minor",
+    "Near-death research",
+    "milestone",
     "Bruce Greyson published a structured scale for studying features of reported near-death experiences, supporting more consistent research across reports.",
-    "https://pubmed.ncbi.nlm.nih.gov/6854303/"
+    "https://pubmed.ncbi.nlm.nih.gov/6854303/",
+    "12"
   ],
   [
     "1988",
@@ -101,7 +158,8 @@
     "Science",
     "minor",
     "Bernard Baars proposed a model in which information becomes globally available to multiple cognitive processes.",
-    "https://plato.stanford.edu/entries/consciousness-neuroscience/"
+    "https://plato.stanford.edu/entries/consciousness-neuroscience/",
+    "13"
   ],
   [
     "1998",
@@ -109,7 +167,17 @@
     "Science",
     "minor",
     "Dehaene and colleagues developed a neural account relating conscious access to widespread communication among brain systems.",
-    "https://plato.stanford.edu/entries/consciousness-neuroscience/"
+    "https://plato.stanford.edu/entries/consciousness-neuroscience/",
+    "14"
+  ],
+  [
+    "2001-12-15",
+    "Near-death experiences after cardiac arrest",
+    "Near-death research",
+    "minor",
+    "A prospective Dutch study investigated near-death experiences among 344 successfully resuscitated cardiac-arrest patients.",
+    "https://pubmed.ncbi.nlm.nih.gov/11755611/",
+    "23"
   ],
   [
     "2008",
@@ -117,22 +185,322 @@
     "Science",
     "milestone",
     "Tononi proposed that consciousness relates to the organization and integration of information within a system. Its assumptions remain debated.",
-    "https://plato.stanford.edu/entries/consciousness/"
+    "https://plato.stanford.edu/entries/consciousness/",
+    "15"
   ],
   [
-    "2023",
-    "Awareness during resuscitation",
+    "2013",
+    "Measuring consciousness with brain complexity",
+    "Science",
+    "milestone",
+    "Researchers introduced the perturbational complexity index, investigating consciousness through the complexity of the brain’s response to stimulation rather than requiring verbal or motor responses.",
+    "https://pubmed.ncbi.nlm.nih.gov/23946194/",
+    "24"
+  ],
+  [
+    "2014",
+    "AWARE: awareness during cardiac arrest",
+    "Near-death research",
+    "minor",
+    "A multicenter prospective study investigated recollections associated with resuscitation and used methods to test reports of awareness.",
+    "https://pubmed.ncbi.nlm.nih.gov/25301715/",
+    "25"
+  ],
+  [
+    "2019",
+    "Paradoxical lucidity in severe dementia",
+    "Lucidity",
+    "milestone",
+    "Researchers proposed a framework for studying unexpected episodes of meaningful communication and cognition in people with severe dementia.",
+    "https://pubmed.ncbi.nlm.nih.gov/31229433/",
+    "26"
+  ],
+  [
+    "2021-02",
+    "Two-way communication during lucid dreams",
+    "Sleep & dreams",
+    "minor",
+    "Researchers reported experimental two-way communication with participants during REM sleep, including responses to questions while dreaming.",
+    "https://pubmed.ncbi.nlm.nih.gov/33607035/",
+    "27"
+  ],
+  [
+    "2021-07",
+    "Attitudes toward after-death communications",
+    "Bereavement & ADC",
+    "minor",
+    "Researchers studied reported after-death communication experiences and attitudes toward them. Their findings concern reported experiences, not independent confirmation of contact.",
+    "https://pubmed.ncbi.nlm.nih.gov/34240655/",
+    "28"
+  ],
+  [
+    "2022-12-12",
+    "Triple-blind mediumship research",
+    "Survival research",
+    "milestone",
+    "A triple-blind investigation compared the accuracy of readings provided by people claiming mediumistic abilities. Its reported statistical findings require careful interpretation and independent replication; they do not establish the source of information.",
+    "https://pubmed.ncbi.nlm.nih.gov/36507932/",
+    "29"
+  ],
+  [
+    "2023-05-09",
+    "Brain activity during the dying process",
     "Science",
     "minor",
-    "The AWARE II multicenter study investigated reports of awareness and consciousness in the setting of cardiac arrest and resuscitation.",
-    "https://pubmed.ncbi.nlm.nih.gov/37423492/"
+    "Researchers observed changes in gamma activity and connectivity in recordings from dying patients. These neural signals alone do not establish whether the patients experienced awareness.",
+    "https://pubmed.ncbi.nlm.nih.gov/37126719/",
+    "30"
   ],
   [
-    "2025",
+    "2023-07-07",
+    "AWARE II: consciousness during resuscitation",
+    "Near-death research",
+    "milestone",
+    "The AWARE II multicenter study investigated reports of awareness and consciousness in the setting of cardiac arrest and resuscitation.",
+    "https://pubmed.ncbi.nlm.nih.gov/37423492/",
+    "16"
+  ],
+  [
+    "2024-04-19",
+    "New York Declaration on Animal Consciousness",
+    "Animal consciousness",
+    "milestone",
+    "Researchers signed a declaration supporting conscious experience in mammals and birds and recognizing a realistic possibility of conscious experience in other animals.",
+    "https://sites.google.com/nyu.edu/nydeclaration/declaration",
+    "31"
+  ],
+  [
+    "2024-08-14",
+    "Covert cognition in unresponsive patients",
+    "Science",
+    "minor",
+    "A multicenter study used brain imaging and EEG to investigate cognitive motor dissociation in 353 adults with disorders of consciousness, demonstrating the importance of assessing cognition beyond visible behavior.",
+    "https://www.nejm.org/doi/10.1056/NEJMoa2400645",
+    "32"
+  ],
+  [
+    "2025-01",
     "Competing scientific theories",
     "Science",
     "minor",
     "Global workspace, higher-order, recurrent processing and integrated information theories offer distinct explanations that continue to be investigated.",
-    "https://plato.stanford.edu/entries/consciousness-neuroscience/"
+    "https://plato.stanford.edu/entries/consciousness-neuroscience/",
+    "17"
+  ],
+  [
+    "2025-04-28",
+    "Near-death-like experiences among the bereaved",
+    "Bereavement & ADC",
+    "minor",
+    "Researchers examined detachment experiences reported by bereaved people, including features resembling those described in near-death accounts.",
+    "https://pubmed.ncbi.nlm.nih.gov/40289735/",
+    "33"
+  ],
+  [
+    "2025-04-30",
+    "COGITATE: competing consciousness theories tested",
+    "Science",
+    "milestone",
+    "An adversarial collaboration compared predictions of global neuronal workspace theory and integrated information theory. Findings challenged important predictions of both, advancing rather than settling the debate.",
+    "https://www.nature.com/articles/s41586-025-08888-1",
+    "34"
+  ],
+  [
+    "2025-07",
+    "End-of-life dreams, visions and terminal lucidity",
+    "Lucidity",
+    "minor",
+    "A scoping review mapped research on end-of-life dreams and visions and terminal lucidity, identifying questions for further investigation.",
+    "https://pubmed.ncbi.nlm.nih.gov/40627515/",
+    "35"
+  ],
+  [
+    "2025-08",
+    "Prospective study of lucid episodes in dementia",
+    "Lucidity",
+    "minor",
+    "An observational study documented and characterized episodes of unexpected lucidity in people with advanced dementia.",
+    "https://pubmed.ncbi.nlm.nih.gov/40748700/",
+    "36"
+  ],
+  [
+    "2025-08-25",
+    "Sensory experiences after bereavement",
+    "Bereavement & ADC",
+    "milestone",
+    "A longitudinal qualitative study investigated sensory and quasi-sensory experiences of deceased people among the bereaved and how those experiences are understood over time.",
+    "https://pubmed.ncbi.nlm.nih.gov/40851548/",
+    "37"
+  ],
+  [
+    "2025-10-25",
+    "Terminal lucidity witnessed in children",
+    "Lucidity",
+    "minor",
+    "Researchers examined caregivers’ experiences of witnessing terminal lucidity in children, expanding inquiry beyond adult and dementia populations.",
+    "https://pubmed.ncbi.nlm.nih.gov/41138256/",
+    "38"
+  ],
+  [
+    "2025-11-26",
+    "Nurses’ reports of end-of-life dreams and visions",
+    "Lucidity",
+    "minor",
+    "Researchers investigated healthcare professionals’ observations of end-of-life dreams and visions in the context of patient care.",
+    "https://pubmed.ncbi.nlm.nih.gov/41292346/",
+    "39"
+  ],
+  [
+    "2026-01-18",
+    "New analysis of the near-death experience scale",
+    "Near-death research",
+    "milestone",
+    "Pehlivanova and colleagues used Rasch analysis to examine the measurement and ordering of NDE features across decades of reports.",
+    "https://pubmed.ncbi.nlm.nih.gov/41554189/",
+    "40"
+  ],
+  [
+    "2026-02-14",
+    "After-death communications and grieving",
+    "Bereavement & ADC",
+    "minor",
+    "A qualitative systematic review synthesized 14 studies involving 1,971 participants, exploring how reported after-death communications relate to bereavement, continuing bonds and meaning-making.",
+    "https://pubmed.ncbi.nlm.nih.gov/41689509/",
+    "41"
+  ],
+  [
+    "2026-04-30",
+    "Comparative investigation of near-death experiences",
+    "Near-death research",
+    "minor",
+    "Gustavo Cia and Alejandro Parra published a comparative NDE investigation from Argentina, extending research across cultural and experiential contexts.",
+    "https://pubmed.ncbi.nlm.nih.gov/42107354/",
+    "42"
+  ],
+  [
+    "2026-05-06",
+    "Hippocampal processing under anesthesia",
+    "Science",
+    "milestone",
+    "High-density neural recording research examined language and pattern processing in the hippocampus under anesthesia. Detectable neural processing does not necessarily imply subjective awareness.",
+    "https://www.nature.com/articles/s41586-026-10448-0",
+    "43"
+  ],
+  [
+    "2026-05-13",
+    "Large survey of unexpected lucidity",
+    "Lucidity",
+    "minor",
+    "Researchers used a nationally representative observer survey of 5,940 respondents to study reports of unexpected lucid episodes.",
+    "https://pubmed.ncbi.nlm.nih.gov/42126413/",
+    "44"
+  ],
+  [
+    "2026-07",
+    "Near-death experiences in intensive care",
+    "Near-death research",
+    "minor",
+    "A scoping review synthesized seven studies of NDEs in intensive care, investigating assessment, experiences and subsequent outcomes.",
+    "https://pubmed.ncbi.nlm.nih.gov/42304181/",
+    "45"
+  ],
+  [
+    "2026-08-19",
+    "Psychedelic states and brain dynamics",
+    "Science",
+    "milestone",
+    "A study combined neuroimaging and EEG to investigate the role of context in psilocybin-related changes to brain activity across 62 participants.",
+    "https://www.nature.com/articles/s41586-026-10910-z",
+    "46"
+  ],
+  [
+    "2026-10-19",
+    "The debate over AI consciousness",
+    "Philosophy",
+    "minor",
+    "A Nature opinion article explored the continuing debate over whether and how artificial systems could be considered conscious. It is a perspective, rather than experimental proof of machine awareness.",
+    "https://www.nature.com/articles/d41586-026-03313-7",
+    "47"
+  ],
+  [
+    "2026-11-04",
+    "The changing science of consciousness",
+    "Science",
+    "minor",
+    "Nature highlighted ongoing research and rival explanations of conscious experience, reflecting an active field without a settled theory.",
+    "https://www.nature.com/articles/d41586-026-03413-4",
+    "48"
+  ],
+  [
+    "2026-11-19",
+    "Long-term experiences after cardiac arrest",
+    "Near-death research",
+    "milestone",
+    "A Danish register-linked survey included 738 cardiac-arrest survivors, 45 of whom reported an NDE. Researchers examined reported long-term effects and spiritual outcomes.",
+    "https://pubmed.ncbi.nlm.nih.gov/43129965/",
+    "49"
+  ],
+  [
+    "2026-11-19",
+    "Adult terminal lucidity research",
+    "Lucidity",
+    "minor",
+    "Researchers examined the circumstances and nature of terminal lucidity episodes reported in adults, contributing to an expanding empirical research area.",
+    "https://pubmed.ncbi.nlm.nih.gov/43135025/",
+    "50"
+  ],
+  [
+    "2026-11-25",
+    "EEG networks across consciousness states",
+    "Science",
+    "minor",
+    "Research investigated spatial organization of EEG networks across physiological, sedated and disordered states of consciousness.",
+    "https://pubmed.ncbi.nlm.nih.gov/43084986/",
+    "51"
+  ],
+  [
+    "2026-12-01",
+    "Brain networks in disorders of consciousness",
+    "Science",
+    "milestone",
+    "A meta-analysis examined brain network disruption associated with disorders of consciousness, drawing together findings across studies.",
+    "https://pubmed.ncbi.nlm.nih.gov/43120117/",
+    "52"
+  ],
+  [
+    "2026-12-02",
+    "The cortical basis of internal sensation",
+    "Science",
+    "minor",
+    "Researchers investigated cortical processing of sensations originating inside the body, extending work on interoception and subjective experience.",
+    "https://www.nature.com/articles/s41586-026-11340-7",
+    "53"
+  ],
+  [
+    "2026-12-03",
+    "Brain-computer interfaces and covert awareness",
+    "Science",
+    "minor",
+    "A review examined brain-computer interface methods and candidate biomarkers for assessing patients with disorders of consciousness.",
+    "https://pubmed.ncbi.nlm.nih.gov/43130955/",
+    "54"
+  ],
+  [
+    "2026-12-07",
+    "Brain recordings during awakening from deep sleep",
+    "Sleep & dreams",
+    "minor",
+    "Researchers used intracranial recordings to investigate neural activity during awakening from human slow-wave sleep.",
+    "https://pubmed.ncbi.nlm.nih.gov/43150846/",
+    "55"
+  ],
+  [
+    "2026-12-18",
+    "Personalized whole-brain models of consciousness",
+    "Science",
+    "milestone",
+    "A computational study used personalized whole-brain models to simulate sustained effects following stimulation in disorders of consciousness. The findings concern computer simulations, not established clinical recovery.",
+    "https://www.nature.com/articles/s43856-026-01848-4",
+    "56"
   ]
 ]

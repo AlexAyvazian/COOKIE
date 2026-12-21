@@ -1,15 +1,16 @@
 from pathlib import Path
-import json, re, shutil, wave, html, sys
+import json, re, shutil, html, sys, subprocess
 ROOT=Path(__file__).resolve().parent
 SRC=Path(sys.argv[1]).resolve() # build/ directory from the supplied archive
 SITE=ROOT/'site'
 N=SITE/'assets/nasdaq'
 N.mkdir(parents=True,exist_ok=True)
-# Exact recovered assets. Audio recordings are not part of the licensed visual adaptation.
-shutil.copytree(SRC/'assets',N/'assets',dirs_exist_ok=True,ignore=shutil.ignore_patterns('*.mp3'))
-(N/'assets/audio').mkdir(exist_ok=True)
-with wave.open(str(N/'assets/audio/silence.wav'),'wb') as w:
-    w.setnchannels(1); w.setsampwidth(2); w.setframerate(22050); w.writeframes(b'\0\0'*2205)
+# Restore the original extracted audio files alongside all visual assets.
+shutil.copytree(SRC/'assets',N/'assets',dirs_exist_ok=True)
+(N/'assets/audio/silence.wav').unlink(missing_ok=True)
+# Same extracted recording, re-encoded at 128 kbps to meet the deployment connector's 4 MiB request limit.
+ambient='assets/audio/66e0c5d1e97b9d257d731f0fa50aa302.mp3'
+subprocess.run(['ffmpeg','-v','error','-y','-i',str(SRC/ambient),'-c:a','libmp3lame','-b:a','128k',str(N/ambient)],check=True)
 b=(SRC/'1.bundle.js').read_text()
 def rep(a,c):
     global b
@@ -26,17 +27,20 @@ root_end=b.index('};ce._withStripped',root_start)
 topics=json.loads((ROOT/'topics.json').read_text())
 links=','.join('n("a",{staticClass:"history-portal",attrs:{href:'+json.dumps('/research/'+t['slug']+'/')+',"data-topic-portal":'+json.dumps(t['slug'])+'}},[t._v('+json.dumps(t['title'])+')])' for t in topics)
 root=b[root_start:root_end]
-root=root.replace('n("Header"),t._v(" "),n("Intro",{on:{onCtaClick:t.onIntroClick}}),t._v(" "),','')
-root=root.replace('t._v(" "),n("MMenuCTA",{on:{onClick:t.openMMenu}}),t._v(" "),n("MMenu",{ref:"mmenu"}),t._v(" "),t.isAA?t._e():n("Audios",{ref:"audios"}),t._v(" "),n("CookieBanner"),t._v(" "),t.isAA?t._e():n("Rotate")', 't.$route.name===wl.STORIES?n("div",{staticClass:"history-title"},[n("h1",[t._v("History of Consciousness")])]):t._e(),t.$route.name===wl.STORIES?n("nav",{staticClass:"history-portals",attrs:{"aria-label":"Research topics"}},['+links+']):t._e()')
+root=root.replace('n("Intro",{on:{onCtaClick:t.onIntroClick}}),t._v(" "),','')
+root=root.replace('t._v(" "),n("MMenuCTA",{on:{onClick:t.openMMenu}}),t._v(" "),n("MMenu",{ref:"mmenu"}),t._v(" "),t.isAA?t._e():n("Audios",{ref:"audios"}),t._v(" "),n("CookieBanner"),t._v(" "),t.isAA?t._e():n("Rotate")', 't._v(" "),t.isAA?t._e():n("Audios",{ref:"audios"}),t._v(" "),t.$route.name===wl.STORIES?n("div",{staticClass:"history-title"},[n("h1",[t._v("History of Consciousness")])]):t._e(),t.$route.name===wl.STORIES?n("nav",{staticClass:"history-portals",attrs:{"aria-label":"Research topics"}},['+links+']):t._e()')
 assert 'history-portals' in root
 b=b[:root_start]+root+b[root_end:]
+# Strip the original logo only; keep the original Header sound control.
+header_start=b.index('var le=function(){')
+logo_start=b.index('[n("router-link"',header_start)+1
+sound_start=b.index('t.hasAudio?n("sound-button"',logo_start)
+b=b[:logo_start]+b[sound_start:]
 # All analytics calls removed; no tracking scripts or cookies retained.
 b=re.sub(r'window\.dataLayer\.push\(\{[^{}]*\}\)', 'void 0', b)
-b=re.sub(r'assets/audio/[0-9a-f]+\.mp3','assets/audio/silence.wav',b)
-rep('this.masterNode.gain.value=.3','this.masterNode.gain.value=0')
 rep('tuto_step:-1','tuto_step:0')
 rep('this.manager.scene.timeline.maxX/4','0')
-rep('t.story.date.getFullYear()))','(t.story.date.getFullYear()<0?"c. "+Math.abs(t.story.date.getFullYear())+" BCE":t.story.date.getFullYear())))')
+rep('t.story.date.getFullYear()))','(t.story.date.getFullYear()<0?"c. "+Math.abs(t.story.date.getFullYear())+" BCE":(t.story.date.getFullYear()===2026?t.story.date.toLocaleDateString("en-US",{month:"short",year:"numeric",timeZone:"UTC"}):t.story.date.getFullYear()))))')
 rep('t._v("MEMORY")','t._v("HISTORY")')
 rep('n("Footer",{attrs:{hideAbout:!1}})','t._e()')
 rep('t._s(t.story.date.getFullYear())','t._s(t.story.date.getFullYear()<0?"c. "+Math.abs(t.story.date.getFullYear())+" BCE":t.story.date.getFullYear())')
@@ -65,6 +69,8 @@ loader=re.search(r'<svg id=\'loader-lines\'[\s\S]+?</svg>',h).group()
 # Layout only; the supplied Jd shader draws all sphere surfaces.
 css='''<style>
 html,body {font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",sans-serif;}
+.header[data-v-61dd7a3d]{justify-content:flex-end!important;}
+.header__sound-button[data-v-61dd7a3d]{display:flex!important;}
 .history-title{position:fixed;top:4vh;left:0;right:0;text-align:center;z-index:4;pointer-events:none;color:white;}
 .history-title h1{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",sans-serif;font-size:clamp(26px,3.5vw,68px);font-weight:650;letter-spacing:-.035em;line-height:1.08;margin:0;color:white;}
 .history-portals{position:fixed;left:0;right:0;bottom:0;z-index:5;height:clamp(146px,24vh,255px);display:flex;align-items:center;gap:12px;padding:0 3vw 10px;overflow:auto;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.45) transparent;box-sizing:border-box;}
@@ -77,13 +83,12 @@ page='<!DOCTYPE html><html lang="en"><head><title>History of Consciousness</titl
 D=N/'static/datas'
 (D/'stories').mkdir(parents=True,exist_ok=True)
 rows=json.loads((ROOT/'history-content.json').read_text())
-tag_colors={'Egypt':'#cfe3ec','East Asia':'#57f4f4','Islamic philosophy':'#ffcb52','South Asia':'#57f4f4','Mediterranean':'#57f48c','Philosophy':'#ffcb52','Psychology':'#ffa7e0','Science':'#cfe3ec'}
+tag_colors={'Egypt':'#cfe3ec','East Asia':'#57f4f4','Islamic philosophy':'#ffcb52','South Asia':'#57f4f4','Mediterranean':'#57f48c','Philosophy':'#ffcb52','Psychology':'#ffa7e0','Science':'#cfe3ec','Near-death research':'#57f4f4','Bereavement & ADC':'#ffa7e0','Lucidity':'#cfe3ec','Survival research':'#ffcb52','Animal consciousness':'#57f48c','Sleep & dreams':'#c7bde9'}
 tags=[{'id':k,'name':k,'color':v} for k,v in tag_colors.items()]
 stories=[]
-for idx,(year,title,tag,typ,desc,source) in enumerate(rows):
-    id=str(idx+1)
-    date=('-'+year[1:].zfill(6) if year.startswith('-') else year)+'-01-02'
+for year,title,tag,typ,desc,source,id in rows:
+    date=('-'+year[1:].zfill(6)+'-01-02' if year.startswith('-') else year+'-01-02' if len(year)==4 else year+'-02' if len(year)==7 else year)
     stories.append({'id':id,'title':title,'type':typ,'date':date,'tags':[tag],'authorId':tag,'thumbnail':''})
-    (D/'stories'/f'{id}.json').write_text(json.dumps({'medias':[],'text':html.escape(desc)+'<br><br><a href="'+source+'" target="_blank" rel="noopener">Source: '+('PubMed' if 'pubmed.ncbi' in source else 'British Museum' if 'britishmuseum' in source else 'Stanford Encyclopedia of Philosophy')+'</a>'}))
+    (D/'stories'/f'{id}.json').write_text(json.dumps({'medias':[],'text':html.escape(desc)+'<br><br><a href="'+source+'" target="_blank" rel="noopener">Source: '+('PubMed' if 'pubmed.ncbi' in source else 'British Museum' if 'britishmuseum' in source else 'Stanford Encyclopedia of Philosophy' if 'plato.stanford.edu' in source else 'Nature Portfolio' if 'nature.com' in source else 'New England Journal of Medicine' if 'nejm.org' in source else 'University of Virginia' if 'virginia.edu' in source else 'Society for Psychical Research' if 'spr.ac.uk' in source else 'New York Declaration on Animal Consciousness')+'</a>'}))
 authors=[{'id':k,'name':k,'role':'&nbsp;','dep':'&nbsp;','seniority':'&nbsp;','loc':'&nbsp;'} for k in tag_colors]
 (D/'stories.json').write_text(json.dumps({'tags':tags,'authors':authors,'stories':stories}))
