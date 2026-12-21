@@ -90,6 +90,9 @@ html,body {font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro
 @media(max-width:760px){.history-title{top:10vh;left:4vw;right:4vw}.history-title h1{font-size:clamp(30px,8vw,58px)}.history-portals{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:42vw;align-content:start;top:18vh;bottom:1vh;width:96vw}.history-portal{width:42vw;height:42vw;font-size:clamp(13px,3.5vw,18px);padding:10%}.topics-heading{top:10vh}.topics-back{top:2vh}}
 @media(prefers-reduced-motion:reduce){.history-portals{animation:none;}}
 
+
+/* Protect the fixed title during the steepest camera banks. */
+.hotspots_layer {mask-image:linear-gradient(to bottom,transparent 0,transparent 12vh,#000 17vh,#000 100%);}
 /* Category forms use the extracted milestone ring elements. */
 .hotspot:is([data-band="Near-death research"],[data-band="Survival research"],[data-band="Bereavement & ADC"],[data-band="Lucidity"]) .ellipse {border-color:#a9f7ff!important;}
 .hotspot:is([data-band="Near-death research"],[data-band="Survival research"],[data-band="Bereavement & ADC"],[data-band="Lucidity"]) .e2 {border-width:2px!important;box-shadow:0 0 15px #9cecff66;}

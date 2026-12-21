@@ -27,12 +27,16 @@ def adapt(b):
     # Reuse the original milestone circle DOM and distinguish its existing rings by band.
     rep('attrs:{"data-id":t.hs_data.id}', 'attrs:{"data-id":t.hs_data.id,"data-band":t.story.tag.id}')
     # Change the existing camera's eased orbit and the actual 3D target.
+    rep('this._dist=15,this._baseAngle=.3','this._dist=17,this._baseAngle=.3')
     rep('this.cam.x=this._scroll,od[0]=this._tscroll,od[1]=od[2]=0,this.manager.scene.timeline.mandoline.evaluate([this._tscroll/this.manager.scene.timeline.mandoline.line_length,0],this._wavePosition||(this._wavePosition=De.vec3.create()),this._waveNormal||(this._waveNormal=De.vec3.create())),this._height+=.1*(ze(this._targetHeight+.30*ze((this._wavePosition[1]||0)/1.8,-1,1),-.56,.56)-this._height),this.cam.z=this._dist*Math.cos(this._baseAngle+this._height),this.cam.y=this._dist*Math.sin(this._baseAngle+this._height)',
-        '''const wave=this.manager.scene.timeline.mandoline,phase=this._tscroll/wave.line_length,reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches,bank=reduced?0:.40*Math.sin(phase*2.6)+.19*Math.sin(phase*4.1),side=reduced?0:.25*Math.sin(phase*1.85);wave.evaluate([phase,side],this._wavePosition||(this._wavePosition=De.vec3.create()),this._waveNormal||(this._waveNormal=De.vec3.create())),this._height=Number.isFinite(this._height)?this._height:0,this._height+=.075*(ze(this._targetHeight+.48+bank+.18*ze((this._wavePosition[1]||0)/2,-1,1),-.27,.96)-this._height),this.cam.x=this._scroll+(reduced?0:2.5*Math.sin(phase*2.6)),od[0]=this._tscroll,od[1]=.62*(this._wavePosition[1]||0),od[2]=.65*(this._wavePosition[2]||0),this.cam.z=od[2]+this._dist*Math.cos(this._baseAngle+this._height),this.cam.y=od[1]+this._dist*Math.sin(this._baseAngle+this._height)'''.replace('const wave=', '(()=>{const wave=' )+'})()')
+        '''const wave=this.manager.scene.timeline.mandoline,phase=this._tscroll/wave.line_length,reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches,bank=reduced?0:.40*Math.sin(phase*2.6)+.19*Math.sin(phase*4.1),side=reduced?0:.25*Math.sin(phase*1.85);wave.evaluate([phase,side],this._wavePosition||(this._wavePosition=De.vec3.create()),this._waveNormal||(this._waveNormal=De.vec3.create())),this._height=Number.isFinite(this._height)?this._height:0,this._height+=.075*(ze(this._targetHeight+.48+bank+.18*ze((this._wavePosition[1]||0)/2,-1,1),-.27,.96)-this._height),this.cam.x=this._scroll+(reduced?0:2.5*Math.sin(phase*2.6)),od[0]=this._tscroll,od[1]=.62*(this._wavePosition[1]||0)+.95*Math.cos(this._baseAngle+this._height),od[2]=.65*(this._wavePosition[2]||0)-.95*Math.sin(this._baseAngle+this._height),this.cam.z=od[2]+this._dist*Math.cos(this._baseAngle+this._height),this.cam.y=od[1]+this._dist*Math.sin(this._baseAngle+this._height)'''.replace('const wave=', '(()=>{const wave=' )+'})()')
     # Original comma-expression continues after the replacement, so the IIFE must be used.
     return b
 
 CSS='''
+
+/* Protect the fixed title during the steepest camera banks. */
+.hotspots_layer {mask-image:linear-gradient(to bottom,transparent 0,transparent 12vh,#000 17vh,#000 100%);}
 /* Category forms use the extracted milestone ring elements. */
 .hotspot:is([data-band="Near-death research"],[data-band="Survival research"],[data-band="Bereavement & ADC"],[data-band="Lucidity"]) .ellipse {border-color:#a9f7ff!important;}
 .hotspot:is([data-band="Near-death research"],[data-band="Survival research"],[data-band="Bereavement & ADC"],[data-band="Lucidity"]) .e2 {border-width:2px!important;box-shadow:0 0 15px #9cecff66;}
