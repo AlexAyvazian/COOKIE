@@ -133,6 +133,9 @@ for year,title,tag,typ,desc,source,id in rows:
     if ref.get('doi'):
         citation+=' · '+link('https://doi.org/'+ref['doi'], 'Publisher / DOI')
     paragraphs.append(citation)
+    if ref.get('additional_reference'):
+        additional=ref['additional_reference']
+        paragraphs.append('<strong>Reference [2]:</strong> '+link(additional['url'],additional['citation']))
     paragraphs.append('<em>'+html.escape(ref['review_status'])+'</em>')
     (D/'stories'/f'{id}.json').write_text(json.dumps({'medias':[],'text':'<br><br>'.join(paragraphs)}))
 authors=[{'id':k,'name':k,'role':'&nbsp;','dep':'&nbsp;','seniority':'&nbsp;','loc':'&nbsp;'} for k in tag_colors]
