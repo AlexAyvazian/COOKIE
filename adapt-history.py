@@ -84,6 +84,8 @@ rep("t.related[1].author?t.related[1].title:\"\"","t.related[1].title")
 rep("n.uMVP(portalMatrix||e.getMVP(this.node._wmatrix))","n.uMVP(portalMatrix||(()=>{const m=De.mat4.clone(e.getMVP(this.node._wmatrix)),p=ze((this.scene.sectionProgress-1.35)/.65,0,1),k=1+p*(window.innerWidth<1024?.48:.43),cx=m[12]/m[15],cy=m[13]/m[15];for(let j=0;j<16;j+=4){m[j]=k*m[j]+(1-k)*cx*m[j+3];m[j+1]=k*m[j+1]+((1-p-k)*cy+.02*p)*m[j+3]}return m})())")
 rep("n(\"p\",{staticClass:\"bubble-story__summary\"},[t._v(u.summary)]),u.url?n(\"a\",{staticClass:\"bubble-story__source\",attrs:{href:u.url,target:\"_blank\",rel:\"noopener noreferrer\"}},[t._v(\"Read original source ↗\")]):t._e(),u.context?n(\"details\"","n(\"p\",{staticClass:\"bubble-story__summary\"},[t._v(u.summary)]),u.context?n(\"details\"")
 rep("n(\"CopyBtn\",{staticClass:\"bubble-story__copy\"})],1):t._e()])]),t.$media.size<2?","n(\"CopyBtn\",{staticClass:\"bubble-story__copy\"})],1):t._e()]),u.url?n(\"a\",{staticClass:\"bubble-story__source\",attrs:{href:u.url,target:\"_blank\",rel:\"noopener noreferrer\"}},[t._v(\"Read original source ↗\")]):t._e()]),t.$media.size<2?")
+# Increase only the independent firefly sparkle luminance by 18%.
+rep('vLuminance = .4 + .2*cos(200.0*(aData.z-uCycle));','vLuminance = 1.18 * (.4 + .2*cos(200.0*(aData.z-uCycle)));')
 (N/'1.bundle.js').write_text(b)
 m=(SRC/'main.js').read_text()
 assert m.count('r.p="/"')==1
