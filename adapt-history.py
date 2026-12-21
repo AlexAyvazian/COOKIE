@@ -71,9 +71,6 @@ rep('Xt.STATIC_PATH+"/datas/medias/"+this.story.thumbnail','this.story.thumbnail
 st=b.index('{name:wl.ABOUT,path:"/about"')
 en=b.index('{path:"*",name:"d"',st)
 b=b[:st]+b[en:]
-from importlib.machinery import SourceFileLoader
-motion=SourceFileLoader('expand_motion',str(ROOT/'expand-motion.py')).load_module()
-b=motion.adapt(b)
 (N/'1.bundle.js').write_text(b)
 m=(SRC/'main.js').read_text()
 assert m.count('r.p="/"')==1
@@ -103,7 +100,6 @@ html,body {font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro
 </style>'''
 # Keep original gradient, exact original loader line svg; remove its old wordmark and trackers.
 page='<!DOCTYPE html><html lang="en"><head><title>History of Consciousness</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, viewport-fit=cover">'+s+css+'<script src="/assets/effects/ripple.js"></script></head><body data-ripple-role="incoming"><div id="app"><div id="loader">'+loader+'</div></div><script src="/assets/nasdaq/main.js"></script></body></html>'
-page=page.replace('</style><script src="/assets/effects/ripple.js">',motion.CSS+'</style><script src="/assets/effects/ripple.js">')
 (SITE/'research/index.html').write_text(page)
 D=N/'static/datas'
 (D/'stories').mkdir(parents=True,exist_ok=True)
