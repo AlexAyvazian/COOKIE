@@ -1,7 +1,7 @@
 [
   [
     "-98000",
-    "Early human burial and symbolic behaviour",
+    "Early humans bury their dead at Qafzeh",
     "Archaeology",
     "milestone",
     "At Qafzeh, human remains dating to approximately 100,000 years ago were found with red ochre. These practices may indicate symbolic relationships to the dead. Archaeology cannot recover the individual beliefs or subjective experiences of those people.",
@@ -10,7 +10,7 @@
   ],
   [
     "-73000",
-    "Neanderthal mortuary practices at Shanidar",
+    "Neanderthals place their dead in Shanidar Cave",
     "Archaeology",
     "minor",
     "A burial cluster in Shanidar Cave provides evidence of deliberately placed bodies and potentially meaningful mortuary behavior. Whether its makers held beliefs in survival after death remains unknown; the evidence concerns practices, not access to their minds.",
@@ -19,7 +19,7 @@
   ],
   [
     "-2300",
-    "Pyramid Texts and the Egyptian royal afterlife",
+    "Egyptians inscribe royal afterlife beliefs in pyramids",
     "Egypt",
     "milestone",
     "Funerary inscriptions in Old Kingdom pyramids expressed ideas about a deceased king's continued existence and relationship to the gods. They are among the earliest surviving written evidence of beliefs about death and personal continuity.",
@@ -28,7 +28,7 @@
   ],
   [
     "-2000",
-    "Coffin Texts and widening access to the afterlife",
+    "Egyptian Coffin Texts extend royal afterlife traditions",
     "Egypt",
     "minor",
     "Funerary texts on coffins extended some previously royal afterlife traditions to people outside the monarchy. The changing practices illustrate how beliefs about the person after death developed with society.",
@@ -37,7 +37,7 @@
   ],
   [
     "-1800",
-    "Gilgamesh and the quest for immortality",
+    "Gilgamesh confronts death and seeks immortality",
     "Mesopotamia",
     "milestone",
     "Early Babylonian versions of the Epic of Gilgamesh explored grief after the death of a companion, the search for immortality, and the limits of human life. This is literary evidence of ancient reflection on mortality, not an account of experimentally observed survival.",
@@ -46,7 +46,7 @@
   ],
   [
     "-1500",
-    "Egyptian Book of the Dead traditions",
+    "Egyptians create illustrated guides to the afterlife",
     "Egypt",
     "minor",
     "From the New Kingdom, illustrated and inscribed funerary texts were placed with the deceased to guide them through the afterlife. Rituals and ideas about the body's continuing significance varied over time.",
@@ -55,7 +55,7 @@
   ],
   [
     "-1300",
-    "Egyptian beliefs about life after death",
+    "Egyptians distinguish ka, ba and akh",
     "Egypt",
     "milestone",
     "Egyptian funerary traditions distinguished multiple aspects of personhood, including the ka, ba and akh. Burial rituals expressed hopes for continuity after death.",
@@ -64,7 +64,7 @@
   ],
   [
     "-0800",
-    "Upanishadic reflections on the self",
+    "The Upanishads explore the self and ultimate reality",
     "South Asia",
     "milestone",
     "The early Upanishadic traditions explore the relationship of the self, experience and ultimate reality. Different schools later interpreted these ideas in different ways.",
@@ -73,7 +73,7 @@
   ],
   [
     "-0550",
-    "Pythagoras and transmigration",
+    "Pythagorean teachings describe the soul changing bodies",
     "Mediterranean",
     "milestone",
     "Traditions surrounding Pythagoras include the belief that a soul can pass into another living being after death. Surviving evidence is indirect and scholars dispute details of the original doctrine.",
@@ -82,7 +82,7 @@
   ],
   [
     "-0520",
-    "Confucius and cultivation of the heart-mind",
+    "Confucius connects heart-mind with moral cultivation",
     "East Asia",
     "minor",
     "Early Confucian thought explored emotion, moral cultivation, relationships and the heart-mind as an interconnected center of human life. The Chinese concept of xin does not map neatly onto modern Western distinctions between thought and emotion.",
@@ -91,7 +91,7 @@
   ],
   [
     "-0500",
-    "Buddhist accounts of mind",
+    "Buddhist teachings challenge the permanent self",
     "South Asia",
     "minor",
     "Early Buddhist teachings examine changing mental processes and challenge the notion of a permanent, independent self.",
@@ -100,7 +100,7 @@
   ],
   [
     "-0500",
-    "Jainism and the conscious self",
+    "Jain thinkers identify consciousness as a feature of the soul",
     "South Asia",
     "minor",
     "Jain philosophy identifies consciousness as a defining quality of jīva (living soul), distinct from matter. Different beings are considered to possess forms of consciousness.",
@@ -109,7 +109,7 @@
   ],
   [
     "-0450",
-    "Empedocles and lives across species",
+    "Empedocles describes rebirth across species",
     "Mediterranean",
     "minor",
     "Empedocles combined natural philosophy with religious ideas of transmigration, describing continuity across human, animal and plant lives. His poetry is an early example of thinking about identity beyond a single body.",
@@ -118,7 +118,7 @@
   ],
   [
     "-0400",
-    "Plato and the soul",
+    "Plato argues for the soul's possible survival",
     "Mediterranean",
     "milestone",
     "Plato considered the soul in relation to knowledge, identity and the body, including arguments about its possible survival.",
@@ -127,7 +127,7 @@
   ],
   [
     "-0350",
-    "Aristotle on living beings",
+    "Aristotle defines soul as the principle of living beings",
     "Mediterranean",
     "minor",
     "Aristotle understood the soul as the organizing principle of a living being, investigating perception, thought and life together.",
@@ -136,7 +136,7 @@
   ],
   [
     "-0350",
-    "Mencius and the heart-mind",
+    "Mencius links heart-mind, thought and moral feeling",
     "East Asia",
     "minor",
     "Early Chinese philosophy examined the heart-mind as the center of thought, feeling and moral awareness.",
@@ -145,7 +145,7 @@
   ],
   [
     "-0350",
-    "Aristotle on awareness during dreams",
+    "Aristotle describes being aware of dreaming",
     "Sleep & dreams",
     "minor",
     "Aristotle's writing on dreams describes the possibility of knowing that one is dreaming while asleep, anticipating a phenomenon now studied experimentally as lucid dreaming.",
@@ -154,7 +154,7 @@
   ],
   [
     "-0300",
-    "Stoic psychology",
+    "Stoics propose a physical basis for the soul",
     "Mediterranean",
     "minor",
     "Stoic thinkers regarded the soul as corporeal and explained mental faculties within their account of nature.",
@@ -163,7 +163,7 @@
   ],
   [
     "-0300",
-    "Zhuangzi’s butterfly dream",
+    "Zhuangzi questions identity through a butterfly dream",
     "East Asia",
     "minor",
     "The Daoist text uses a dream of being a butterfly to question the boundaries of experience, waking life and identity.",
@@ -172,7 +172,7 @@
   ],
   [
     "-0250",
-    "Xunzi and the processes of mind",
+    "Xunzi links heart-mind to reasoning and action",
     "East Asia",
     "minor",
     "Xunzi understood the heart-mind as capable of perception, deliberation and directing action. His account emphasized learning and cultivation rather than simply accepting immediate feelings as moral guidance.",
@@ -181,7 +181,7 @@
   ],
   [
     "0050",
-    "Madhyamaka and the dependent self",
+    "Nāgārjuna challenges the idea of an independent self",
     "South Asia",
     "milestone",
     "Nāgārjuna's Madhyamaka philosophy developed an account of emptiness and dependent existence, questioning the idea of independently existing things, including a fixed self. Scholars differ on his precise dates; this is an approximate placement.",
@@ -190,7 +190,7 @@
   ],
   [
     "0250",
-    "Plotinus and levels of soul and intellect",
+    "Plotinus develops a hierarchy of soul and intellect",
     "Mediterranean",
     "minor",
     "Plotinus explored the relations of embodied life, soul and intellect within a broader metaphysical account. His ideas shaped later philosophical and religious discussions about inward awareness and the relation of mind to the body.",
@@ -199,7 +199,7 @@
   ],
   [
     "0400",
-    "Augustine on memory and inner awareness",
+    "Augustine investigates memory and inward experience",
     "Philosophy",
     "milestone",
     "Augustine treated the soul as central to perception and thought and examined memory, temporality and inward experience. His work connected earlier Platonist philosophy with Christian accounts of personhood.",
@@ -208,7 +208,7 @@
   ],
   [
     "0450",
-    "Yogācāra and the construction of experience",
+    "Yogācāra thinkers explain how cognition shapes experience",
     "South Asia",
     "minor",
     "Asaṅga, Vasubandhu and later Yogācāra thinkers investigated the structures of cognition, representation and experience. The tradition developed intricate theories of consciousness, including its continuity and underlying dispositions.",
@@ -217,7 +217,7 @@
   ],
   [
     "0650",
-    "Dharmakīrti and momentary cognition",
+    "Dharmakīrti examines perception and momentary cognition",
     "South Asia",
     "minor",
     "Dharmakīrti investigated perception, inference and the momentary character of particulars, engaging both Buddhist and non-Buddhist theories of mind.",
@@ -226,7 +226,7 @@
   ],
   [
     "0750",
-    "Śaṅkara and consciousness as nondual reality",
+    "Śaṅkara develops a nondual account of consciousness",
     "South Asia",
     "milestone",
     "Advaita Vedānta understands consciousness not merely as an attribute of an individual self, but as central to the nature of reality. Śaṅkara's eighth-century work elaborated this nondual interpretation of the Upanishads.",
@@ -235,7 +235,7 @@
   ],
   [
     "0930",
-    "Al-Fārābī on the faculties of the soul",
+    "Al-Fārābī distinguishes faculties of soul and intellect",
     "Islamic philosophy",
     "minor",
     "Al-Fārābī developed philosophical accounts of the soul and intellect informed by Greek thought, considering perception, thought and the intellectual life within a wider metaphysical framework.",
@@ -244,7 +244,7 @@
   ],
   [
     "1020",
-    "Avicenna’s Flying Man",
+    "Avicenna proposes the Flying Man thought experiment",
     "Islamic philosophy",
     "minor",
     "Avicenna imagined a human suspended without sensory input who would nevertheless recognize their own existence, exploring the nature of self-awareness.",
@@ -253,7 +253,7 @@
   ],
   [
     "1100",
-    "Mesoamerican relationships with the dead",
+    "Mesoamerican communities maintain bonds with ancestors",
     "Mesoamerica",
     "milestone",
     "Across pre-Columbian Mesoamerica, archaeological and historical evidence documents distinct traditions in which ancestors retained importance in social and ritual life. The date is representative rather than the origin of these diverse traditions.",
@@ -262,7 +262,7 @@
   ],
   [
     "1170",
-    "Averroes on soul and intellect",
+    "Averroes develops Aristotle's account of intellect",
     "Islamic philosophy",
     "minor",
     "Averroes commented extensively on Aristotle's psychology and investigated perception and intellect. His interpretations stimulated major debates in both Islamic and Latin philosophical traditions.",
@@ -271,7 +271,7 @@
   ],
   [
     "1180",
-    "Maimonides on mind and personhood",
+    "Maimonides connects philosophical psychology and theology",
     "Philosophy",
     "minor",
     "Moses Maimonides synthesized Jewish theology, medicine and philosophical psychology, drawing on Arabic and Greek intellectual traditions. His work examined intellectual capacities within a religious account of human life.",
@@ -280,7 +280,7 @@
   ],
   [
     "1190",
-    "Zhu Xi and Neo-Confucian mind cultivation",
+    "Zhu Xi links cultivation of mind with ethical knowledge",
     "East Asia",
     "minor",
     "Zhu Xi's Neo-Confucian synthesis connected the cultivation of the heart-mind with knowledge, ethical action and the underlying pattern of the world.",
@@ -289,7 +289,7 @@
   ],
   [
     "1270",
-    "Thomas Aquinas on body, soul and intellect",
+    "Aquinas develops an account of embodied soul and intellect",
     "Philosophy",
     "milestone",
     "Aquinas drew on Aristotle to examine the unity of the living person, how perception and intellectual thought relate, and which capacities belong to the embodied person. His work became a major reference point in later mind-body debates.",
@@ -298,7 +298,7 @@
   ],
   [
     "1516",
-    "Pomponazzi and the immortality debate",
+    "Pomponazzi questions philosophical proof of immortality",
     "Philosophy",
     "minor",
     "Pietro Pomponazzi published On the Immortality of the Soul, distinguishing what he accepted through faith from what could be established philosophically. He argued that intellectual activity depends in important ways on bodily processes.",
@@ -307,7 +307,7 @@
   ],
   [
     "1520",
-    "Wang Yangming and knowing through action",
+    "Wang Yangming links knowledge with moral action",
     "East Asia",
     "minor",
     "Wang Yangming developed a different Neo-Confucian approach emphasizing the mind and the relationship of knowing to moral action, challenging contemporaneous debates about the nature of self-cultivation.",
@@ -316,7 +316,7 @@
   ],
   [
     "1630",
-    "Mulla Sadra: soul, existence and transformation",
+    "Mulla Sadra proposes a soul that changes over time",
     "Islamic philosophy",
     "milestone",
     "Mulla Sadra brought philosophical argument, theology and mystical insight into a synthesis that considered the relation of soul to existence and change. It is a metaphysical account rather than an experimental result.",
@@ -325,7 +325,7 @@
   ],
   [
     "1641",
-    "Descartes and conscious thought",
+    "Descartes distinguishes thinking mind from body",
     "Philosophy",
     "milestone",
     "Descartes placed immediate awareness of thinking at the center of his inquiry into knowledge and the distinction between mind and body.",
@@ -334,7 +334,7 @@
   ],
   [
     "1677",
-    "Spinoza and the unity of mind and nature",
+    "Spinoza rejects mind and body as separate substances",
     "Philosophy",
     "minor",
     "In the Ethics, Spinoza challenged a separation of mind and body into independent substances. Mind and bodily existence were treated within his single-substance philosophical system.",
@@ -343,7 +343,7 @@
   ],
   [
     "1686",
-    "Leibniz and degrees of awareness",
+    "Leibniz proposes perception below reflective awareness",
     "Philosophy",
     "minor",
     "Leibniz's account allowed degrees of perception below reflective awareness. His distinction later became important in thinking about mental activity outside conscious attention.",
@@ -352,7 +352,7 @@
   ],
   [
     "1690",
-    "Locke and personal identity",
+    "Locke links personal identity to continuity of consciousness",
     "Philosophy",
     "minor",
     "Locke connected personal identity to continuity of consciousness, rather than assuming an unchanged underlying substance.",
@@ -361,7 +361,7 @@
   ],
   [
     "1714",
-    "Leibniz distinguishes perception from apperception",
+    "Leibniz distinguishes perception from self-awareness",
     "Philosophy",
     "milestone",
     "Leibniz explicitly distinguished perception from the reflective awareness of one's perceptions, a distinction that resonates with present-day debates about first-order experience and metacognition.",
@@ -370,7 +370,7 @@
   ],
   [
     "1739",
-    "Hume and the elusive enduring self",
+    "Hume challenges the existence of an enduring self",
     "Philosophy",
     "minor",
     "Hume examined whether introspection reveals a stable self or only changing perceptions. His challenge to a substantial self remains important in philosophy of personal identity.",
@@ -379,7 +379,7 @@
   ],
   [
     "1781",
-    "Kant and the unity of self-consciousness",
+    "Kant explains the unity of self-conscious experience",
     "Philosophy",
     "milestone",
     "Kant examined the conditions for unified experience, including how representations can be attributed to a single subject. His account distinguished the unity of experience from knowledge of oneself as a thing in itself.",
@@ -388,7 +388,7 @@
   ],
   [
     "1850",
-    "Measuring the speed of neural processing",
+    "Helmholtz measures the speed of nerve impulses",
     "Science",
     "minor",
     "Hermann von Helmholtz experimentally measured the speed of neural impulses. Such work helped make sensation and perception subjects of quantitative physiological research.",
@@ -397,7 +397,7 @@
   ],
   [
     "1860",
-    "Fechner introduces psychophysics",
+    "Fechner develops methods to measure subjective sensation",
     "Psychology",
     "milestone",
     "Gustav Fechner developed experimental methods for measuring relationships between physical stimulation and subjective sensation. This became an important foundation for studying experience quantitatively.",
@@ -406,7 +406,7 @@
   ],
   [
     "1872",
-    "Darwin and emotional continuity across species",
+    "Darwin traces emotional continuity across species",
     "Animal consciousness",
     "minor",
     "Darwin's work on expressions of emotion in humans and animals encouraged an evolutionary approach to mental capacities, contributing to later debates about whether and how other animals experience the world.",
@@ -415,7 +415,7 @@
   ],
   [
     "1874",
-    "Brentano and intentionality",
+    "Brentano identifies intentionality as a feature of mind",
     "Psychology",
     "minor",
     "Brentano emphasized the directedness of mental phenomena toward objects and examined inner perception. His work influenced scientific psychology and the phenomenological tradition.",
@@ -424,7 +424,7 @@
   ],
   [
     "1879",
-    "Wundt and experimental psychology",
+    "Wundt establishes an experimental psychology laboratory",
     "Psychology",
     "milestone",
     "Wundt established an experimental psychology laboratory at Leipzig. His research sought to systematically examine conscious processes and the organization of mental experience.",
@@ -433,7 +433,7 @@
   ],
   [
     "1882",
-    "Society for Psychical Research",
+    "Scientists establish the Society for Psychical Research",
     "Survival research",
     "milestone",
     "The Society for Psychical Research was founded in London to investigate reports of unusual mental phenomena through systematic inquiry.",
@@ -442,7 +442,7 @@
   ],
   [
     "1890",
-    "William James and experience",
+    "William James describes the stream of consciousness",
     "Psychology",
     "milestone",
     "James examined experience as an ongoing stream, helping establish consciousness as a subject of psychology.",
@@ -451,7 +451,7 @@
   ],
   [
     "1892",
-    "Albert Heim documents experiences during falls",
+    "Albert Heim documents altered awareness during falls",
     "Near-death research",
     "minor",
     "Heim collected accounts from climbers who survived dangerous falls, including reports of altered time, calm and unusual clarity. His observations preceded modern NDE terminology; the publication date refers to his Swiss Alpine Club article.",
@@ -460,7 +460,7 @@
   ],
   [
     "1896",
-    "Bergson explores perception, memory and spirit",
+    "Bergson publishes a theory of memory, perception and body",
     "Philosophy",
     "minor",
     "In Matter and Memory, Henri Bergson explored the relationship between bodily action, perception and memory. His dualistic framework became influential in debates concerning the relation of mental life to the physical world.",
@@ -469,7 +469,7 @@
   ],
   [
     "1903",
-    "Frederic Myers and the subliminal self",
+    "Myers's work proposes a subliminal self",
     "Survival research",
     "milestone",
     "Myers's posthumous Human Personality and Its Survival of Bodily Death collected psychical research case reports and proposed a subliminal self. The work was influential historically; its proposed survival interpretations remain contested.",
@@ -478,7 +478,7 @@
   ],
   [
     "1913",
-    "Van Eeden popularizes the term lucid dreaming",
+    "Van Eeden introduces the term lucid dreaming",
     "Sleep & dreams",
     "minor",
     "Frederik van Eeden described experiences of dreams in which the dreamer knows they are dreaming. Decades later, researchers would test dream awareness using deliberate signals during REM sleep.",
@@ -487,7 +487,7 @@
   ],
   [
     "1924",
-    "First human EEG recording",
+    "Hans Berger records the first human EEG",
     "Science",
     "minor",
     "Hans Berger recorded electrical activity from the human brain, opening a new way to examine brain activity during different mental states.",
@@ -496,7 +496,7 @@
   ],
   [
     "1930",
-    "Duke's early parapsychology laboratory",
+    "The Rhines begin controlled ESP testing at Duke",
     "Survival research",
     "milestone",
     "J. B. and Louisa Rhine pursued laboratory testing of claims of extrasensory perception at Duke, using controlled procedures and standardized materials. The historical existence of the program is documented; its disputed effects cannot be regarded as established.",
@@ -505,7 +505,7 @@
   ],
   [
     "1949",
-    "Neural systems supporting wakefulness",
+    "Moruzzi and Magoun link brainstem activity to arousal",
     "Science",
     "minor",
     "Moruzzi and Magoun investigated the brainstem systems associated with arousal and EEG activation, helping clarify physiological mechanisms of wakefulness and altered consciousness.",
@@ -514,7 +514,7 @@
   ],
   [
     "1953-09-04",
-    "REM sleep is identified",
+    "Aserinsky and Kleitman identify REM sleep",
     "Sleep & dreams",
     "milestone",
     "Eugene Aserinsky and Nathaniel Kleitman published observations of regularly recurring rapid eye movements during sleep. Their findings created a physiological basis for subsequent laboratory research on dreaming.",
@@ -522,8 +522,17 @@
     "99"
   ],
   [
+    "1957-05",
+    "Dement and Kleitman link dream recall to REM sleep",
+    "Sleep & dreams",
+    "milestone",
+    "Dement and Kleitman used awakenings during REM and non-REM sleep to compare dream recall. Recall was more frequent when participants were awakened during REM, making dreaming accessible to timed physiological experiments. REM is not the only state in which dreaming occurs.",
+    "https://pubmed.ncbi.nlm.nih.gov/13428941/",
+    "17"
+  ],
+  [
     "1962",
-    "Human split-brain research",
+    "Sperry's split-brain studies challenge unified awareness",
     "Science",
     "minor",
     "Researchers including Roger Sperry studied individuals with surgically separated cerebral hemispheres, prompting questions about the unity of conscious access and personal identity. Interpretations of whether consciousness is literally divided remain debated.",
@@ -532,7 +541,7 @@
   ],
   [
     "1967",
-    "UVA Division of Perceptual Studies",
+    "Ian Stevenson establishes UVA survival research division",
     "Survival research",
     "milestone",
     "Ian Stevenson established a research division at the University of Virginia for investigating experiences relevant to the mind–brain relationship and possible survival after death. The research program does not establish survival as a fact.",
@@ -541,7 +550,7 @@
   ],
   [
     "1971-10-02",
-    "Rees studies perceptions of deceased spouses",
+    "Rees finds nearly half of widowed people report encounters",
     "Bereavement & ADC",
     "milestone",
     "Interviews with 293 widowed people in mid-Wales found that almost half reported experiences involving their deceased spouse; these were often undisclosed to others.",
@@ -550,7 +559,7 @@
   ],
   [
     "1974",
-    "Nagel asks what it is like to be a bat",
+    "Nagel argues subjective experience has a first-person nature",
     "Animal consciousness",
     "minor",
     "Thomas Nagel argued that subjective experience cannot be captured simply by describing a creature's external behavior or physical structure. The question of what an experience is like from within became central to philosophy of consciousness.",
@@ -559,7 +568,7 @@
   ],
   [
     "1975",
-    "Raymond Moody and Life After Life",
+    "Moody popularizes near-death experiences in Life After Life",
     "Near-death research",
     "milestone",
     "Moody's popular book collected descriptions of unusual experiences around life-threatening events and popularized the phrase near-death experience. Subsequent researchers developed more standardized methods to examine those reports.",
@@ -568,7 +577,7 @@
   ],
   [
     "1978",
-    "Cognitive ethology and animal minds",
+    "Griffin establishes cognitive ethology as a research direction",
     "Animal consciousness",
     "minor",
     "Donald Griffin advocated studying animals' mental lives and coined the term cognitive ethology for this research program. He helped make animal consciousness a more explicit scientific question.",
@@ -577,7 +586,7 @@
   ],
   [
     "1981",
-    "Lucid dreams verified through eye signals",
+    "Lucid dreamers signal their awareness during REM sleep",
     "Sleep & dreams",
     "minor",
     "All five participants made pre-agreed signals indicating awareness of dreaming during physiologically confirmed REM sleep.",
@@ -586,7 +595,7 @@
   ],
   [
     "1983",
-    "A standardized NDE scale",
+    "Greyson introduces a standardized near-death experience scale",
     "Near-death research",
     "milestone",
     "Bruce Greyson published a structured scale for studying features of reported near-death experiences, supporting more consistent research across reports.",
@@ -595,7 +604,7 @@
   ],
   [
     "1985",
-    "Bereavement experiences in nursing-home residents",
+    "61% of interviewed nursing-home widows report encounters",
     "Bereavement & ADC",
     "minor",
     "Of 46 widows interviewed in two nursing homes, 28 (61%) reported experiences involving a deceased spouse; 24 of those 28 regarded the experience as helpful or good.",
@@ -604,7 +613,7 @@
   ],
   [
     "1988",
-    "Global workspace theory",
+    "Baars proposes the global workspace theory",
     "Science",
     "minor",
     "Bernard Baars proposed a model in which information becomes globally available to multiple cognitive processes.",
@@ -613,7 +622,7 @@
   ],
   [
     "1990",
-    "Crick and Koch reopen the neural study of consciousness",
+    "Crick and Koch propose a neural theory of consciousness",
     "Science",
     "milestone",
     "Francis Crick and Christof Koch argued for a neurobiological theory of consciousness, encouraging experimental inquiry into neural correlates of experience after decades in which consciousness had often been sidelined.",
@@ -622,7 +631,7 @@
   ],
   [
     "1995",
-    "Chalmers formulates the hard problem",
+    "Chalmers defines the hard problem of consciousness",
     "Philosophy",
     "minor",
     "David Chalmers distinguished explaining cognitive functions from explaining why physical processes are accompanied by subjective experience. That distinction continues to shape consciousness theory.",
@@ -630,8 +639,17 @@
     "108"
   ],
   [
+    "1996-04-18",
+    "Logothetis shows visual awareness can persist across eye switches",
+    "Science",
+    "milestone",
+    "Logothetis, Leopold and Sheinberg rapidly switched rival visual images between the eyes. A single perceived image could remain dominant despite multiple switches, supporting competition between visual representations rather than just between the eyes. This provided an experimental way to separate perceptual awareness from sensory input; it did not establish a complete theory of consciousness.",
+    "https://pubmed.ncbi.nlm.nih.gov/8602261/",
+    "48"
+  ],
+  [
     "1998",
-    "Global neuronal workspace",
+    "Dehaene and colleagues propose a global neuronal workspace",
     "Science",
     "minor",
     "Dehaene and colleagues developed a neural account relating conscious access to widespread communication among brain systems.",
@@ -640,7 +658,7 @@
   ],
   [
     "2001-02",
-    "Prospective cardiac-arrest NDE research",
+    "Cardiac arrest survivors report memories in a prospective study",
     "Near-death research",
     "minor",
     "Of 63 cardiac arrest survivors interviewed within a week, 11.1% reported memories; most of these had NDE characteristics.",
@@ -649,7 +667,7 @@
   ],
   [
     "2001-12-15",
-    "Near-death experiences after cardiac arrest",
+    "Van Lommel's team finds NDEs in 18% of arrest survivors",
     "Near-death research",
     "minor",
     "62 participants (18%) described NDEs; 41 (12%) met the study's core-experience definition. Duration of arrest and several tested clinical factors were not associated with reports.",
@@ -658,7 +676,7 @@
   ],
   [
     "2002-09-19",
-    "Out-of-body perception and brain stimulation",
+    "Brain stimulation induces an out-of-body-like illusion",
     "Science",
     "milestone",
     "Olaf Blanke and colleagues elicited an out-of-body-like illusion during localized brain stimulation in an epilepsy patient. The finding offers a model for certain experiences without establishing that all such reports have the same cause.",
@@ -667,7 +685,7 @@
   ],
   [
     "2003-12-05",
-    "Converging evidence for animal consciousness",
+    "Griffin and Speck identify evidence for animal awareness",
     "Animal consciousness",
     "minor",
     "Griffin and Speck reviewed convergent evidence from flexible behavior, memory, metacognition and communication, arguing that some animals likely have conscious experiences.",
@@ -676,7 +694,7 @@
   ],
   [
     "2005-05",
-    "Controlled testing of mediumship claims",
+    "Controlled mediumship tests find no supporting evidence",
     "Survival research",
     "minor",
     "Controlled tests of professional mediums found no support for genuine mediumistic ability under the methodology used.",
@@ -685,7 +703,7 @@
   ],
   [
     "2005-06",
-    "Four categories of after-death communication",
+    "Daggett documents four kinds of reported after-death encounters",
     "Bereavement & ADC",
     "minor",
     "Participants described encounters in dreams and visions, sightings, meaningful symbols, and finding lost objects.",
@@ -694,7 +712,7 @@
   ],
   [
     "2006-09-08",
-    "Detecting covert awareness using fMRI",
+    "Owen detects covert task-following through brain imaging",
     "Science",
     "milestone",
     "Adrian Owen and colleagues reported a patient diagnosed as being in a vegetative state who showed task-specific fMRI activation when instructed to imagine particular activities. This advanced investigation beyond behavioral assessment.",
@@ -703,7 +721,7 @@
   ],
   [
     "2007-08",
-    "Experimental out-of-body illusions",
+    "Ehrsson induces out-of-body illusions using sensory cues",
     "Science",
     "minor",
     "Henrik Ehrsson used multisensory manipulations to induce a changed sense of bodily location in volunteers. This demonstrated that experimentally manipulating sensory cues can alter experienced self-location.",
@@ -712,7 +730,7 @@
   ],
   [
     "2008",
-    "Integrated information theory",
+    "Tononi develops the integrated information theory",
     "Science",
     "milestone",
     "Tononi proposed that consciousness relates to the organization and integration of information within a system. Its assumptions remain debated.",
@@ -721,7 +739,7 @@
   ],
   [
     "2009-07",
-    "Past-life narratives under hypnosis",
+    "Hypnosis study links past-life narratives to suggestibility",
     "Survival research",
     "minor",
     "Production of past-life narratives varied with hypnotizability; content differed across cultural and religious contexts.",
@@ -730,7 +748,7 @@
   ],
   [
     "2009-09",
-    "EEG features of lucid dreaming",
+    "Voss identifies EEG features shared by lucid dreams and waking",
     "Sleep & dreams",
     "minor",
     "Voss and colleagues studied EEG characteristics of lucid dreaming, comparing aspects of waking and nonlucid REM sleep. The findings prompted further work on the brain states associated with dream awareness.",
@@ -739,7 +757,7 @@
   ],
   [
     "2009-12",
-    "Terminal lucidity in schizophrenia and dementia",
+    "Researchers compile 49 historical terminal lucidity reports",
     "Lucidity",
     "milestone",
     "The authors located 81 case references and retrieved 49 case reports, most recorded before 1849. They called for systematic investigation of the mechanisms underlying terminal lucidity.",
@@ -748,7 +766,7 @@
   ],
   [
     "2010",
-    "Deathbed visions in northern Kerala",
+    "Kerala families report deathbed encounters with the deceased",
     "Lucidity",
     "minor",
     "40 families reported unusual behavior or experiences; 30 patients were described as interacting with deceased relatives or displaying related behavior.",
@@ -757,7 +775,7 @@
   ],
   [
     "2010-02-18",
-    "Voluntary brain responses without visible movement",
+    "Five unresponsive patients demonstrate voluntary brain responses",
     "Science",
     "minor",
     "Five of 54 patients deliberately modulated brain activity in mental imagery tasks; one communicated yes/no answers using fMRI.",
@@ -766,7 +784,7 @@
   ],
   [
     "2011-07-20",
-    "Terminal lucidity case collection",
+    "Nahm and colleagues urge systematic study of terminal lucidity",
     "Lucidity",
     "minor",
     "Nahm, Greyson and colleagues reviewed historical and contemporary cases of terminal lucidity. They identified a need for systematic data collection and research on its underlying mechanisms.",
@@ -775,7 +793,7 @@
   ],
   [
     "2012",
-    "Cambridge Declaration on Consciousness",
+    "Neuroscientists recognize evidence for nonhuman consciousness",
     "Animal consciousness",
     "milestone",
     "A group of neuroscientists issued a declaration recognizing that neurological substrates associated with consciousness are not unique to humans. The statement stimulated scientific and ethical discussion about nonhuman experience.",
@@ -784,7 +802,7 @@
   ],
   [
     "2013",
-    "Measuring consciousness with brain complexity",
+    "Researchers introduce a brain-complexity index of consciousness",
     "Science",
     "milestone",
     "Researchers introduced the perturbational complexity index, investigating consciousness through the complexity of the brain’s response to stimulation rather than requiring verbal or motor responses.",
@@ -793,7 +811,7 @@
   ],
   [
     "2014",
-    "AWARE: awareness during cardiac arrest",
+    "AWARE researchers report one potentially verifiable recall",
     "Near-death research",
     "minor",
     "Study distinguished memory themes, NDE reports and explicit recall of resuscitation. Authors reported one potentially verifiable episode.",
@@ -802,7 +820,7 @@
   ],
   [
     "2014-01",
-    "Hospice patients' end-of-life dreams and visions",
+    "Hospice patients report comforting dreams of the deceased",
     "Lucidity",
     "minor",
     "Of 59 hospice participants in the final sample, most reported at least one dream or vision. Encounters featuring deceased people or pets were rated more comforting than other experiences.",
@@ -811,7 +829,7 @@
   ],
   [
     "2015-01-07",
-    "Blinded mediumship experiment replication",
+    "Blinded experiment reports results consistent with anomalous information",
     "Survival research",
     "minor",
     "A study extended a blinded mediumship-reading protocol. Researchers reported results they interpreted as anomalous information reception, while independent replication and alternative explanations remain important to evaluating such findings.",
@@ -820,7 +838,7 @@
   ],
   [
     "2016-04-26",
-    "Neuroimaging altered conscious states",
+    "Carhart-Harris maps brain activity during LSD experiences",
     "Science",
     "milestone",
     "Multimodal neuroimaging research investigated brain activity and connectivity in the LSD-associated altered state, using subjective reports alongside physiological measurements.",
@@ -829,7 +847,7 @@
   ],
   [
     "2019",
-    "Paradoxical lucidity in severe dementia",
+    "Researchers propose studying paradoxical lucidity in dementia",
     "Lucidity",
     "milestone",
     "Authors proposed that systematic confirmation could challenge assumptions about permanent loss of cognitive capacities and inform network-level hypotheses.",
@@ -838,7 +856,7 @@
   ],
   [
     "2019-04-06",
-    "Self-consciousness and brain-network connectivity",
+    "Psilocybin-assisted mindfulness alters self-experience and connectivity",
     "Science",
     "minor",
     "A controlled study examined changes in self-consciousness and connectivity associated with psilocybin-assisted mindfulness training, contributing to investigations of the neural correlates of altered self-experience.",
@@ -847,7 +865,7 @@
   ],
   [
     "2020-10-25",
-    "Integrative review of experiences of the deceased",
+    "Researchers synthesize evidence on bereavement-related perceptions",
     "Bereavement & ADC",
     "milestone",
     "Researchers synthesized findings across disciplines on sensory and quasi-sensory experiences in bereavement, including perceived presence and other reported sensations. They emphasized heterogeneous experiences and interpretations.",
@@ -856,7 +874,7 @@
   ],
   [
     "2020-11-06",
-    "Blinded mediumship: controls outperform mediums",
+    "Controls outperform mediums in a blinded classification test",
     "Survival research",
     "minor",
     "Overall accuracy exceeded chance, but controls drove the effect and performed better than mediums.",
@@ -865,7 +883,7 @@
   ],
   [
     "2021-02",
-    "Two-way communication during lucid dreams",
+    "Lucid dreamers answer questions in real time during REM",
     "Sleep & dreams",
     "minor",
     "Six people gave a total of 29 correct responses to questions while in REM sleep using predefined eye or facial signals.",
@@ -874,7 +892,7 @@
   ],
   [
     "2021-02",
-    "Sensory features of spontaneous ADC reports",
+    "Woollacott's team catalogs sensory features of reported ADCs",
     "Bereavement & ADC",
     "minor",
     "Researchers examined reported visual, tactile, auditory and olfactory sensations in spontaneous experiences described as after-death communications. The research systematically characterized reports rather than establishing their source.",
@@ -883,7 +901,7 @@
   ],
   [
     "2021-05-21",
-    "Sensory experiences of deceased spouses",
+    "Survey examines how bereaved spouses perceive the deceased",
     "Bereavement & ADC",
     "minor",
     "A survey of bereaved older adults explored how often sensory experiences of a deceased spouse were reported and their characteristics, expanding empirical work on continuing bonds.",
@@ -892,7 +910,7 @@
   ],
   [
     "2021-06-07",
-    "Triple-blind study of 38 mediumship readings",
+    "Sitters identify intended mediumship readings above chance",
     "Survival research",
     "minor",
     "Sitters identified 65.8% of intended readings versus a 50% baseline. The authors interpreted higher intended-reading accuracy as supporting an anomalous-information hypothesis.",
@@ -901,7 +919,7 @@
   ],
   [
     "2021-07",
-    "Attitudes toward after-death communications",
+    "Researchers examine how reported ADCs influence beliefs",
     "Bereavement & ADC",
     "minor",
     "Researchers studied reported after-death communication experiences and attitudes toward them. Their findings concern reported experiences, not independent confirmation of contact.",
@@ -910,7 +928,7 @@
   ],
   [
     "2022-12-12",
-    "Triple-blind mediumship research",
+    "Triple-blind study reports 65% intended-reading identification",
     "Survival research",
     "milestone",
     "Authors reported 65% identification of intended readings and higher mean global scores for intended than control readings.",
@@ -919,7 +937,7 @@
   ],
   [
     "2023-03",
-    "EEG and fMRI of DMT-related experience",
+    "Timmermann maps brain activity during DMT experiences",
     "Science",
     "minor",
     "Researchers combined EEG and functional MRI to investigate how brain activity changes during DMT-associated altered experience in a placebo-controlled design. The study probed neural correlates, not evidence of a separate realm.",
@@ -928,7 +946,7 @@
   ],
   [
     "2023-05-09",
-    "Brain activity during the dying process",
+    "Gamma activity rises in two of four dying patients",
     "Science",
     "minor",
     "Researchers studying EEG in four dying patients saw increased gamma activity and connectivity in two.",
@@ -937,7 +955,7 @@
   ],
   [
     "2023-07-07",
-    "AWARE II: consciousness during resuscitation",
+    "AWARE II documents recalled experiences during resuscitation",
     "Near-death research",
     "milestone",
     "28 survivors were interviewed; 11 reported relevant memories or perceptions. No participant identified the visual target; one identified the auditory target. Network activity consistent with consciousness was observed during CPR.",
@@ -946,7 +964,7 @@
   ],
   [
     "2024-04-19",
-    "New York Declaration on Animal Consciousness",
+    "Scientists affirm evidence for consciousness beyond humans",
     "Animal consciousness",
     "milestone",
     "Researchers signed a declaration supporting conscious experience in mammals and birds and recognizing a realistic possibility of conscious experience in other animals.",
@@ -955,7 +973,7 @@
   ],
   [
     "2024-08-14",
-    "Covert cognition in unresponsive patients",
+    "25% of behaviorally unresponsive patients show covert cognition",
     "Science",
     "minor",
     "60 of 241 behaviorally unresponsive participants (25%) produced activity meeting the study criteria for cognitive motor dissociation.",
@@ -964,7 +982,7 @@
   ],
   [
     "2024-08-30",
-    "Near-death and psychedelic experiences compared",
+    "Study finds overlap between NDEs and psychedelic experiences",
     "Near-death research",
     "minor",
     "Among 31 adults who reported both experiences, mystical features and some lasting effects overlapped. NDEs involved more disembodiment, whereas psychedelic experiences involved more visual imagery.",
@@ -972,17 +990,8 @@
     "134"
   ],
   [
-    "2025-01",
-    "Competing scientific theories",
-    "Science",
-    "minor",
-    "Global workspace, higher-order, recurrent processing and integrated information theories offer distinct explanations that continue to be investigated.",
-    "https://plato.stanford.edu/entries/consciousness-neuroscience/",
-    "17"
-  ],
-  [
     "2025-04-28",
-    "Near-death-like experiences among the bereaved",
+    "King describes NDE-like detachment among bereaved people",
     "Bereavement & ADC",
     "minor",
     "Researchers examined detachment experiences reported by bereaved people, including features resembling those described in near-death accounts.",
@@ -991,7 +1000,7 @@
   ],
   [
     "2025-04-30",
-    "COGITATE: competing consciousness theories tested",
+    "COGITATE tests and challenges two consciousness theories",
     "Science",
     "milestone",
     "The preregistered COGITATE collaboration recorded brain activity in 256 participants. Results supported some predictions but challenged core predictions of integrated information and global neuronal workspace theories.",
@@ -1000,7 +1009,7 @@
   ],
   [
     "2025-07",
-    "End-of-life dreams, visions and terminal lucidity",
+    "Review identifies research gaps in end-of-life experiences",
     "Lucidity",
     "minor",
     "A scoping review mapped research on end-of-life dreams and visions and terminal lucidity, identifying questions for further investigation.",
@@ -1009,7 +1018,7 @@
   ],
   [
     "2025-08",
-    "Prospective study of lucid episodes in dementia",
+    "Researchers prospectively document lucid episodes in dementia",
     "Lucidity",
     "minor",
     "An observational study documented and characterized episodes of unexpected lucidity in people with advanced dementia.",
@@ -1018,7 +1027,7 @@
   ],
   [
     "2025-08-25",
-    "Sensory experiences after bereavement",
+    "Longitudinal interviews trace perceived encounters after loss",
     "Bereavement & ADC",
     "milestone",
     "Ten interviews with four bereaved people over time explored how sensory experiences of the deceased shaped continuing bonds and meaning-making.",
@@ -1027,7 +1036,7 @@
   ],
   [
     "2025-10-25",
-    "Terminal lucidity witnessed in children",
+    "Caregivers report 11 pediatric terminal lucidity cases",
     "Lucidity",
     "minor",
     "Seven caregivers described 11 pediatric terminal lucidity cases, reporting effects on spiritual beliefs and interactions with others.",
@@ -1036,7 +1045,7 @@
   ],
   [
     "2025-11-26",
-    "Nurses’ reports of end-of-life dreams and visions",
+    "Nurses describe witnessing end-of-life dreams and visions",
     "Lucidity",
     "minor",
     "Eight nurses offered accounts of witnessing end-of-life dreams and visions, including awe and concern about sharing the experiences.",
@@ -1045,7 +1054,7 @@
   ],
   [
     "2026-01-18",
-    "New analysis of the near-death experience scale",
+    "Study finds strong agreement between two NDE scales",
     "Near-death research",
     "milestone",
     "In 705 self-identified NDE experiencers, the two NDE scales measured strongly overlapping constructs (corrected correlation 0.98); the original scale’s item hierarchy was reproduced.",
@@ -1054,7 +1063,7 @@
   ],
   [
     "2026-02-14",
-    "After-death communications and grieving",
+    "Review finds reported ADCs can help bereaved people make meaning",
     "Bereavement & ADC",
     "minor",
     "A qualitative systematic review of 14 studies (1,971 participants) found ADCs could support continuing bonds and meaning-making; some involved conflict or difficulty.",
@@ -1063,7 +1072,7 @@
   ],
   [
     "2026-04-30",
-    "Comparative investigation of near-death experiences",
+    "Argentine study compares NDE reports with and without clinical death",
     "Near-death research",
     "minor",
     "An online Argentine survey compared 196 respondents reporting medically diagnosed clinical death with 392 without that criterion. Shared NDE features and differences in processing distress were reported.",
@@ -1072,7 +1081,7 @@
   ],
   [
     "2026-05-06",
-    "Hippocampal processing under anesthesia",
+    "Researchers detect language processing in anesthetized hippocampus",
     "Science",
     "milestone",
     "High-density neural recording research examined language and pattern processing in the hippocampus under anesthesia. Detectable neural processing does not necessarily imply subjective awareness.",
@@ -1081,7 +1090,7 @@
   ],
   [
     "2026-05-13",
-    "Large survey of unexpected lucidity",
+    "Survey estimates unexpected lucidity in 43.6% of described dementia cases",
     "Lucidity",
     "minor",
     "A survey of 5,940 respondents estimated a weighted prevalence of unexpected lucidity of 43.6% among dementia patients described.",
@@ -1090,7 +1099,7 @@
   ],
   [
     "2026-07",
-    "Near-death experiences in intensive care",
+    "Review identifies lasting effects of ICU near-death experiences",
     "Near-death research",
     "minor",
     "A scoping review of seven ICU studies identified cognitive, emotional and transcendent NDE features, persistent vivid memories and spiritual needs in survivors.",
@@ -1099,7 +1108,7 @@
   ],
   [
     "2026-08-19",
-    "Psychedelic states and brain dynamics",
+    "Psilocybin study links brain dynamics with experience and context",
     "Science",
     "milestone",
     "In 62 adults assessed with fMRI and EEG, psilocybin-related brain dynamics exhibited context-dependent patterns linked to experiences of connectedness with the environment.",
@@ -1108,7 +1117,7 @@
   ],
   [
     "2026-10-15",
-    "New evidence on Neanderthal mortuary behavior",
+    "New Shanidar study strengthens evidence of Neanderthal burial",
     "Archaeology",
     "minor",
     "A Scientific Reports paper examined an additional individual from the Shanidar burial cluster, strengthening evidence of potentially meaningful mortuary behavior. It links contemporary archaeological research to long-running questions about our ancestors' relationship with death.",
@@ -1117,7 +1126,7 @@
   ],
   [
     "2026-10-19",
-    "The debate over AI consciousness",
+    "Seth, Block and Tononi argue against AI consciousness",
     "Philosophy",
     "minor",
     "A Nature opinion article explored the continuing debate over whether and how artificial systems could be considered conscious. It is a perspective, rather than experimental proof of machine awareness.",
@@ -1125,17 +1134,8 @@
     "47"
   ],
   [
-    "2026-11-04",
-    "The changing science of consciousness",
-    "Science",
-    "minor",
-    "Nature highlighted ongoing research and rival explanations of conscious experience, reflecting an active field without a settled theory.",
-    "https://www.nature.com/articles/d41586-026-03413-4",
-    "48"
-  ],
-  [
     "2026-11-19",
-    "Long-term experiences after cardiac arrest",
+    "Danish study finds NDEs in 6.1% of arrest survivors",
     "Near-death research",
     "milestone",
     "Among 738 Danish cardiac arrest survivors, 45 (6.1%) met NDE criteria. Reports were associated with spiritual needs and afterlife beliefs.",
@@ -1144,7 +1144,7 @@
   ],
   [
     "2026-11-19",
-    "Adult terminal lucidity research",
+    "Survey identifies 35 adult terminal lucidity reports",
     "Lucidity",
     "minor",
     "Of 68 caregiver or healthcare-provider survey responses, 35 met the terminal lucidity definition; episodes were reported across several medical conditions.",
@@ -1153,7 +1153,7 @@
   ],
   [
     "2026-11-25",
-    "EEG networks across consciousness states",
+    "EEG study distinguishes brain networks across awareness states",
     "Science",
     "minor",
     "EEG network patterns differed across physiological, sedated and disordered states. Twelve of 47 patients with disorders of consciousness fell into network clusters dominated by physiological states.",
@@ -1162,7 +1162,7 @@
   ],
   [
     "2026-12-01",
-    "Brain networks in disorders of consciousness",
+    "Brain imaging review finds limited consistent network evidence",
     "Science",
     "milestone",
     "A review identified 79 fMRI studies involving 2,521 patients, but only five supplied quantitative resting-state data. No overall disorder-of-consciousness or coma clusters survived correction; two medial frontal clusters did in a non-coma subgroup.",
@@ -1171,7 +1171,7 @@
   ],
   [
     "2026-12-02",
-    "The cortical basis of internal sensation",
+    "Mouse study links insular activity to internal sensory perception",
     "Science",
     "minor",
     "In mice trained to signal vagal sensory stimulation, insular-cortex activity tracked aspects of perception under uncertainty. The study differentiated detection from more difficult perceptual judgments.",
@@ -1180,7 +1180,7 @@
   ],
   [
     "2026-12-03",
-    "Brain-computer interfaces and covert awareness",
+    "Review of 84 studies maps methods to assess covert awareness",
     "Science",
     "minor",
     "A review of 84 studies considered biomarkers, command-following via brain-computer interfaces and emerging rehabilitation methods.",
@@ -1189,7 +1189,7 @@
   ],
   [
     "2026-12-07",
-    "Brain recordings during awakening from deep sleep",
+    "Brain recordings reveal sequential reactivation during awakening",
     "Sleep & dreams",
     "minor",
     "Intracranial EEG in seven patients across 114 awakenings showed sequential changes in cortical activity, with earlier changes in insula, hippocampus and certain frontal regions.",
@@ -1198,7 +1198,7 @@
   ],
   [
     "2026-12-18",
-    "Personalized whole-brain models of consciousness",
+    "Researchers simulate sustained effects of brain stimulation",
     "Science",
     "milestone",
     "A computational study used personalized whole-brain models to simulate sustained effects following stimulation in disorders of consciousness. The findings concern computer simulations, not established clinical recovery.",

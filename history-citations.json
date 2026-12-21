@@ -91,9 +91,11 @@
     "publication_date": "2023 Oct"
   },
   "17": {
-    "url": "https://plato.stanford.edu/entries/consciousness-neuroscience/",
-    "citation": "Stanford Encyclopedia of Philosophy — reference for Competing scientific theories.",
-    "review_status": "Previously linked historical or secondary reference; not independently re-reviewed in this update."
+    "url": "https://pubmed.ncbi.nlm.nih.gov/13428941/",
+    "citation": "W Dement, N Kleitman. The relation of eye movements during sleep to dream activity: an objective method for the study of dreaming. J Exp Psychol. 1957;53(5):339–346. doi:10.1037/h0048189. PMID:13428941.",
+    "pmid": "13428941",
+    "doi": "10.1037/h0048189",
+    "review_status": "Publication and original-paper excerpt reviewed; full text not assessed."
   },
   "18": {
     "url": "https://plato.stanford.edu/entries/jaina-philosophy/",
@@ -376,10 +378,11 @@
     "review_status": "Perspective / opinion, not an original experiment."
   },
   "48": {
-    "url": "https://www.nature.com/articles/d41586-026-03413-4",
-    "citation": "Amanda Heidt. Why are we conscious? Nature investigates the theories. Nature 659, S47–S49 (2026). doi:10.1038/d41586-026-03413-4.",
-    "doi": "10.1038/d41586-026-03413-4",
-    "review_status": "Journalism / research overview, not an experiment."
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8602261/",
+    "citation": "N K Logothetis, D A Leopold, D L Sheinberg. What is rivalling during binocular rivalry? Nature. 1996;380:621–624. doi:10.1038/380621a0. PMID:8602261.",
+    "pmid": "8602261",
+    "doi": "10.1038/380621a0",
+    "review_status": "Abstract reviewed; full text not assessed."
   },
   "49": {
     "url": "https://pubmed.ncbi.nlm.nih.gov/43129965/",
