@@ -51,21 +51,22 @@ for slug, name in [('sculptural-3d-blob','blob.js'),('shader-mesh-gradient','mes
 def controls(params):
     return ''.join(f'<input type="hidden" data-fx-param="{k}" data-fx-type="{ "number" if isinstance(v,(float,int)) else "color" if v.startswith("#") else "choice"}" value="{escape(str(v))}">' for k,v in params.items())
 
-def head(title,script=None):
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>{escape(title)}</title><link rel="stylesheet" href="/assets/styles.css">{f'<script defer src="/assets/effects/{script}"></script>' if script else ''}</head>'''
+def head(title,script=None,ripple=False):
+    ripple_script='<script src="/assets/effects/ripple.js"></script>' if ripple else ''
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>{escape(title)}</title><link rel="stylesheet" href="/assets/styles.css">{f'<script defer src="/assets/effects/{script}"></script>' if script else ''}{ripple_script}</head>'''
 
 def nav(current=''):
     active=' aria-current="page"' if current=="research" else ""
     return f'<header class="topbar"><a class="brand" href="/">Consciousness</a><nav aria-label="Research topics"><a href="/research/"{active}>All topics</a></nav></header>'
 
 params={'c1':'#01efac','c2':'#01cbae','c3':'#2082a6','c4':'#524096','c5':'#5f2a84','speed':1.48,'swirl':3,'grain':0}
-(SITE/'index.html').write_text(head('Consciousness','mesh.js')+f'''<body class="landing"><main class="landing-main"><article class="intro" data-fx="shader-mesh-gradient"><div class="fx-stage mesh-surface" aria-hidden="true"></div>{controls(params)}<h1><a href="/research/" aria-label="Consciousness — enter research">Consciousness</a></h1></article></main></body></html>''')
+(SITE/'index.html').write_text(head('Consciousness','mesh.js',ripple=True)+f'''<body class="landing" data-ripple-role="outgoing"><main class="landing-main"><article class="intro" data-fx="shader-mesh-gradient"><div class="fx-stage mesh-surface" aria-hidden="true"></div>{controls(params)}<h1><a data-ripple-link href="/research/" aria-label="Consciousness — enter research">Consciousness</a></h1></article></main></body></html>''')
 research=SITE/'research';research.mkdir(exist_ok=True)
 topics=json.loads((ROOT/'topics.json').read_text())
 assert len({t['slug'] for t in topics})==len(topics)
 assert len({(t['phase'],*t['scale'],t['tilt']) for t in topics})==len(topics)
 links=''.join(f'<a class="topic-link" href="/research/{t["slug"]}/"><div><h2>{escape(t["title"])}</h2><p>{escape(t["description"])}</p></div><span aria-hidden="true">↗</span></a>' for t in topics)
-(research/'index.html').write_text(head('Research · Consciousness')+f'<body>{nav("research")}<main class="directory"><h1>Research</h1><div class="topic-list">{links}</div></main></body></html>')
+(research/'index.html').write_text(head('Research · Consciousness',ripple=True)+f'<body data-ripple-role="incoming">{nav("research")}<main class="directory"><h1>Research</h1><div class="topic-list">{links}</div></main></body></html>')
 for t in topics:
     slug,title,description=t['slug'],t['title'],t['description']
     p={k:t[k] for k in ['wobble','freq','speed','pull','phase','tilt']}
