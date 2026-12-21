@@ -104,12 +104,32 @@ page='<!DOCTYPE html><html lang="en"><head><title>History of Consciousness</titl
 D=N/'static/datas'
 (D/'stories').mkdir(parents=True,exist_ok=True)
 rows=json.loads((ROOT/'history-content.json').read_text())
+citations=json.loads((ROOT/'history-citations.json').read_text())
+assert set(citations)=={row[6] for row in rows}, 'Every timeline entry must have a citation.'
 tag_colors={'Egypt':'#cfe3ec','East Asia':'#57f4f4','Islamic philosophy':'#ffcb52','South Asia':'#57f4f4','Mediterranean':'#57f48c','Philosophy':'#ffcb52','Psychology':'#ffa7e0','Science':'#cfe3ec','Near-death research':'#57f4f4','Bereavement & ADC':'#ffa7e0','Lucidity':'#cfe3ec','Survival research':'#ffcb52','Animal consciousness':'#57f48c','Sleep & dreams':'#c7bde9','Archaeology':'#cfe3ec','Mesopotamia':'#ffcb52','Mesoamerica':'#57f48c'}
 tags=[{'id':k,'name':k,'color':v} for k,v in tag_colors.items()]
 stories=[]
 for year,title,tag,typ,desc,source,id in rows:
     date=('-'+year[1:].zfill(6)+'-01-02' if year.startswith('-') else year+'-01-02' if len(year)==4 else year+'-02' if len(year)==7 else year)
     stories.append({'id':id,'title':title,'type':typ,'date':date,'tags':[tag],'authorId':tag,'thumbnail':''})
-    (D/'stories'/f'{id}.json').write_text(json.dumps({'medias':[],'text':html.escape(desc)+'<br><br><a href="'+source+'" target="_blank" rel="noopener">Source: '+('PubMed' if 'pubmed.ncbi' in source else 'British Museum' if 'britishmuseum' in source else 'Stanford Encyclopedia of Philosophy' if 'plato.stanford.edu' in source else 'Nature Portfolio' if 'nature.com' in source else 'New England Journal of Medicine' if 'nejm.org' in source else 'University of Virginia' if 'virginia.edu' in source else 'Society for Psychical Research' if 'spr.ac.uk' in source else 'New York Declaration on Animal Consciousness' if 'nydeclaration' in source else 'Smithsonian Institution' if 'si.edu' in source else 'Fitzwilliam Museum' if 'fitzmuseum.cam.ac.uk' in source else 'Australian Museum' if 'australian.museum' in source else 'Oxford Academic' if 'academic.oup.com' in source else 'Cambridge University Press' if 'cambridge.org' in source else 'Duke University Libraries' if 'library.duke.edu' in source else 'Concordia University' if 'concordia.ca' in source else 'Arizona State University' if 'embryo.asu.edu' in source else 'Frontiers' if 'frontiersin.org' in source else 'SAGE Journals' if 'sagepub.com' in source else 'ScienceDirect' if 'sciencedirect.com' in source else 'Primary source or scholarly reference')+'</a>'}))
+    ref=citations[id]
+    assert ref['url']==source and source.startswith('https://')
+    link=lambda url,label: '<a href="'+html.escape(url,quote=True)+'" target="_blank" rel="noopener noreferrer">'+html.escape(label)+'</a>'
+    paragraphs=[]
+    if ref.get('method'):
+        paragraphs.append('<strong>Study design:</strong> '+html.escape(ref['method']))
+    paragraphs.append(('<strong>Finding:</strong> ' if ref.get('method') or ref.get('limitations') else '')+html.escape(desc)+' '+link(source,'[1]'))
+    if ref.get('limitations'):
+        paragraphs.append('<strong>Limitations:</strong> '+html.escape(ref['limitations']))
+    citation='<strong>Reference [1]:</strong> '+link(source,ref['citation'])
+    if ref.get('online_publication'):
+        citation+='<br>First published online: '+html.escape(ref['online_publication'])
+    if ref.get('pmid'):
+        citation+='<br>'+link('https://pubmed.ncbi.nlm.nih.gov/'+ref['pmid']+'/', 'PubMed '+ref['pmid'])
+    if ref.get('doi'):
+        citation+=' · '+link('https://doi.org/'+ref['doi'], 'Publisher / DOI')
+    paragraphs.append(citation)
+    paragraphs.append('<em>'+html.escape(ref['review_status'])+'</em>')
+    (D/'stories'/f'{id}.json').write_text(json.dumps({'medias':[],'text':'<br><br>'.join(paragraphs)}))
 authors=[{'id':k,'name':k,'role':'&nbsp;','dep':'&nbsp;','seniority':'&nbsp;','loc':'&nbsp;'} for k in tag_colors]
 (D/'stories.json').write_text(json.dumps({'tags':tags,'authors':authors,'stories':stories}))

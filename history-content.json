@@ -544,7 +544,7 @@
     "Rees studies perceptions of deceased spouses",
     "Bereavement & ADC",
     "milestone",
-    "W. Dewi Rees interviewed 293 widowed people about sensory experiences involving their deceased spouses. This early medical study helped establish that such reports deserve systematic attention in bereavement research.",
+    "Interviews with 293 widowed people in mid-Wales found that almost half reported experiences involving their deceased spouse; these were often undisclosed to others.",
     "https://pubmed.ncbi.nlm.nih.gov/5096884/",
     "101"
   ],
@@ -580,7 +580,7 @@
     "Lucid dreams verified through eye signals",
     "Sleep & dreams",
     "minor",
-    "Research demonstrated that selected lucid dreamers could intentionally signal with their eyes while remaining in REM sleep, providing a method for connecting reports of dream awareness with physiological measurements.",
+    "All five participants made pre-agreed signals indicating awareness of dreaming during physiologically confirmed REM sleep.",
     "https://journals.sagepub.com/doi/10.2466/pms.1981.52.3.727",
     "105"
   ],
@@ -598,7 +598,7 @@
     "Bereavement experiences in nursing-home residents",
     "Bereavement & ADC",
     "minor",
-    "Researchers investigated sensory experiences involving deceased spouses among widowed nursing-home residents who were oriented to person, time and place, expanding clinical observations of bereavement phenomena.",
+    "Of 46 widows interviewed in two nursing homes, 28 (61%) reported experiences involving a deceased spouse; 24 of those 28 regarded the experience as helpful or good.",
     "https://pubmed.ncbi.nlm.nih.gov/4020000/",
     "106"
   ],
@@ -643,7 +643,7 @@
     "Prospective cardiac-arrest NDE research",
     "Near-death research",
     "minor",
-    "Sam Parnia and colleagues examined the incidence, characteristics and possible causes of NDE reports among cardiac-arrest survivors using interviews after resuscitation.",
+    "Of 63 cardiac arrest survivors interviewed within a week, 11.1% reported memories; most of these had NDE characteristics.",
     "https://pubmed.ncbi.nlm.nih.gov/11426476/",
     "109"
   ],
@@ -652,7 +652,7 @@
     "Near-death experiences after cardiac arrest",
     "Near-death research",
     "minor",
-    "A prospective Dutch study investigated near-death experiences among 344 successfully resuscitated cardiac-arrest patients.",
+    "62 participants (18%) described NDEs; 41 (12%) met the study's core-experience definition. Duration of arrest and several tested clinical factors were not associated with reports.",
     "https://pubmed.ncbi.nlm.nih.gov/11755611/",
     "23"
   ],
@@ -666,13 +666,31 @@
     "110"
   ],
   [
+    "2003-12-05",
+    "Converging evidence for animal consciousness",
+    "Animal consciousness",
+    "minor",
+    "Griffin and Speck reviewed convergent evidence from flexible behavior, memory, metacognition and communication, arguing that some animals likely have conscious experiences.",
+    "https://pubmed.ncbi.nlm.nih.gov/14658059/",
+    "128"
+  ],
+  [
     "2005-05",
     "Controlled testing of mediumship claims",
     "Survival research",
     "minor",
-    "Researchers evaluated alleged mediumship using controlled methods designed to reduce information leakage and subjective scoring. This work is important to the methodological debate, including negative and conflicting results.",
+    "Controlled tests of professional mediums found no support for genuine mediumistic ability under the methodology used.",
     "https://pubmed.ncbi.nlm.nih.gov/15969829/",
     "111"
+  ],
+  [
+    "2005-06",
+    "Four categories of after-death communication",
+    "Bereavement & ADC",
+    "minor",
+    "Participants described encounters in dreams and visions, sightings, meaningful symbols, and finding lost objects.",
+    "https://pubmed.ncbi.nlm.nih.gov/15883466/",
+    "129"
   ],
   [
     "2006-09-08",
@@ -702,6 +720,15 @@
     "15"
   ],
   [
+    "2009-07",
+    "Past-life narratives under hypnosis",
+    "Survival research",
+    "minor",
+    "Production of past-life narratives varied with hypnotizability; content differed across cultural and religious contexts.",
+    "https://pubmed.ncbi.nlm.nih.gov/19459088/",
+    "130"
+  ],
+  [
     "2009-09",
     "EEG features of lucid dreaming",
     "Sleep & dreams",
@@ -715,16 +742,25 @@
     "Terminal lucidity in schizophrenia and dementia",
     "Lucidity",
     "milestone",
-    "A literature survey examined accounts of unexpected recovery of mental clarity shortly before death in people with severe psychiatric and cognitive conditions. The historical case evidence helped define questions for later prospective research.",
+    "The authors located 81 case references and retrieved 49 case reports, most recorded before 1849. They called for systematic investigation of the mechanisms underlying terminal lucidity.",
     "https://pubmed.ncbi.nlm.nih.gov/20010032/",
     "115"
+  ],
+  [
+    "2010",
+    "Deathbed visions in northern Kerala",
+    "Lucidity",
+    "minor",
+    "40 families reported unusual behavior or experiences; 30 patients were described as interacting with deceased relatives or displaying related behavior.",
+    "https://pubmed.ncbi.nlm.nih.gov/21375116/",
+    "131"
   ],
   [
     "2010-02-18",
     "Voluntary brain responses without visible movement",
     "Science",
     "minor",
-    "Monti and colleagues investigated whether patients with disorders of consciousness could deliberately modulate brain activity, extending a method for detecting possible covert awareness.",
+    "Five of 54 patients deliberately modulated brain activity in mental imagery tasks; one communicated yes/no answers using fMRI.",
     "https://pubmed.ncbi.nlm.nih.gov/20130250/",
     "116"
   ],
@@ -760,7 +796,7 @@
     "AWARE: awareness during cardiac arrest",
     "Near-death research",
     "minor",
-    "A multicenter prospective study investigated recollections associated with resuscitation and used methods to test reports of awareness.",
+    "Study distinguished memory themes, NDE reports and explicit recall of resuscitation. Authors reported one potentially verifiable episode.",
     "https://pubmed.ncbi.nlm.nih.gov/25301715/",
     "25"
   ],
@@ -769,7 +805,7 @@
     "Hospice patients' end-of-life dreams and visions",
     "Lucidity",
     "minor",
-    "A longitudinal hospice study interviewed consenting patients about dream and vision content, frequency, and comfort or distress. It provided empirical evidence about experiences close to the end of life, rather than establishing a supernatural source.",
+    "Of 59 hospice participants in the final sample, most reported at least one dream or vision. Encounters featuring deceased people or pets were rated more comforting than other experiences.",
     "https://pubmed.ncbi.nlm.nih.gov/24410369/",
     "119"
   ],
@@ -796,7 +832,7 @@
     "Paradoxical lucidity in severe dementia",
     "Lucidity",
     "milestone",
-    "Researchers proposed a framework for studying unexpected episodes of meaningful communication and cognition in people with severe dementia.",
+    "Authors proposed that systematic confirmation could challenge assumptions about permanent loss of cognitive capacities and inform network-level hypotheses.",
     "https://pubmed.ncbi.nlm.nih.gov/31229433/",
     "26"
   ],
@@ -819,11 +855,20 @@
     "123"
   ],
   [
+    "2020-11-06",
+    "Blinded mediumship: controls outperform mediums",
+    "Survival research",
+    "minor",
+    "Overall accuracy exceeded chance, but controls drove the effect and performed better than mediums.",
+    "https://pubmed.ncbi.nlm.nih.gov/33166828/",
+    "132"
+  ],
+  [
     "2021-02",
     "Two-way communication during lucid dreams",
     "Sleep & dreams",
     "minor",
-    "Researchers reported experimental two-way communication with participants during REM sleep, including responses to questions while dreaming.",
+    "Six people gave a total of 29 correct responses to questions while in REM sleep using predefined eye or facial signals.",
     "https://pubmed.ncbi.nlm.nih.gov/33607035/",
     "27"
   ],
@@ -846,6 +891,15 @@
     "125"
   ],
   [
+    "2021-06-07",
+    "Triple-blind study of 38 mediumship readings",
+    "Survival research",
+    "minor",
+    "Sitters identified 65.8% of intended readings versus a 50% baseline. The authors interpreted higher intended-reading accuracy as supporting an anomalous-information hypothesis.",
+    "https://pubmed.ncbi.nlm.nih.gov/34147342/",
+    "133"
+  ],
+  [
     "2021-07",
     "Attitudes toward after-death communications",
     "Bereavement & ADC",
@@ -859,7 +913,7 @@
     "Triple-blind mediumship research",
     "Survival research",
     "milestone",
-    "A triple-blind investigation compared the accuracy of readings provided by people claiming mediumistic abilities. Its reported statistical findings require careful interpretation and independent replication; they do not establish the source of information.",
+    "Authors reported 65% identification of intended readings and higher mean global scores for intended than control readings.",
     "https://pubmed.ncbi.nlm.nih.gov/36507932/",
     "29"
   ],
@@ -877,7 +931,7 @@
     "Brain activity during the dying process",
     "Science",
     "minor",
-    "Researchers observed changes in gamma activity and connectivity in recordings from dying patients. These neural signals alone do not establish whether the patients experienced awareness.",
+    "Researchers studying EEG in four dying patients saw increased gamma activity and connectivity in two.",
     "https://pubmed.ncbi.nlm.nih.gov/37126719/",
     "30"
   ],
@@ -886,7 +940,7 @@
     "AWARE II: consciousness during resuscitation",
     "Near-death research",
     "milestone",
-    "The AWARE II multicenter study investigated reports of awareness and consciousness in the setting of cardiac arrest and resuscitation.",
+    "28 survivors were interviewed; 11 reported relevant memories or perceptions. No participant identified the visual target; one identified the auditory target. Network activity consistent with consciousness was observed during CPR.",
     "https://pubmed.ncbi.nlm.nih.gov/37423492/",
     "16"
   ],
@@ -904,9 +958,18 @@
     "Covert cognition in unresponsive patients",
     "Science",
     "minor",
-    "A multicenter study used brain imaging and EEG to investigate cognitive motor dissociation in 353 adults with disorders of consciousness, demonstrating the importance of assessing cognition beyond visible behavior.",
+    "60 of 241 behaviorally unresponsive participants (25%) produced activity meeting the study criteria for cognitive motor dissociation.",
     "https://www.nejm.org/doi/10.1056/NEJMoa2400645",
     "32"
+  ],
+  [
+    "2024-08-30",
+    "Near-death and psychedelic experiences compared",
+    "Near-death research",
+    "minor",
+    "Among 31 adults who reported both experiences, mystical features and some lasting effects overlapped. NDEs involved more disembodiment, whereas psychedelic experiences involved more visual imagery.",
+    "https://pubmed.ncbi.nlm.nih.gov/39220326/",
+    "134"
   ],
   [
     "2025-01",
@@ -931,7 +994,7 @@
     "COGITATE: competing consciousness theories tested",
     "Science",
     "milestone",
-    "An adversarial collaboration compared predictions of global neuronal workspace theory and integrated information theory. Findings challenged important predictions of both, advancing rather than settling the debate.",
+    "The preregistered COGITATE collaboration recorded brain activity in 256 participants. Results supported some predictions but challenged core predictions of integrated information and global neuronal workspace theories.",
     "https://www.nature.com/articles/s41586-025-08888-1",
     "34"
   ],
@@ -958,7 +1021,7 @@
     "Sensory experiences after bereavement",
     "Bereavement & ADC",
     "milestone",
-    "A longitudinal qualitative study investigated sensory and quasi-sensory experiences of deceased people among the bereaved and how those experiences are understood over time.",
+    "Ten interviews with four bereaved people over time explored how sensory experiences of the deceased shaped continuing bonds and meaning-making.",
     "https://pubmed.ncbi.nlm.nih.gov/40851548/",
     "37"
   ],
@@ -967,7 +1030,7 @@
     "Terminal lucidity witnessed in children",
     "Lucidity",
     "minor",
-    "Researchers examined caregivers’ experiences of witnessing terminal lucidity in children, expanding inquiry beyond adult and dementia populations.",
+    "Seven caregivers described 11 pediatric terminal lucidity cases, reporting effects on spiritual beliefs and interactions with others.",
     "https://pubmed.ncbi.nlm.nih.gov/41138256/",
     "38"
   ],
@@ -976,7 +1039,7 @@
     "Nurses’ reports of end-of-life dreams and visions",
     "Lucidity",
     "minor",
-    "Researchers investigated healthcare professionals’ observations of end-of-life dreams and visions in the context of patient care.",
+    "Eight nurses offered accounts of witnessing end-of-life dreams and visions, including awe and concern about sharing the experiences.",
     "https://pubmed.ncbi.nlm.nih.gov/41292346/",
     "39"
   ],
@@ -985,7 +1048,7 @@
     "New analysis of the near-death experience scale",
     "Near-death research",
     "milestone",
-    "Pehlivanova and colleagues used Rasch analysis to examine the measurement and ordering of NDE features across decades of reports.",
+    "In 705 self-identified NDE experiencers, the two NDE scales measured strongly overlapping constructs (corrected correlation 0.98); the original scale’s item hierarchy was reproduced.",
     "https://pubmed.ncbi.nlm.nih.gov/41554189/",
     "40"
   ],
@@ -994,7 +1057,7 @@
     "After-death communications and grieving",
     "Bereavement & ADC",
     "minor",
-    "A qualitative systematic review synthesized 14 studies involving 1,971 participants, exploring how reported after-death communications relate to bereavement, continuing bonds and meaning-making.",
+    "A qualitative systematic review of 14 studies (1,971 participants) found ADCs could support continuing bonds and meaning-making; some involved conflict or difficulty.",
     "https://pubmed.ncbi.nlm.nih.gov/41689509/",
     "41"
   ],
@@ -1003,7 +1066,7 @@
     "Comparative investigation of near-death experiences",
     "Near-death research",
     "minor",
-    "Gustavo Cia and Alejandro Parra published a comparative NDE investigation from Argentina, extending research across cultural and experiential contexts.",
+    "An online Argentine survey compared 196 respondents reporting medically diagnosed clinical death with 392 without that criterion. Shared NDE features and differences in processing distress were reported.",
     "https://pubmed.ncbi.nlm.nih.gov/42107354/",
     "42"
   ],
@@ -1021,7 +1084,7 @@
     "Large survey of unexpected lucidity",
     "Lucidity",
     "minor",
-    "Researchers used a nationally representative observer survey of 5,940 respondents to study reports of unexpected lucid episodes.",
+    "A survey of 5,940 respondents estimated a weighted prevalence of unexpected lucidity of 43.6% among dementia patients described.",
     "https://pubmed.ncbi.nlm.nih.gov/42126413/",
     "44"
   ],
@@ -1030,7 +1093,7 @@
     "Near-death experiences in intensive care",
     "Near-death research",
     "minor",
-    "A scoping review synthesized seven studies of NDEs in intensive care, investigating assessment, experiences and subsequent outcomes.",
+    "A scoping review of seven ICU studies identified cognitive, emotional and transcendent NDE features, persistent vivid memories and spiritual needs in survivors.",
     "https://pubmed.ncbi.nlm.nih.gov/42304181/",
     "45"
   ],
@@ -1039,7 +1102,7 @@
     "Psychedelic states and brain dynamics",
     "Science",
     "milestone",
-    "A study combined neuroimaging and EEG to investigate the role of context in psilocybin-related changes to brain activity across 62 participants.",
+    "In 62 adults assessed with fMRI and EEG, psilocybin-related brain dynamics exhibited context-dependent patterns linked to experiences of connectedness with the environment.",
     "https://www.nature.com/articles/s41586-026-10910-z",
     "46"
   ],
@@ -1075,7 +1138,7 @@
     "Long-term experiences after cardiac arrest",
     "Near-death research",
     "milestone",
-    "A Danish register-linked survey included 738 cardiac-arrest survivors, 45 of whom reported an NDE. Researchers examined reported long-term effects and spiritual outcomes.",
+    "Among 738 Danish cardiac arrest survivors, 45 (6.1%) met NDE criteria. Reports were associated with spiritual needs and afterlife beliefs.",
     "https://pubmed.ncbi.nlm.nih.gov/43129965/",
     "49"
   ],
@@ -1084,7 +1147,7 @@
     "Adult terminal lucidity research",
     "Lucidity",
     "minor",
-    "Researchers examined the circumstances and nature of terminal lucidity episodes reported in adults, contributing to an expanding empirical research area.",
+    "Of 68 caregiver or healthcare-provider survey responses, 35 met the terminal lucidity definition; episodes were reported across several medical conditions.",
     "https://pubmed.ncbi.nlm.nih.gov/43135025/",
     "50"
   ],
@@ -1093,7 +1156,7 @@
     "EEG networks across consciousness states",
     "Science",
     "minor",
-    "Research investigated spatial organization of EEG networks across physiological, sedated and disordered states of consciousness.",
+    "EEG network patterns differed across physiological, sedated and disordered states. Twelve of 47 patients with disorders of consciousness fell into network clusters dominated by physiological states.",
     "https://pubmed.ncbi.nlm.nih.gov/43084986/",
     "51"
   ],
@@ -1102,7 +1165,7 @@
     "Brain networks in disorders of consciousness",
     "Science",
     "milestone",
-    "A meta-analysis examined brain network disruption associated with disorders of consciousness, drawing together findings across studies.",
+    "A review identified 79 fMRI studies involving 2,521 patients, but only five supplied quantitative resting-state data. No overall disorder-of-consciousness or coma clusters survived correction; two medial frontal clusters did in a non-coma subgroup.",
     "https://pubmed.ncbi.nlm.nih.gov/43120117/",
     "52"
   ],
@@ -1111,7 +1174,7 @@
     "The cortical basis of internal sensation",
     "Science",
     "minor",
-    "Researchers investigated cortical processing of sensations originating inside the body, extending work on interoception and subjective experience.",
+    "In mice trained to signal vagal sensory stimulation, insular-cortex activity tracked aspects of perception under uncertainty. The study differentiated detection from more difficult perceptual judgments.",
     "https://www.nature.com/articles/s41586-026-11340-7",
     "53"
   ],
@@ -1120,7 +1183,7 @@
     "Brain-computer interfaces and covert awareness",
     "Science",
     "minor",
-    "A review examined brain-computer interface methods and candidate biomarkers for assessing patients with disorders of consciousness.",
+    "A review of 84 studies considered biomarkers, command-following via brain-computer interfaces and emerging rehabilitation methods.",
     "https://pubmed.ncbi.nlm.nih.gov/43130955/",
     "54"
   ],
@@ -1129,7 +1192,7 @@
     "Brain recordings during awakening from deep sleep",
     "Sleep & dreams",
     "minor",
-    "Researchers used intracranial recordings to investigate neural activity during awakening from human slow-wave sleep.",
+    "Intracranial EEG in seven patients across 114 awakenings showed sequential changes in cortical activity, with earlier changes in insula, hippocampus and certain frontal regions.",
     "https://pubmed.ncbi.nlm.nih.gov/43150846/",
     "55"
   ],
