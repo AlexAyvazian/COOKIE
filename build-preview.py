@@ -65,8 +65,8 @@ research=SITE/'research';research.mkdir(exist_ok=True)
 topics=json.loads((ROOT/'topics.json').read_text())
 assert len({t['slug'] for t in topics})==len(topics)
 assert len({(t['phase'],*t['scale'],t['tilt']) for t in topics})==len(topics)
-links=''.join(f'<a class="topic-link" href="/research/{t["slug"]}/"><div><h2>{escape(t["title"])}</h2><p>{escape(t["description"])}</p></div><span aria-hidden="true">↗</span></a>' for t in topics)
-(research/'index.html').write_text(head('Research · Consciousness',ripple=True)+f'<body data-ripple-role="incoming">{nav("research")}<main class="directory"><h1>Research</h1><div class="topic-list">{links}</div></main></body></html>')
+# Keep the adapted extracted history experience checked into site/research/index.html.
+assert (research/'index.html').is_file(), 'The extracted history experience is missing.'
 for t in topics:
     slug,title,description=t['slug'],t['title'],t['description']
     p={k:t[k] for k in ['wobble','freq','speed','pull','phase','tilt']}
