@@ -31,12 +31,14 @@ for slug, name in [('sculptural-3d-blob','blob.js'),('shader-mesh-gradient','mes
         assert b.count('clear:"#0a0a12",tone:!1')==1
         b=b.replace('clear:"#0a0a12",tone:!1','alpha:!0,tone:!1')
     if name=='mesh.js':
-        # Extend the original four-point mesh with one equally weighted fifth point.
-        # Keep the original noise, time, grain and swirl implementation unchanged.
+        # Keep the vendor bundle intact and adapt only its fragment and fifth uniform.
+        # The renderer itself (LinearSRGBColorSpace) stays unchanged.
+        source=(ROOT/'vendor'/slug/'src/effects/shader-mesh-gradient.js').read_text()
+        original=source.split('const FRAG=`',1)[1].split('`;',1)[0]
+        custom=(ROOT/'landing-mesh.frag').read_text().strip()
+        assert b.count(original)==1
+        b=b.replace(original,custom)
         replacements=[
-            ('float wa=1./pow(distance(p,a)', 'vec2 e=vec2(uAspect*(.5+.37*sin(t*.25+2.1)),.5+.37*cos(t*.32+1.7));\n float wa=1./pow(distance(p,a)'),
-            ('wd=1./pow(distance(p,d)+.05,2.);','wd=1./pow(distance(p,d)+.05,2.),we=1./pow(distance(p,e)+.05,2.);'),
-            ('(uC1*wa+uC2*wb+uC3*wc+uC4*wd)/(wa+wb+wc+wd)', '(uC1*wa+uC2*wb+uC3*wc+uC4*wd+uC5*we)/(wa+wb+wc+wd+we)'),
             ('uC4:{value:t("c4")},uSwirl:', 'uC4:{value:t("c4")},uC5:{value:t("c5")},uSwirl:'),
             ('["c1","c2","c3","c4"].forEach', '["c1","c2","c3","c4","c5"].forEach'),
         ]
