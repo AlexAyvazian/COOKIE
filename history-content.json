@@ -63,6 +63,15 @@
     "1"
   ],
   [
+    "-1000",
+    "Ancient Iranian religion develops beliefs about judgment after death",
+    "Philosophy",
+    "milestone",
+    "Zoroastrian traditions describe the soul crossing the Chinvat Bridge after death and being judged according to its conduct. The date indicates the broad early Iranian historical period; exact dates of these teachings are uncertain. This is historical religious evidence, not an empirical account.",
+    "https://history.yale.edu/sites/default/files/files/hansen-path-buddhism-turfan.pdf#page=9",
+    "221"
+  ],
+  [
     "-0800",
     "The Upanishads explore the self and ultimate reality",
     "South Asia",
@@ -70,6 +79,24 @@
     "The early Upanishadic traditions explore the relationship of the self, experience and ultimate reality. Different schools later interpreted these ideas in different ways.",
     "https://plato.stanford.edu/entries/personhood-india/",
     "2"
+  ],
+  [
+    "-0750",
+    "Homer describes Odysseus speaking with the dead",
+    "Mediterranean",
+    "milestone",
+    "In Book 11 of the Odyssey, Odysseus encounters the shades of deceased people, including his mother. The narrative preserves an early Greek conception of the dead as retaining aspects of identity. This is a literary account, not documented communication.",
+    "https://pressbooks.bccampus.ca/greekromanmyth/chapter/the-underworld/",
+    "165"
+  ],
+  [
+    "-0600",
+    "Eleusinian initiates seek a blessed existence after death",
+    "Mediterranean",
+    "milestone",
+    "The mysteries of Demeter and Persephone offered initiates a ritual relationship to death and renewed life. The cult existed across centuries; its origins and secret ceremonies cannot be securely reconstructed.",
+    "https://www.metmuseum.org/essays/mystery-cults-in-the-greek-and-roman-world",
+    "166"
   ],
   [
     "-0550",
@@ -126,6 +153,42 @@
     "4"
   ],
   [
+    "-0400",
+    "Orphic gold tablets give the dead instructions for their journey",
+    "Mediterranean",
+    "milestone",
+    "Inscribed gold leaves buried with initiates record instructions for navigating the realm of the dead, reflecting traditions of personal salvation and rebirth. These are material evidence of religious beliefs, not of the survival of consciousness.",
+    "https://www.metmuseum.org/essays/mystery-cults-in-the-greek-and-roman-world",
+    "167"
+  ],
+  [
+    "-0400",
+    "Hippocratic physicians locate mental activity in the brain",
+    "Science",
+    "milestone",
+    "The Hippocratic medical tradition sought natural explanations for seizures and attributed mental functions to the brain. This established a competing approach to accounts invoking supernatural causes.",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7304406/",
+    "168"
+  ],
+  [
+    "-0385",
+    "Plato presents Socrates’ arguments for an immortal soul in Phaedo",
+    "Philosophy",
+    "milestone",
+    "Plato dramatizes the final hours of Socrates and develops arguments about recollection, the nature of the soul and what happens at bodily death. This is philosophical reasoning, not an empirical demonstration.",
+    "https://plato.stanford.edu/entries/afterlife/",
+    "169"
+  ],
+  [
+    "-0380",
+    "Plato recounts the Myth of Er and the choice of another life",
+    "Mediterranean",
+    "milestone",
+    "At the end of the Republic, the warrior Er returns from apparent death and recounts judgment, a journey beyond earthly life and souls selecting future lives. Plato uses the story to discuss justice and ethical choice; it is an ancient literary analogue to some motifs in later reported NDEs, not a clinical case.",
+    "https://plato.stanford.edu/archives/fall2023/entries/plato-myths/",
+    "170"
+  ],
+  [
     "-0350",
     "Aristotle defines soul as the principle of living beings",
     "Mediterranean",
@@ -151,6 +214,15 @@
     "Aristotle's writing on dreams describes the possibility of knowing that one is dreaming while asleep, anticipating a phenomenon now studied experimentally as lucid dreaming.",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6451677/",
     "66"
+  ],
+  [
+    "-0306",
+    "Epicurus proposes that sensation ends when the body dies",
+    "Philosophy",
+    "milestone",
+    "Epicurus established his school in Athens and argued that the soul is composed of material constituents whose separation at death ends sensation. His argument opposed Platonic immortality and offered an alternative explanation of mental life.",
+    "https://plato.stanford.edu/entries/epicurus/",
+    "171"
   ],
   [
     "-0300",
@@ -180,6 +252,42 @@
     "67"
   ],
   [
+    "-0164",
+    "The Book of Daniel describes resurrection of the dead",
+    "Mediterranean",
+    "milestone",
+    "Daniel 12 develops a vision of the dead awakening to differing destinies. Scholars generally date the final form to the second century BCE; it became an important early expression of individual resurrection in Jewish apocalyptic literature.",
+    "https://www.mdpi.com/2077-1444/10/4/233",
+    "172"
+  ],
+  [
+    "-0055",
+    "Lucretius argues that the soul cannot survive bodily death",
+    "Mediterranean",
+    "milestone",
+    "In De rerum natura, the Roman poet develops Epicurean arguments that the mind and soul depend on material processes and dissolve at death. His poem brings a naturalistic account of consciousness into Roman literature.",
+    "https://plato.stanford.edu/archives/sum2026/entries/lucretius/",
+    "173"
+  ],
+  [
+    "-0051",
+    "Cicero portrays the soul’s cosmic journey in the Dream of Scipio",
+    "Mediterranean",
+    "milestone",
+    "The conclusion of Cicero’s De re publica depicts Scipio meeting deceased relatives in a dream and learning about the soul’s place in the cosmos. It adapts Greek philosophical themes into Roman civic and moral thought.",
+    "https://assets.cambridge.org/97813166/30785/excerpt/9781316630785_excerpt.pdf#page=8",
+    "174"
+  ],
+  [
+    "-0019",
+    "Virgil depicts Aeneas meeting his dead father in the underworld",
+    "Mediterranean",
+    "milestone",
+    "Book VI of the Aeneid describes Aeneas’ descent into the realm of the dead and Anchises’ account of the destiny of souls, purification and rebirth. It synthesizes earlier Greek and Roman traditions.",
+    "https://classicalstudies.org/aeneid-book-vi-vergil%E2%80%99s-dream-afterlife",
+    "175"
+  ],
+  [
     "0050",
     "Nāgārjuna challenges the idea of an independent self",
     "South Asia",
@@ -187,6 +295,33 @@
     "Nāgārjuna's Madhyamaka philosophy developed an account of emptiness and dependent existence, questioning the idea of independently existing things, including a fixed self. Scholars differ on his precise dates; this is an approximate placement.",
     "https://plato.stanford.edu/entries/twotruths-india/",
     "68"
+  ],
+  [
+    "0055",
+    "Paul articulates bodily resurrection in First Corinthians",
+    "Mediterranean",
+    "milestone",
+    "Paul’s letter addresses disagreement about the resurrection of the dead, distinguishing the present body from a transformed spiritual body. This became a foundational Christian account distinct from a simple immortal-soul doctrine.",
+    "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/paul-and-the-parousia-1-corinthians-155057-and-2-corinthians-515/9763AC3C01DCD1B1FC34F66CECDD81C6",
+    "176"
+  ],
+  [
+    "0100",
+    "Plutarch connects moral development with reincarnation",
+    "Mediterranean",
+    "milestone",
+    "Writing in the Roman imperial era, Plutarch revisits the Platonist view that bodily death releases the soul and describes reincarnation and ethical consequences in his dialogues. These are philosophical and religious narratives.",
+    "https://plato.stanford.edu/entries/plutarch/",
+    "177"
+  ],
+  [
+    "0170",
+    "Galen advances the brain-centered account of sensation and thought",
+    "Science",
+    "milestone",
+    "Galen’s medical observations and anatomical work helped establish the brain as central to sensory and motor functions and mental activity. His account shaped medicine for centuries even though many anatomical and physiological details were later revised.",
+    "https://pubmed.ncbi.nlm.nih.gov/11618827/",
+    "178"
   ],
   [
     "0250",
@@ -297,6 +432,15 @@
     "79"
   ],
   [
+    "1350",
+    "Tibetan Buddhist texts guide consciousness through death and rebirth",
+    "South Asia",
+    "milestone",
+    "The Bardo Thodol, associated with the fourteenth-century treasure revealer Karma Lingpa, presents instructions to be read to the dying and deceased through intermediate states. It documents a distinctive religious approach to the continuity of awareness; the traditional account is not an empirical finding.",
+    "https://folkways-media.si.edu/docs/folkways/artwork/SFW40583.pdf#page=20",
+    "179"
+  ],
+  [
     "1516",
     "Pomponazzi questions philosophical proof of immortality",
     "Philosophy",
@@ -378,6 +522,24 @@
     "86"
   ],
   [
+    "1758",
+    "Swedenborg publishes Heaven and Hell",
+    "Survival research",
+    "milestone",
+    "Emanuel Swedenborg describes a spiritual world, purported encounters with spirits and life after bodily death. His writings influenced later Western religious movements and Spiritualism. They record his theological claims and reported visions rather than controlled observations.",
+    "https://swedenborg.org/wp-content/uploads/2017/11/SF_SwedenborgSampler.pdf#page=15",
+    "180"
+  ],
+  [
+    "1779",
+    "Mesmer proposes animal magnetism",
+    "Psychology",
+    "milestone",
+    "Franz Anton Mesmer attributed unusual bodily and mental responses to a hypothetical universal fluid. His practices helped stimulate subsequent investigations of suggestion, trance and altered states; the proposed fluid lacked experimental support.",
+    "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-western-mysticism-and-esotericism/mesmer-and-animal-magnetism/8C3484A471E523CC3334C08495432939",
+    "181"
+  ],
+  [
     "1781",
     "Kant explains the unity of self-conscious experience",
     "Philosophy",
@@ -385,6 +547,33 @@
     "Kant examined the conditions for unified experience, including how representations can be attributed to a single subject. His account distinguished the unity of experience from knowledge of oneself as a thing in itself.",
     "https://plato.stanford.edu/entries/kant-mind/",
     "87"
+  ],
+  [
+    "1784",
+    "French royal commissioners challenge animal magnetism",
+    "Science",
+    "milestone",
+    "A commission including Benjamin Franklin tested claims about animal magnetism and attributed observed effects to imagination rather than a demonstrated magnetic fluid. The investigation illustrates the emergence of controlled testing of extraordinary claims.",
+    "https://www.ishhypnosis.org/encyclopedia/franz-antoine-mesmer-and-animal-magnetism-2026/",
+    "182"
+  ],
+  [
+    "1843",
+    "James Braid publishes a physiological account of hypnosis",
+    "Psychology",
+    "milestone",
+    "In Neurypnology, Braid examined trance and nervous sleep in relation to animal magnetism and developed hypnosis as an alternative framework. His approach helped redirect claims about unusual states toward physiological and psychological mechanisms.",
+    "https://content.www.wellcomecollection.org/works/demkv24m",
+    "222"
+  ],
+  [
+    "1848-03-31",
+    "The Fox sisters’ alleged spirit raps ignite modern Spiritualism",
+    "Survival research",
+    "milestone",
+    "The Hydesville events in New York drew public attention to purported communication with the dead. Séances spread widely, leading to a religious movement and eventually organized scientific investigations. Later public allegations of trickery made the original claims controversial.",
+    "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-western-mysticism-and-esotericism/spiritualism/05E5B0C76747A99C46708965D8BE035C",
+    "183"
   ],
   [
     "1850",
@@ -396,6 +585,24 @@
     "88"
   ],
   [
+    "1857",
+    "Allan Kardec codifies Spiritism in The Spirits’ Book",
+    "Survival research",
+    "milestone",
+    "Kardec compiled questions and answers attributed to spirits through multiple mediums, proposing survival, reincarnation and moral development across lives. He sought consistency among communications, but this did not constitute independent controlled verification of their origin.",
+    "https://cei-spiritistcouncil.com/wp-content/uploads/2020/03/The-Spirits-Book.pdf#page=21",
+    "184"
+  ],
+  [
+    "1858-04-01",
+    "Kardec establishes the Parisian Society for Spiritist Studies",
+    "Survival research",
+    "milestone",
+    "Kardec created an organization for exchanging and examining purported spirit communications, alongside his periodical Revue Spirite. This gave Spiritism an institutional and publishing infrastructure.",
+    "https://abelsidney.pro.br/acervodigital/reviewenglish.pdf#page=9",
+    "185"
+  ],
+  [
     "1860",
     "Fechner develops methods to measure subjective sensation",
     "Psychology",
@@ -403,6 +610,42 @@
     "Gustav Fechner developed experimental methods for measuring relationships between physical stimulation and subjective sensation. This became an important foundation for studying experience quantitatively.",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3185290/",
     "89"
+  ],
+  [
+    "1861",
+    "Kardec publishes The Mediums’ Book",
+    "Survival research",
+    "milestone",
+    "Kardec systematized his movement’s account of mediumship, alleged spirit manifestations and how practitioners might evaluate communications. This was a doctrinal and methodological contribution to Spiritism, not scientific validation of mediumship.",
+    "https://cei-spiritistcouncil.com/wp-content/uploads/2020/03/The-Spirits-Book.pdf#page=21",
+    "186"
+  ],
+  [
+    "1864",
+    "Kardec publishes The Gospel According to Spiritism",
+    "Survival research",
+    "milestone",
+    "Kardec connected Christian ethics with a doctrine of spiritual evolution, reincarnation and individual responsibility. The work helped consolidate the ethical and religious dimension of Spiritism.",
+    "https://cei-spiritistcouncil.com/wp-content/uploads/2020/03/The-Spirits-Book.pdf#page=21",
+    "187"
+  ],
+  [
+    "1865",
+    "Kardec publishes Heaven and Hell",
+    "Survival research",
+    "minor",
+    "Kardec sets out the Spiritist interpretation of postmortem moral consequences and includes reports attributed to deceased persons. This expands his system’s account of the afterlife.",
+    "https://cei-spiritistcouncil.com/wp-content/uploads/2020/03/The-Spirits-Book.pdf#page=21",
+    "188"
+  ],
+  [
+    "1868",
+    "Kardec publishes Genesis",
+    "Survival research",
+    "minor",
+    "Kardec attempts to reconcile Spiritist ideas with scientific developments and religious tradition. The work illustrates the nineteenth-century aspiration to bridge science and spirituality, rather than establishing that its metaphysical claims were correct.",
+    "https://cei-spiritistcouncil.com/wp-content/uploads/2020/03/The-Spirits-Book.pdf#page=21",
+    "189"
   ],
   [
     "1872",
@@ -423,6 +666,24 @@
     "91"
   ],
   [
+    "1874",
+    "Chemist William Crookes publishes experiments on Spiritualist claims",
+    "Survival research",
+    "milestone",
+    "The distinguished chemist reported investigations of mediums and alleged psychic forces in Researches in the Phenomena of Spiritualism. The reports prompted controversy over controls, interpretation and possible deception.",
+    "https://www.cambridge.org/core/books/researches-in-the-phenomena-of-spiritualism/7297A652E18B91EC7554C9314FC007EA",
+    "190"
+  ],
+  [
+    "1875",
+    "Blavatsky and Olcott establish the Theosophical Society",
+    "Survival research",
+    "milestone",
+    "Helena Blavatsky, Henry Steel Olcott and colleagues founded a society seeking to compare religions, philosophies and claims about hidden dimensions of human nature. It helped popularize ideas about spiritual evolution and reincarnation in Western audiences.",
+    "https://www.theosophical.org/about/theosophy",
+    "191"
+  ],
+  [
     "1879",
     "Wundt establishes an experimental psychology laboratory",
     "Psychology",
@@ -441,6 +702,33 @@
     "20"
   ],
   [
+    "1885",
+    "William James and colleagues establish the American Society for Psychical Research",
+    "Survival research",
+    "milestone",
+    "The ASPR created a U.S. institutional counterpart for examining unusual mental experiences, including mediumship and alleged information transfer. This brought psychologists and other investigators into a structured research community.",
+    "https://aspr.com/about",
+    "192"
+  ],
+  [
+    "1886",
+    "Psychical researchers publish over 700 reports in Phantasms of the Living",
+    "Survival research",
+    "milestone",
+    "Edmund Gurney, Frederic Myers and Frank Podmore compiled reports of apparitions, sensory experiences and hypnotic experiments to evaluate possible thought transference. The collection advanced systematic case gathering but depended heavily on retrospective testimony.",
+    "https://open-data.spr.ac.uk/articles/ghosts-and-apparitions-psi-research-overview/",
+    "193"
+  ],
+  [
+    "1888",
+    "Margaret Fox publicly repudiates the original spirit raps",
+    "Survival research",
+    "milestone",
+    "Margaret Fox publicly claimed that the rappings had been produced by physical trickery; her later statements were inconsistent. Her confession intensified disputes about the reliability of séance demonstrations and the need for controls.",
+    "https://www.smithsonianmag.com/history/a-very-common-delusion-spiritualism-and-the-fox-sisters-97825064/",
+    "194"
+  ],
+  [
     "1890",
     "William James describes the stream of consciousness",
     "Psychology",
@@ -457,6 +745,15 @@
     "Heim collected accounts from climbers who survived dangerous falls, including reports of altered time, calm and unusual clarity. His observations preceded modern NDE terminology; the publication date refers to his Swiss Alpine Club article.",
     "https://psi-encyclopedia.spr.ac.uk/sites/default/files/ebook/article/near-death_experience_-252.pdf",
     "93"
+  ],
+  [
+    "1894",
+    "The Society for Psychical Research publishes its Census of Hallucinations",
+    "Psychology",
+    "milestone",
+    "Henry Sidgwick and colleagues conducted a large survey of reported waking hallucinations and examined apparent coincidences with deaths. This moved some questions about apparitions toward population sampling, though retrospective reports and chance estimates remained limitations.",
+    "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/census-hallucinations",
+    "195"
   ],
   [
     "1896",
@@ -495,6 +792,33 @@
     "21"
   ],
   [
+    "1924",
+    "Harry Houdini publishes his investigation of séance deception",
+    "Survival research",
+    "milestone",
+    "In A Magician Among the Spirits, Houdini documents deceptive methods and disputes claims made by some mediums. This is a significant historical example of the need to distinguish purported anomalous communication from ordinary mechanisms.",
+    "https://wwws.loc.gov/rr/rarebook/coll/122.html",
+    "196"
+  ],
+  [
+    "1926",
+    "William Barrett publishes Death-Bed Visions",
+    "Near-death research",
+    "milestone",
+    "Physicist and SPR founder William Barrett compiled reports of visions around death, often involving deceased people. His case collection helped establish deathbed experiences as a distinct subject of investigation, although it did not establish their cause.",
+    "https://psi-encyclopedia.spr.ac.uk/sites/default/files/ebook/article/deathbed_visions_research-348.pdf#page=7",
+    "197"
+  ],
+  [
+    "1927",
+    "Teilhard de Chardin and Édouard Le Roy develop the noosphere concept",
+    "Philosophy",
+    "milestone",
+    "Le Roy introduced the noosphere in lectures at the Collège de France, building on discussions with Teilhard and the work of Vladimir Vernadsky. The concept describes human thought and collective activity as an emerging planetary layer; its formulations differed among the thinkers.",
+    "https://www.zfl-berlin.org/files/zfl/downloads/publikationen/forum_begriffsgeschichte/ZfL_FIB_3_2014_2_Nordblad.pdf#page=5",
+    "198"
+  ],
+  [
     "1930",
     "The Rhines begin controlled ESP testing at Duke",
     "Survival research",
@@ -502,6 +826,42 @@
     "J. B. and Louisa Rhine pursued laboratory testing of claims of extrasensory perception at Duke, using controlled procedures and standardized materials. The historical existence of the program is documented; its disputed effects cannot be regarded as established.",
     "https://exhibits.library.duke.edu/exhibits/show/parapsychology/about-the-exhibit",
     "97"
+  ],
+  [
+    "1932-07-09",
+    "Chico Xavier publishes his first book of purported spirit-authored poetry",
+    "Survival research",
+    "milestone",
+    "The Brazilian medium’s Parnaso de além-túmulo was published by the Brazilian Spiritist Federation, with poems attributed to deceased authors. It illustrates the growth of Kardecist Spiritism in Brazil; the attribution of authorship remained a claim.",
+    "https://literaturabrasileira.ufsc.br/documentos?id=226506",
+    "199"
+  ],
+  [
+    "1934",
+    "J. B. Rhine publishes Extra-Sensory Perception",
+    "Survival research",
+    "milestone",
+    "Rhine reported statistical card-guessing experiments and sought to establish replicable laboratory methods for investigating purported information transfer. The methods and claims generated a durable debate over controls and reproducibility.",
+    "https://parapsychology.org/wp-content/uploads/2023/12/Introduction-to-Parapsychology.pdf#page=20",
+    "200"
+  ],
+  [
+    "1936",
+    "Carl Jung lectures on the collective unconscious",
+    "Psychology",
+    "milestone",
+    "Jung distinguished the hypothesized collective unconscious from personal memories, proposing shared psychological patterns or archetypes. This was a theoretical account of psychological structure, not proof that individual minds communicate.",
+    "https://web.english.upenn.edu/~cavitch/pdf-library/Jung_CollectiveUnconscious.pdf#page=2",
+    "201"
+  ],
+  [
+    "1937",
+    "Rhine and McDougall launch the Journal of Parapsychology",
+    "Survival research",
+    "milestone",
+    "The journal provided a specialist publication venue for experiments and discussion of alleged psi phenomena. Institutional development made methods and claims easier to exchange and criticize.",
+    "https://open-data.spr.ac.uk/articles/jb-rhine/",
+    "202"
   ],
   [
     "1949",
@@ -513,6 +873,15 @@
     "98"
   ],
   [
+    "1952",
+    "Carl Jung publishes his theory of synchronicity",
+    "Psychology",
+    "milestone",
+    "Following exchanges with physicist Wolfgang Pauli, Jung proposed meaningful coincidences that he interpreted as not causally connected. The theory belongs to the history of psychology and philosophy; it does not experimentally establish an acausal mechanism.",
+    "https://press.princeton.edu/books/ebook/9781400839162/synchronicity",
+    "203"
+  ],
+  [
     "1953-09-04",
     "Aserinsky and Kleitman identify REM sleep",
     "Sleep & dreams",
@@ -520,6 +889,24 @@
     "Eugene Aserinsky and Nathaniel Kleitman published observations of regularly recurring rapid eye movements during sleep. Their findings created a physiological basis for subsequent laboratory research on dreaming.",
     "https://pubmed.ncbi.nlm.nih.gov/13089671/",
     "99"
+  ],
+  [
+    "1955",
+    "Teilhard proposes evolutionary convergence toward the Omega Point",
+    "Philosophy",
+    "milestone",
+    "Published posthumously, The Phenomenon of Man presents evolution as a process toward increasing complexity and reflective consciousness, culminating in a proposed Omega Point. This is a philosophical and theological interpretation of evolution, not a verified prediction or finding about consciousness after death.",
+    "https://link.springer.com/chapter/10.1007/978-3-030-84570-4_7",
+    "204"
+  ],
+  [
+    "1957",
+    "Researchers organize the Parapsychological Association",
+    "Survival research",
+    "milestone",
+    "J. B. Rhine helped organize a professional association for researchers studying claimed telepathy, clairvoyance and related phenomena. It increased opportunities for organized scholarly discussion.",
+    "https://open-data.spr.ac.uk/articles/jb-rhine/",
+    "205"
   ],
   [
     "1957-05",
@@ -567,6 +954,24 @@
     "22"
   ],
   [
+    "1969",
+    "The Parapsychological Association gains AAAS affiliation",
+    "Survival research",
+    "milestone",
+    "The AAAS accepted the Parapsychological Association as an affiliate. This was organizational recognition of a research community, not scientific endorsement of every claim it investigates.",
+    "https://archives.parapsych.org/bitstream/123456789/93/1/Mindfield%206%281%29.pdf#page=36",
+    "206"
+  ],
+  [
+    "1969",
+    "Maslow, Grof and Sutich help establish transpersonal psychology",
+    "Psychology",
+    "milestone",
+    "The new approach extended humanistic psychology to include spiritual, mystical and transformative experiences. The Journal of Transpersonal Psychology began publication in 1969, providing a specialized venue for the field.",
+    "https://www.atpweb.org/jtparchive/trps-14-82-01-037.pdf#page=4",
+    "207"
+  ],
+  [
     "1971-10-02",
     "Rees finds nearly half of widowed people report encounters",
     "Bereavement & ADC",
@@ -574,6 +979,24 @@
     "Interviews with 293 widowed people in mid-Wales found that almost half reported experiences involving their deceased spouse; these were often undisclosed to others.",
     "https://pubmed.ncbi.nlm.nih.gov/5096884/",
     "101"
+  ],
+  [
+    "1972",
+    "U.S. intelligence begins funding investigations of remote viewing",
+    "Survival research",
+    "milestone",
+    "Declassified CIA records trace a sequence of government-sponsored projects investigating whether people could describe distant or hidden targets without ordinary sensory access. The projects used several names, including SCANATE, GRILL FLAME, CENTER LANE, SUN STREAK and STAR GATE. The existence of the research is documented; effectiveness is disputed.",
+    "https://www.cia.gov/readingroom/docs/DOC_0005284227.pdf#page=2",
+    "208"
+  ],
+  [
+    "1973",
+    "Apollo astronaut Edgar Mitchell establishes the Institute of Noetic Sciences",
+    "Survival research",
+    "milestone",
+    "After Apollo 14, Mitchell founded IONS as a nonprofit intended to investigate consciousness and extraordinary human experiences. It created a dedicated center for research and public education on these questions.",
+    "https://noetic.org/media-kit/",
+    "209"
   ],
   [
     "1974",
@@ -585,6 +1008,15 @@
     "102"
   ],
   [
+    "1974-10-18",
+    "Targ and Puthoff publish sensory-shielded experiments in Nature",
+    "Survival research",
+    "milestone",
+    "Researchers at Stanford Research Institute reported tests of allegedly anomalous information transfer under sensory shielding. Publication helped bring the subject into a prominent scientific journal; subsequent assessments disputed whether the results established a reliable phenomenon.",
+    "https://pubmed.ncbi.nlm.nih.gov/4423858/",
+    "210"
+  ],
+  [
     "1975",
     "Raymond Moody publishes Life After Life",
     "Near-death research",
@@ -592,6 +1024,15 @@
     "Physician and philosopher Raymond Moody gathered accounts of people who described unusual experiences near death. His 1975 book helped establish a shared vocabulary for the reports, bringing them to a large public audience and inspiring subsequent systematic investigations. The book is a collection and interpretation of narratives, not a controlled experiment.",
     "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/recommended-books",
     "103"
+  ],
+  [
+    "1977",
+    "Osis and Haraldsson publish cross-cultural deathbed observations",
+    "Near-death research",
+    "milestone",
+    "In At the Hour of Death and associated research, Karlis Osis and Erlendur Haraldsson compared observations from physicians and nurses in the United States and India. The research broadened deathbed vision inquiry beyond individual Western reports; the data were observational and retrospective.",
+    "https://psi-encyclopedia.spr.ac.uk/articles/karlis-osis/",
+    "211"
   ],
   [
     "1977-11",
@@ -610,6 +1051,15 @@
     "Donald Griffin advocated studying animals' mental lives and coined the term cognitive ethology for this research program. He helped make animal consciousness a more explicit scientific question.",
     "https://plato.stanford.edu/archives/spr2024/entries/consciousness-animal/index.html",
     "104"
+  ],
+  [
+    "1979",
+    "Robert Jahn founds Princeton Engineering Anomalies Research",
+    "Survival research",
+    "milestone",
+    "The PEAR laboratory studied whether human intention could be associated with changes in physical random systems. Its experimental work sought measurable effects, but the interpretation and independent replicability of such effects were contested.",
+    "https://noosphere.princeton.edu/papers/pdf/GCP.Explore.pdf#page=2",
+    "212"
   ],
   [
     "1980",
@@ -729,6 +1179,24 @@
     "108"
   ],
   [
+    "1995-07-01",
+    "Congress directs transfer of STAR GATE to the CIA for evaluation",
+    "Survival research",
+    "milestone",
+    "The Defense Intelligence Agency program was transferred to the CIA under a congressional directive. The CIA commissioned an evaluation of the research and potential intelligence applications. This documents official interest, not official confirmation of psychic abilities.",
+    "https://www.cia.gov/readingroom/docs/CIA-RDP96-00791R000100150002-0.pdf#page=1",
+    "213"
+  ],
+  [
+    "1995-09-29",
+    "CIA-commissioned review recommends ending intelligence remote-viewing research",
+    "Survival research",
+    "milestone",
+    "The commissioned American Institutes for Research review considered experimental studies and operational use. Reviewers differed over how to interpret statistical findings, and the assessment did not find sufficiently reliable actionable intelligence value to justify continuation. The program ended rather than producing an accepted proof of remote viewing.",
+    "https://irp.fas.org/program/collect/air1995.pdf#page=1",
+    "214"
+  ],
+  [
     "1996-04-18",
     "Logothetis shows visual awareness can persist across eye switches",
     "Science",
@@ -765,6 +1233,15 @@
     "145"
   ],
   [
+    "1998",
+    "Global Consciousness Project begins collecting random-number data",
+    "Survival research",
+    "milestone",
+    "Roger Nelson and collaborators set up a network of random-number generators to test associations with collective events. The project’s reported statistical patterns remain disputed and do not establish a shared consciousness field.",
+    "https://noosphere.princeton.edu/papers/pdf/GCP.exec.summary.pdf#page=1",
+    "215"
+  ],
+  [
     "2001-02",
     "Sam Parnia begins prospective cardiac-arrest NDE research",
     "Near-death research",
@@ -772,6 +1249,15 @@
     "Parnia, Waller, Yeates and Fenwick interviewed 63 survivors within a week of cardiac arrest. Seven recalled experiences; most of these met NDE criteria. The work helped move research from self-selected narratives toward prospective hospital-based studies.",
     "https://pubmed.ncbi.nlm.nih.gov/11426476/",
     "109"
+  ],
+  [
+    "2001-12-05",
+    "CIA asks National Archives to appraise STAR GATE records",
+    "Survival research",
+    "milestone",
+    "The CIA requested archival appraisal of program material spanning the 1970s through the 1990s, documenting the transition from classified research activity to historical records available for scrutiny.",
+    "https://www.cia.gov/readingroom/docs/DOC_0005284228.pdf#page=1",
+    "216"
   ],
   [
     "2001-12-15",
@@ -873,6 +1359,15 @@
     "163"
   ],
   [
+    "2008",
+    "Beischel and Boccuzzi establish the Windbridge Institute",
+    "Survival research",
+    "milestone",
+    "Julie Beischel and Mark Boccuzzi created an independent research organization investigating mediumship and related experiences, developing blinded methods to assess claims of accurate information about deceased persons.",
+    "https://windbridge.org/papers/brief_2sided_WindbridgeInstituteGeneralSci2015.pdf#page=2",
+    "217"
+  ],
+  [
     "2008-09-10",
     "University of Southampton announces the international AWARE study",
     "Near-death research",
@@ -927,6 +1422,15 @@
     "116"
   ],
   [
+    "2011-03",
+    "Daryl Bem publishes experiments claiming retroactive influences on cognition",
+    "Survival research",
+    "milestone",
+    "Bem reported experiments interpreted as evidence of precognition, provoking widespread debate about statistical methods and reproducibility. This is a reported experimental claim, not established evidence of future perception.",
+    "https://pubmed.ncbi.nlm.nih.gov/21280961/",
+    "218"
+  ],
+  [
     "2011-07-20",
     "Nahm and colleagues urge systematic study of terminal lucidity",
     "Lucidity",
@@ -943,6 +1447,15 @@
     "A group of neuroscientists issued a declaration recognizing that neurological substrates associated with consciousness are not unique to humans. The statement stimulated scientific and ethical discussion about nonhuman experience.",
     "https://plato.stanford.edu/entries/consciousness-animal/",
     "118"
+  ],
+  [
+    "2012-03-14",
+    "Independent researchers fail to replicate a Bem precognition experiment",
+    "Survival research",
+    "milestone",
+    "Ritchie, Wiseman and French reported three unsuccessful attempts to reproduce one of Bem’s retroactive recall experiments. The result illustrates the importance of independent replication before interpreting statistical anomalies as new mental capabilities.",
+    "https://pubmed.ncbi.nlm.nih.gov/22432019/",
+    "219"
   ],
   [
     "2013",
@@ -1087,6 +1600,15 @@
     "Charlotte Martial, Bruce Greyson, Steven Laureys and collaborators developed a 20-item instrument named the NDE-C scale to improve measurement of reported NDE content. The authors reported good reliability and validity, updating the research tools first developed in the 1980s.",
     "https://pubmed.ncbi.nlm.nih.gov/33227590/",
     "154"
+  ],
+  [
+    "2021",
+    "Bigelow Institute organizes a contest on evidence for survival",
+    "Survival research",
+    "milestone",
+    "The BICS essay competition invited arguments for the persistence of consciousness after bodily death. It brought attention and private funding to survival-related research and synthesis. The winning essays were advocacy and assessment, not independent experiments demonstrating survival.",
+    "https://www.bigelowinstitute.org/judging.html",
+    "220"
   ],
   [
     "2021-02",
