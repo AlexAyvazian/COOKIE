@@ -29,6 +29,9 @@ rep('this._targetScroll+=ze(.01*t.deltaY,-5,5),this._targetScroll=ze(this._targe
 # Follow the extracted mandoline's actual 3D elevation, not a new 2D path. Same original damped orbit and look-at.
 rep('this._height+=.1*(this._targetHeight-this._height)', 'this.manager.scene.timeline.mandoline.evaluate([this._tscroll/this.manager.scene.timeline.mandoline.line_length,0],this._wavePosition||(this._wavePosition=De.vec3.create()),this._waveNormal||(this._waveNormal=De.vec3.create())),this._height+=.1*(ze(this._targetHeight+.30*ze((this._wavePosition[1]||0)/1.8,-1,1),-.56,.56)-this._height)')
 rep('re.store.timeline.progress=this.cam.x/200','re.store.timeline.progress=this.cam.x/Math.max(1,this.manager.scene.timeline.maxX)')
+# Bound rendered ribbon tiles using the complete camera frustum, not two intersections with the x-axis.
+# The latter can reverse or exclude visible tiles while the eased camera looks ahead during scrolling.
+rep("getViewBounds(){const t=this.scene.cameras.mainCamera;Mo(Lu,t._wmatrix),Du.origin.set(t._wposition),t.unproject(Tu,Au),De.vec3.subtract(Tu,Tu,t._wposition),De.vec3.cross(Du.normal,Tu,Lu),Io(Tu,Iu,Du);let e=Tu[0];t.unproject(Tu,Su),De.vec3.subtract(Tu,Tu,t._wposition),De.vec3.cross(Du.normal,Tu,Lu),Io(Tu,Iu,Du);let n=Tu[0];wo.drawGuizmo(Tu);const r=t.x;return e=Math.max(e,r-50),n=Math.min(n,r+50),[e-2,n+2]}","getViewBounds(){const t=this.scene.cameras.mainCamera,r=t.x;let e=r-2,n=r+2;for(const x of [-1,1])for(const y of [-1,1])for(const z of [-1,1]){t.unproject(Tu,[x,y,z]);if(Number.isFinite(Tu[0])){e=Math.min(e,Tu[0]);n=Math.max(n,Tu[0])}}return[e-2,n+2]}")
 # The original 1→2 scene camera tween drops the timeline and brings forward its sphere renderer.
 
 # Remove unused Nasdaq navigation, branded header, cookies and recordings from the mounted experience.
