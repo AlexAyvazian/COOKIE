@@ -43,7 +43,7 @@ def nav(current=''):
     active=' aria-current="page"' if current=="research" else ""
     return f'<header class="topbar"><a class="brand" href="/">Consciousness</a><nav aria-label="Research topics"><a href="/research/"{active}>All topics</a></nav></header>'
 
-params={'c1':'#2438b2','c2':'#3255dd','c3':'#22aabd','c4':'#6653c8','speed':.24,'swirl':.85,'grain':.035}
+params={'c1':'#b1dd8c','c2':'#7c3aed','c3':'#00c7fc','c4':'#fffb00','speed':1.48,'swirl':2.55,'grain':0.06}
 (SITE/'index.html').write_text(head('Consciousness','mesh.js')+f'''<body class="landing"><main class="landing-main"><article class="intro" data-fx="shader-mesh-gradient"><div class="fx-stage mesh-surface" aria-hidden="true"></div>{controls(params)}<h1><a href="/research/" aria-label="Consciousness — enter research">Consciousness</a></h1></article></main></body></html>''')
 research=SITE/'research';research.mkdir(exist_ok=True)
 topics=json.loads((ROOT/'topics.json').read_text())
