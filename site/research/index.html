@@ -108,6 +108,16 @@ html,body {font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro
 #story.bubble-story .bubble-story__mobile-nav{position:absolute;bottom:3vh;left:6vw;right:6vw;display:flex;justify-content:space-between;z-index:4}
 #story.bubble-story .bubble-story__mobile-nav a{color:#fff!important;font-size:14px;text-decoration:underline;padding:10px}
 @media(max-width:900px){#story.bubble-story .bubble-story__main{width:min(88vw,650px);top:12vh;bottom:13vh;padding:10px 12px}#story.bubble-story .bubble-story__title{font-size:clamp(25px,5.4vw,38px)}#story.bubble-story .bubble-story__summary{font-size:18px}}
+</style><style id="bubble-fit-style">
+#story.bubble-story .bubble-story__main{top:49%;bottom:auto;transform:translate(-50%,-50%);width:min(54vw,54vh);height:min(53vw,53vh);padding:5px 12px;overflow:hidden;justify-content:center;align-items:center;gap:10px}
+#story.bubble-story .bubble-story__inner{width:100%;margin:0;min-height:0;max-height:100%;flex:0 1 auto;overflow:auto;overscroll-behavior:contain;padding:3px 5px;box-sizing:border-box;scrollbar-width:thin;scrollbar-color:#ffffff45 transparent}
+#story.bubble-story .bubble-story__title{font-size:clamp(20px,3.2vmin,34px);line-height:1.13;margin:0 0 12px}
+#story.bubble-story .bubble-story__meta{font-size:12px;line-height:1.3;margin:0 0 10px}
+#story.bubble-story .bubble-story__summary{font-size:clamp(15px,1.95vmin,20px);line-height:1.35;margin:0 0 9px}
+#story.bubble-story .bubble-story__details{font-size:13px;margin:7px auto 0}
+#story.bubble-story .bubble-story__references{font-size:clamp(14px,1.8vmin,18px);line-height:1.4}
+#story.bubble-story .bubble-story__source{flex:none;align-self:center;font-size:14px;padding:9px 17px;white-space:nowrap}
+@media(max-width:1023px){#story.bubble-story .bubble-story__main{width:min(60vw,60vh);height:min(59vw,59vh);padding:3px 6px;gap:6px}#story.bubble-story .bubble-story__title{font-size:clamp(18px,4.3vmin,28px);margin-bottom:8px}#story.bubble-story .bubble-story__meta{font-size:10px;margin-bottom:6px}#story.bubble-story .bubble-story__summary{font-size:clamp(13px,3.2vmin,17px);line-height:1.3}#story.bubble-story .bubble-story__source{font-size:12px;padding:7px 12px}#story.bubble-story .bubble-story__details{font-size:12px}}
 </style></head><body data-ripple-role="incoming"><div id="app"><div id="loader"><svg id='loader-lines' width="188" height="31" xmlns="http://www.w3.org/2000/svg">
         <g transform="translate(0, 15.5)">
           <ellipse cx="1.5" cy="0" rx="1.5" ry="1.5" fill="white"/>
