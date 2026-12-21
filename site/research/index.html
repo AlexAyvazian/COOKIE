@@ -89,6 +89,13 @@ html,body {font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro
 @keyframes portal-rise{0%,28%{opacity:0;transform:translate(-50%,35vh)}100%{opacity:1;transform:translate(-50%,0)}}
 @media(max-width:760px){.history-title{top:10vh;left:4vw;right:4vw}.history-title h1{font-size:clamp(30px,8vw,58px)}.history-portals{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:42vw;align-content:start;top:18vh;bottom:1vh;width:96vw}.history-portal{width:42vw;height:42vw;font-size:clamp(13px,3.5vw,18px);padding:10%}.topics-heading{top:10vh}.topics-back{top:2vh}}
 @media(prefers-reduced-motion:reduce){.history-portals{animation:none;}}
+
+/* Category forms use the extracted milestone ring elements. */
+.hotspot:is([data-band="Near-death research"],[data-band="Survival research"],[data-band="Bereavement & ADC"],[data-band="Lucidity"]) .ellipse {border-color:#a9f7ff!important;}
+.hotspot:is([data-band="Near-death research"],[data-band="Survival research"],[data-band="Bereavement & ADC"],[data-band="Lucidity"]) .e2 {border-width:2px!important;box-shadow:0 0 15px #9cecff66;}
+.hotspot:is([data-band="Science"],[data-band="Psychology"],[data-band="Animal consciousness"],[data-band="Sleep & dreams"]) .e2 {border-style:dashed!important;border-color:#bcd6ff!important;}
+.hotspot:is([data-band="Science"],[data-band="Psychology"],[data-band="Animal consciousness"],[data-band="Sleep & dreams"]) .e3 {border-radius:44% 56% 50% 50%!important;}
+.hotspot:is([data-band="Egypt"],[data-band="Mesopotamia"],[data-band="Mediterranean"],[data-band="East Asia"],[data-band="South Asia"],[data-band="Mesoamerica"],[data-band="Islamic philosophy"],[data-band="Archaeology"],[data-band="Philosophy"]) .e1 {border-radius:40% 60% 47% 53%!important;border-color:#e8e9cf!important;}
 </style><script src="/assets/effects/ripple.js"></script></head><body data-ripple-role="incoming"><div id="app"><div id="loader"><svg id='loader-lines' width="188" height="31" xmlns="http://www.w3.org/2000/svg">
         <g transform="translate(0, 15.5)">
           <ellipse cx="1.5" cy="0" rx="1.5" ry="1.5" fill="white"/>
