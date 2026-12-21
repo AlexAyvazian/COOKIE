@@ -24,10 +24,9 @@ rep('redirect:"/intro"','redirect:"/stories"')
 rep('{name:wl.STORIES,path:"/stories"}','{name:wl.STORIES,path:"/stories"},{name:"topics",path:"/topics"}')
 rep('case wl.STORY:return 2','case "topics":case wl.STORY:return 2')
 rep('0===t.$store.timeline.tuto_step?n("Filters"):t._e()','t._e()')
-# Keep the original eased 3D orbital camera. Route horizontal and vertical wheel motion into its existing fields.
-rep('this._targetScroll+=ze(.01*t.deltaY,-5,5),this._targetScroll=ze(this._targetScroll,0,this.manager.scene.timeline.maxX)','const e=ze(.01*(Math.abs(t.deltaX)>Math.abs(t.deltaY)?t.deltaX:t.deltaY),-5,5);this._targetScroll=ze(this._targetScroll+e,0,this.manager.scene.timeline.maxX),this._targetHeight=ze(this._targetHeight+.12*e,-.4,.4)')
-# Follow the extracted mandoline's actual 3D elevation, not a new 2D path. Same original damped orbit and look-at.
-rep('this._height+=.1*(this._targetHeight-this._height)', 'this.manager.scene.timeline.mandoline.evaluate([this._tscroll/this.manager.scene.timeline.mandoline.line_length,0],this._wavePosition||(this._wavePosition=De.vec3.create()),this._waveNormal||(this._waveNormal=De.vec3.create())),this._height+=.1*(ze(this._targetHeight+.30*ze((this._wavePosition[1]||0)/1.8,-1,1),-.56,.56)-this._height)')
+# Keep wheel travel along the timeline; prioritize vertical wheel input while allowing horizontal-only gestures.
+rep('this._targetScroll+=ze(.01*t.deltaY,-5,5),this._targetScroll=ze(this._targetScroll,0,this.manager.scene.timeline.maxX)','const e=ze(.01*(t.deltaY||t.deltaX),-5,5);this._targetScroll=ze(this._targetScroll+e,0,this.manager.scene.timeline.maxX)')
+# Keep the camera orbit independent of the wave elevation. Vertical orbit remains controlled by dragging.
 rep('re.store.timeline.progress=this.cam.x/200','re.store.timeline.progress=this.cam.x/Math.max(1,this.manager.scene.timeline.maxX)')
 # Bound rendered ribbon tiles using the complete camera frustum, not two intersections with the x-axis.
 # The latter can reverse or exclude visible tiles while the eased camera looks ahead during scrolling.
