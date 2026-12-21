@@ -1,5 +1,59 @@
 [
   [
+    "-98000",
+    "Early human burial and symbolic behaviour",
+    "Archaeology",
+    "milestone",
+    "At Qafzeh, human remains dating to approximately 100,000 years ago were found with red ochre. These practices may indicate symbolic relationships to the dead. Archaeology cannot recover the individual beliefs or subjective experiences of those people.",
+    "https://humanorigins.si.edu/evidence/behavior/burial/qafzeh-oldest-intentional-burial",
+    "57"
+  ],
+  [
+    "-73000",
+    "Neanderthal mortuary practices at Shanidar",
+    "Archaeology",
+    "minor",
+    "A burial cluster in Shanidar Cave provides evidence of deliberately placed bodies and potentially meaningful mortuary behavior. Whether its makers held beliefs in survival after death remains unknown; the evidence concerns practices, not access to their minds.",
+    "https://www.nature.com/articles/s41598-026-69193-z",
+    "58"
+  ],
+  [
+    "-2300",
+    "Pyramid Texts and the Egyptian royal afterlife",
+    "Egypt",
+    "milestone",
+    "Funerary inscriptions in Old Kingdom pyramids expressed ideas about a deceased king's continued existence and relationship to the gods. They are among the earliest surviving written evidence of beliefs about death and personal continuity.",
+    "https://book-of-the-dead.fitzmuseum.cam.ac.uk/explore/book-of-the-dead/funerary-literature",
+    "59"
+  ],
+  [
+    "-2000",
+    "Coffin Texts and widening access to the afterlife",
+    "Egypt",
+    "minor",
+    "Funerary texts on coffins extended some previously royal afterlife traditions to people outside the monarchy. The changing practices illustrate how beliefs about the person after death developed with society.",
+    "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/funerary-texts-in-ancient-egypt/",
+    "60"
+  ],
+  [
+    "-1800",
+    "Gilgamesh and the quest for immortality",
+    "Mesopotamia",
+    "milestone",
+    "Early Babylonian versions of the Epic of Gilgamesh explored grief after the death of a companion, the search for immortality, and the limits of human life. This is literary evidence of ancient reflection on mortality, not an account of experimentally observed survival.",
+    "https://academic.oup.com/reference/62341/reference-article-abstract/554093180",
+    "61"
+  ],
+  [
+    "-1500",
+    "Egyptian Book of the Dead traditions",
+    "Egypt",
+    "minor",
+    "From the New Kingdom, illustrated and inscribed funerary texts were placed with the deceased to guide them through the afterlife. Rituals and ideas about the body's continuing significance varied over time.",
+    "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/funerary-texts-in-ancient-egypt/",
+    "62"
+  ],
+  [
     "-1300",
     "Egyptian beliefs about life after death",
     "Egypt",
@@ -18,6 +72,24 @@
     "2"
   ],
   [
+    "-0550",
+    "Pythagoras and transmigration",
+    "Mediterranean",
+    "milestone",
+    "Traditions surrounding Pythagoras include the belief that a soul can pass into another living being after death. Surviving evidence is indirect and scholars dispute details of the original doctrine.",
+    "https://plato.stanford.edu/entries/pythagoras/index.html",
+    "63"
+  ],
+  [
+    "-0520",
+    "Confucius and cultivation of the heart-mind",
+    "East Asia",
+    "minor",
+    "Early Confucian thought explored emotion, moral cultivation, relationships and the heart-mind as an interconnected center of human life. The Chinese concept of xin does not map neatly onto modern Western distinctions between thought and emotion.",
+    "https://plato.stanford.edu/entries/chinese-mind/",
+    "64"
+  ],
+  [
     "-0500",
     "Buddhist accounts of mind",
     "South Asia",
@@ -34,6 +106,15 @@
     "Jain philosophy identifies consciousness as a defining quality of jīva (living soul), distinct from matter. Different beings are considered to possess forms of consciousness.",
     "https://plato.stanford.edu/entries/jaina-philosophy/",
     "18"
+  ],
+  [
+    "-0450",
+    "Empedocles and lives across species",
+    "Mediterranean",
+    "minor",
+    "Empedocles combined natural philosophy with religious ideas of transmigration, describing continuity across human, animal and plant lives. His poetry is an early example of thinking about identity beyond a single body.",
+    "https://plato.stanford.edu/entries/empedocles/",
+    "65"
   ],
   [
     "-0400",
@@ -63,6 +144,15 @@
     "19"
   ],
   [
+    "-0350",
+    "Aristotle on awareness during dreams",
+    "Sleep & dreams",
+    "minor",
+    "Aristotle's writing on dreams describes the possibility of knowing that one is dreaming while asleep, anticipating a phenomenon now studied experimentally as lucid dreaming.",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6451677/",
+    "66"
+  ],
+  [
     "-0300",
     "Stoic psychology",
     "Mediterranean",
@@ -81,6 +171,78 @@
     "7"
   ],
   [
+    "-0250",
+    "Xunzi and the processes of mind",
+    "East Asia",
+    "minor",
+    "Xunzi understood the heart-mind as capable of perception, deliberation and directing action. His account emphasized learning and cultivation rather than simply accepting immediate feelings as moral guidance.",
+    "https://plato.stanford.edu/entries/xunzi/",
+    "67"
+  ],
+  [
+    "0050",
+    "Madhyamaka and the dependent self",
+    "South Asia",
+    "milestone",
+    "Nāgārjuna's Madhyamaka philosophy developed an account of emptiness and dependent existence, questioning the idea of independently existing things, including a fixed self. Scholars differ on his precise dates; this is an approximate placement.",
+    "https://plato.stanford.edu/entries/twotruths-india/",
+    "68"
+  ],
+  [
+    "0250",
+    "Plotinus and levels of soul and intellect",
+    "Mediterranean",
+    "minor",
+    "Plotinus explored the relations of embodied life, soul and intellect within a broader metaphysical account. His ideas shaped later philosophical and religious discussions about inward awareness and the relation of mind to the body.",
+    "https://plato.stanford.edu/entries/plotinus/",
+    "69"
+  ],
+  [
+    "0400",
+    "Augustine on memory and inner awareness",
+    "Philosophy",
+    "milestone",
+    "Augustine treated the soul as central to perception and thought and examined memory, temporality and inward experience. His work connected earlier Platonist philosophy with Christian accounts of personhood.",
+    "https://plato.stanford.edu/entries/augustine/index.html",
+    "70"
+  ],
+  [
+    "0450",
+    "Yogācāra and the construction of experience",
+    "South Asia",
+    "minor",
+    "Asaṅga, Vasubandhu and later Yogācāra thinkers investigated the structures of cognition, representation and experience. The tradition developed intricate theories of consciousness, including its continuity and underlying dispositions.",
+    "https://plato.stanford.edu/entries/yogacara/",
+    "71"
+  ],
+  [
+    "0650",
+    "Dharmakīrti and momentary cognition",
+    "South Asia",
+    "minor",
+    "Dharmakīrti investigated perception, inference and the momentary character of particulars, engaging both Buddhist and non-Buddhist theories of mind.",
+    "https://plato.stanford.edu/entries/dharmakiirti/",
+    "72"
+  ],
+  [
+    "0750",
+    "Śaṅkara and consciousness as nondual reality",
+    "South Asia",
+    "milestone",
+    "Advaita Vedānta understands consciousness not merely as an attribute of an individual self, but as central to the nature of reality. Śaṅkara's eighth-century work elaborated this nondual interpretation of the Upanishads.",
+    "https://plato.stanford.edu/entries/shankara/",
+    "73"
+  ],
+  [
+    "0930",
+    "Al-Fārābī on the faculties of the soul",
+    "Islamic philosophy",
+    "minor",
+    "Al-Fārābī developed philosophical accounts of the soul and intellect informed by Greek thought, considering perception, thought and the intellectual life within a wider metaphysical framework.",
+    "https://plato.stanford.edu/entries/arabic-islamic-mind/",
+    "74"
+  ],
+  [
     "1020",
     "Avicenna’s Flying Man",
     "Islamic philosophy",
@@ -88,6 +250,78 @@
     "Avicenna imagined a human suspended without sensory input who would nevertheless recognize their own existence, exploring the nature of self-awareness.",
     "https://plato.stanford.edu/entries/self-consciousness/",
     "8"
+  ],
+  [
+    "1100",
+    "Mesoamerican relationships with the dead",
+    "Mesoamerica",
+    "milestone",
+    "Across pre-Columbian Mesoamerica, archaeological and historical evidence documents distinct traditions in which ancestors retained importance in social and ritual life. The date is representative rather than the origin of these diverse traditions.",
+    "https://academic.oup.com/edited-volume/27948/chapter-abstract/211903114",
+    "75"
+  ],
+  [
+    "1170",
+    "Averroes on soul and intellect",
+    "Islamic philosophy",
+    "minor",
+    "Averroes commented extensively on Aristotle's psychology and investigated perception and intellect. His interpretations stimulated major debates in both Islamic and Latin philosophical traditions.",
+    "https://plato.stanford.edu/entries/arabic-islamic-mind/",
+    "76"
+  ],
+  [
+    "1180",
+    "Maimonides on mind and personhood",
+    "Philosophy",
+    "minor",
+    "Moses Maimonides synthesized Jewish theology, medicine and philosophical psychology, drawing on Arabic and Greek intellectual traditions. His work examined intellectual capacities within a religious account of human life.",
+    "https://plato.stanford.edu/entries/maimonides-islamic/",
+    "77"
+  ],
+  [
+    "1190",
+    "Zhu Xi and Neo-Confucian mind cultivation",
+    "East Asia",
+    "minor",
+    "Zhu Xi's Neo-Confucian synthesis connected the cultivation of the heart-mind with knowledge, ethical action and the underlying pattern of the world.",
+    "https://plato.stanford.edu/entries/zhu-xi/",
+    "78"
+  ],
+  [
+    "1270",
+    "Thomas Aquinas on body, soul and intellect",
+    "Philosophy",
+    "milestone",
+    "Aquinas drew on Aristotle to examine the unity of the living person, how perception and intellectual thought relate, and which capacities belong to the embodied person. His work became a major reference point in later mind-body debates.",
+    "https://plato.stanford.edu/archives/win2022/entries/aquinas/",
+    "79"
+  ],
+  [
+    "1516",
+    "Pomponazzi and the immortality debate",
+    "Philosophy",
+    "minor",
+    "Pietro Pomponazzi published On the Immortality of the Soul, distinguishing what he accepted through faith from what could be established philosophically. He argued that intellectual activity depends in important ways on bodily processes.",
+    "https://plato.stanford.edu/archives/fall2022/entries/medieval-philosophy/",
+    "80"
+  ],
+  [
+    "1520",
+    "Wang Yangming and knowing through action",
+    "East Asia",
+    "minor",
+    "Wang Yangming developed a different Neo-Confucian approach emphasizing the mind and the relationship of knowing to moral action, challenging contemporaneous debates about the nature of self-cultivation.",
+    "https://plato.stanford.edu/entries/ethics-chinese/",
+    "81"
+  ],
+  [
+    "1630",
+    "Mulla Sadra: soul, existence and transformation",
+    "Islamic philosophy",
+    "milestone",
+    "Mulla Sadra brought philosophical argument, theology and mystical insight into a synthesis that considered the relation of soul to existence and change. It is a metaphysical account rather than an experimental result.",
+    "https://plato.stanford.edu/entries/mulla-sadra/",
+    "82"
   ],
   [
     "1641",
@@ -99,6 +333,24 @@
     "9"
   ],
   [
+    "1677",
+    "Spinoza and the unity of mind and nature",
+    "Philosophy",
+    "minor",
+    "In the Ethics, Spinoza challenged a separation of mind and body into independent substances. Mind and bodily existence were treated within his single-substance philosophical system.",
+    "https://plato.stanford.edu/entries/rationalism-early-modern/",
+    "83"
+  ],
+  [
+    "1686",
+    "Leibniz and degrees of awareness",
+    "Philosophy",
+    "minor",
+    "Leibniz's account allowed degrees of perception below reflective awareness. His distinction later became important in thinking about mental activity outside conscious attention.",
+    "https://plato.stanford.edu/entries/consciousness/",
+    "84"
+  ],
+  [
     "1690",
     "Locke and personal identity",
     "Philosophy",
@@ -106,6 +358,78 @@
     "Locke connected personal identity to continuity of consciousness, rather than assuming an unchanged underlying substance.",
     "https://plato.stanford.edu/entries/locke-personal-identity/",
     "10"
+  ],
+  [
+    "1714",
+    "Leibniz distinguishes perception from apperception",
+    "Philosophy",
+    "milestone",
+    "Leibniz explicitly distinguished perception from the reflective awareness of one's perceptions, a distinction that resonates with present-day debates about first-order experience and metacognition.",
+    "https://plato.stanford.edu/entries/leibniz-mind/",
+    "85"
+  ],
+  [
+    "1739",
+    "Hume and the elusive enduring self",
+    "Philosophy",
+    "minor",
+    "Hume examined whether introspection reveals a stable self or only changing perceptions. His challenge to a substantial self remains important in philosophy of personal identity.",
+    "https://plato.stanford.edu/archives/sum2026/entries/self-consciousness/",
+    "86"
+  ],
+  [
+    "1781",
+    "Kant and the unity of self-consciousness",
+    "Philosophy",
+    "milestone",
+    "Kant examined the conditions for unified experience, including how representations can be attributed to a single subject. His account distinguished the unity of experience from knowledge of oneself as a thing in itself.",
+    "https://plato.stanford.edu/entries/kant-mind/",
+    "87"
+  ],
+  [
+    "1850",
+    "Measuring the speed of neural processing",
+    "Science",
+    "minor",
+    "Hermann von Helmholtz experimentally measured the speed of neural impulses. Such work helped make sensation and perception subjects of quantitative physiological research.",
+    "https://opentextbooks.concordia.ca/historyofpsychology/chapter/physiology-and-psychophysics/",
+    "88"
+  ],
+  [
+    "1860",
+    "Fechner introduces psychophysics",
+    "Psychology",
+    "milestone",
+    "Gustav Fechner developed experimental methods for measuring relationships between physical stimulation and subjective sensation. This became an important foundation for studying experience quantitatively.",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3185290/",
+    "89"
+  ],
+  [
+    "1872",
+    "Darwin and emotional continuity across species",
+    "Animal consciousness",
+    "minor",
+    "Darwin's work on expressions of emotion in humans and animals encouraged an evolutionary approach to mental capacities, contributing to later debates about whether and how other animals experience the world.",
+    "https://www.sciencedirect.com/science/article/pii/S1053810019304878",
+    "90"
+  ],
+  [
+    "1874",
+    "Brentano and intentionality",
+    "Psychology",
+    "minor",
+    "Brentano emphasized the directedness of mental phenomena toward objects and examined inner perception. His work influenced scientific psychology and the phenomenological tradition.",
+    "https://plato.stanford.edu/entries/brentano/",
+    "91"
+  ],
+  [
+    "1879",
+    "Wundt and experimental psychology",
+    "Psychology",
+    "milestone",
+    "Wundt established an experimental psychology laboratory at Leipzig. His research sought to systematically examine conscious processes and the organization of mental experience.",
+    "https://plato.stanford.edu/archives/spr2020/entries/mental-imagery/founders-experimental-psychology.html",
+    "92"
   ],
   [
     "1882",
@@ -126,6 +450,42 @@
     "11"
   ],
   [
+    "1892",
+    "Albert Heim documents experiences during falls",
+    "Near-death research",
+    "minor",
+    "Heim collected accounts from climbers who survived dangerous falls, including reports of altered time, calm and unusual clarity. His observations preceded modern NDE terminology; the publication date refers to his Swiss Alpine Club article.",
+    "https://psi-encyclopedia.spr.ac.uk/sites/default/files/ebook/article/near-death_experience_-252.pdf",
+    "93"
+  ],
+  [
+    "1896",
+    "Bergson explores perception, memory and spirit",
+    "Philosophy",
+    "minor",
+    "In Matter and Memory, Henri Bergson explored the relationship between bodily action, perception and memory. His dualistic framework became influential in debates concerning the relation of mental life to the physical world.",
+    "https://plato.stanford.edu/entries/bergson/",
+    "94"
+  ],
+  [
+    "1903",
+    "Frederic Myers and the subliminal self",
+    "Survival research",
+    "milestone",
+    "Myers's posthumous Human Personality and Its Survival of Bodily Death collected psychical research case reports and proposed a subliminal self. The work was influential historically; its proposed survival interpretations remain contested.",
+    "https://www.spr.ac.uk/node/5938",
+    "95"
+  ],
+  [
+    "1913",
+    "Van Eeden popularizes the term lucid dreaming",
+    "Sleep & dreams",
+    "minor",
+    "Frederik van Eeden described experiences of dreams in which the dreamer knows they are dreaming. Decades later, researchers would test dream awareness using deliberate signals during REM sleep.",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6451677/",
+    "96"
+  ],
+  [
     "1924",
     "First human EEG recording",
     "Science",
@@ -133,6 +493,42 @@
     "Hans Berger recorded electrical activity from the human brain, opening a new way to examine brain activity during different mental states.",
     "https://pubmed.ncbi.nlm.nih.gov/39718051/",
     "21"
+  ],
+  [
+    "1930",
+    "Duke's early parapsychology laboratory",
+    "Survival research",
+    "milestone",
+    "J. B. and Louisa Rhine pursued laboratory testing of claims of extrasensory perception at Duke, using controlled procedures and standardized materials. The historical existence of the program is documented; its disputed effects cannot be regarded as established.",
+    "https://exhibits.library.duke.edu/exhibits/show/parapsychology/about-the-exhibit",
+    "97"
+  ],
+  [
+    "1949",
+    "Neural systems supporting wakefulness",
+    "Science",
+    "minor",
+    "Moruzzi and Magoun investigated the brainstem systems associated with arousal and EEG activation, helping clarify physiological mechanisms of wakefulness and altered consciousness.",
+    "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.00050/full",
+    "98"
+  ],
+  [
+    "1953-09-04",
+    "REM sleep is identified",
+    "Sleep & dreams",
+    "milestone",
+    "Eugene Aserinsky and Nathaniel Kleitman published observations of regularly recurring rapid eye movements during sleep. Their findings created a physiological basis for subsequent laboratory research on dreaming.",
+    "https://pubmed.ncbi.nlm.nih.gov/13089671/",
+    "99"
+  ],
+  [
+    "1962",
+    "Human split-brain research",
+    "Science",
+    "minor",
+    "Researchers including Roger Sperry studied individuals with surgically separated cerebral hemispheres, prompting questions about the unity of conscious access and personal identity. Interpretations of whether consciousness is literally divided remain debated.",
+    "https://embryo.asu.edu/pages/roger-wolcott-sperry-1913-1994",
+    "100"
   ],
   [
     "1967",
@@ -144,6 +540,51 @@
     "22"
   ],
   [
+    "1971-10-02",
+    "Rees studies perceptions of deceased spouses",
+    "Bereavement & ADC",
+    "milestone",
+    "W. Dewi Rees interviewed 293 widowed people about sensory experiences involving their deceased spouses. This early medical study helped establish that such reports deserve systematic attention in bereavement research.",
+    "https://pubmed.ncbi.nlm.nih.gov/5096884/",
+    "101"
+  ],
+  [
+    "1974",
+    "Nagel asks what it is like to be a bat",
+    "Animal consciousness",
+    "minor",
+    "Thomas Nagel argued that subjective experience cannot be captured simply by describing a creature's external behavior or physical structure. The question of what an experience is like from within became central to philosophy of consciousness.",
+    "https://plato.stanford.edu/archives/spr2024/entries/neuroscience/index.html",
+    "102"
+  ],
+  [
+    "1975",
+    "Raymond Moody and Life After Life",
+    "Near-death research",
+    "milestone",
+    "Moody's popular book collected descriptions of unusual experiences around life-threatening events and popularized the phrase near-death experience. Subsequent researchers developed more standardized methods to examine those reports.",
+    "https://www.cambridge.org/core/books/abs/neardeath-experiences/history-of-the-term-neardeath-experience/17040C1D8477DB929CA8DB7EDF277322",
+    "103"
+  ],
+  [
+    "1978",
+    "Cognitive ethology and animal minds",
+    "Animal consciousness",
+    "minor",
+    "Donald Griffin advocated studying animals' mental lives and coined the term cognitive ethology for this research program. He helped make animal consciousness a more explicit scientific question.",
+    "https://plato.stanford.edu/archives/spr2024/entries/consciousness-animal/index.html",
+    "104"
+  ],
+  [
+    "1981",
+    "Lucid dreams verified through eye signals",
+    "Sleep & dreams",
+    "minor",
+    "Research demonstrated that selected lucid dreamers could intentionally signal with their eyes while remaining in REM sleep, providing a method for connecting reports of dream awareness with physiological measurements.",
+    "https://journals.sagepub.com/doi/10.2466/pms.1981.52.3.727",
+    "105"
+  ],
+  [
     "1983",
     "A standardized NDE scale",
     "Near-death research",
@@ -151,6 +592,15 @@
     "Bruce Greyson published a structured scale for studying features of reported near-death experiences, supporting more consistent research across reports.",
     "https://pubmed.ncbi.nlm.nih.gov/6854303/",
     "12"
+  ],
+  [
+    "1985",
+    "Bereavement experiences in nursing-home residents",
+    "Bereavement & ADC",
+    "minor",
+    "Researchers investigated sensory experiences involving deceased spouses among widowed nursing-home residents who were oriented to person, time and place, expanding clinical observations of bereavement phenomena.",
+    "https://pubmed.ncbi.nlm.nih.gov/4020000/",
+    "106"
   ],
   [
     "1988",
@@ -162,6 +612,24 @@
     "13"
   ],
   [
+    "1990",
+    "Crick and Koch reopen the neural study of consciousness",
+    "Science",
+    "milestone",
+    "Francis Crick and Christof Koch argued for a neurobiological theory of consciousness, encouraging experimental inquiry into neural correlates of experience after decades in which consciousness had often been sidelined.",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7058250/",
+    "107"
+  ],
+  [
+    "1995",
+    "Chalmers formulates the hard problem",
+    "Philosophy",
+    "minor",
+    "David Chalmers distinguished explaining cognitive functions from explaining why physical processes are accompanied by subjective experience. That distinction continues to shape consciousness theory.",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9185404/",
+    "108"
+  ],
+  [
     "1998",
     "Global neuronal workspace",
     "Science",
@@ -169,6 +637,15 @@
     "Dehaene and colleagues developed a neural account relating conscious access to widespread communication among brain systems.",
     "https://plato.stanford.edu/entries/consciousness-neuroscience/",
     "14"
+  ],
+  [
+    "2001-02",
+    "Prospective cardiac-arrest NDE research",
+    "Near-death research",
+    "minor",
+    "Sam Parnia and colleagues examined the incidence, characteristics and possible causes of NDE reports among cardiac-arrest survivors using interviews after resuscitation.",
+    "https://pubmed.ncbi.nlm.nih.gov/11426476/",
+    "109"
   ],
   [
     "2001-12-15",
@@ -180,6 +657,42 @@
     "23"
   ],
   [
+    "2002-09-19",
+    "Out-of-body perception and brain stimulation",
+    "Science",
+    "milestone",
+    "Olaf Blanke and colleagues elicited an out-of-body-like illusion during localized brain stimulation in an epilepsy patient. The finding offers a model for certain experiences without establishing that all such reports have the same cause.",
+    "https://pubmed.ncbi.nlm.nih.gov/12239558/",
+    "110"
+  ],
+  [
+    "2005-05",
+    "Controlled testing of mediumship claims",
+    "Survival research",
+    "minor",
+    "Researchers evaluated alleged mediumship using controlled methods designed to reduce information leakage and subjective scoring. This work is important to the methodological debate, including negative and conflicting results.",
+    "https://pubmed.ncbi.nlm.nih.gov/15969829/",
+    "111"
+  ],
+  [
+    "2006-09-08",
+    "Detecting covert awareness using fMRI",
+    "Science",
+    "milestone",
+    "Adrian Owen and colleagues reported a patient diagnosed as being in a vegetative state who showed task-specific fMRI activation when instructed to imagine particular activities. This advanced investigation beyond behavioral assessment.",
+    "https://pubmed.ncbi.nlm.nih.gov/16959998/",
+    "112"
+  ],
+  [
+    "2007-08",
+    "Experimental out-of-body illusions",
+    "Science",
+    "minor",
+    "Henrik Ehrsson used multisensory manipulations to induce a changed sense of bodily location in volunteers. This demonstrated that experimentally manipulating sensory cues can alter experienced self-location.",
+    "https://pubmed.ncbi.nlm.nih.gov/17717177/",
+    "113"
+  ],
+  [
     "2008",
     "Integrated information theory",
     "Science",
@@ -187,6 +700,51 @@
     "Tononi proposed that consciousness relates to the organization and integration of information within a system. Its assumptions remain debated.",
     "https://plato.stanford.edu/entries/consciousness/",
     "15"
+  ],
+  [
+    "2009-09",
+    "EEG features of lucid dreaming",
+    "Sleep & dreams",
+    "minor",
+    "Voss and colleagues studied EEG characteristics of lucid dreaming, comparing aspects of waking and nonlucid REM sleep. The findings prompted further work on the brain states associated with dream awareness.",
+    "https://pubmed.ncbi.nlm.nih.gov/19750924/",
+    "114"
+  ],
+  [
+    "2009-12",
+    "Terminal lucidity in schizophrenia and dementia",
+    "Lucidity",
+    "milestone",
+    "A literature survey examined accounts of unexpected recovery of mental clarity shortly before death in people with severe psychiatric and cognitive conditions. The historical case evidence helped define questions for later prospective research.",
+    "https://pubmed.ncbi.nlm.nih.gov/20010032/",
+    "115"
+  ],
+  [
+    "2010-02-18",
+    "Voluntary brain responses without visible movement",
+    "Science",
+    "minor",
+    "Monti and colleagues investigated whether patients with disorders of consciousness could deliberately modulate brain activity, extending a method for detecting possible covert awareness.",
+    "https://pubmed.ncbi.nlm.nih.gov/20130250/",
+    "116"
+  ],
+  [
+    "2011-07-20",
+    "Terminal lucidity case collection",
+    "Lucidity",
+    "minor",
+    "Nahm, Greyson and colleagues reviewed historical and contemporary cases of terminal lucidity. They identified a need for systematic data collection and research on its underlying mechanisms.",
+    "https://pubmed.ncbi.nlm.nih.gov/21764150/",
+    "117"
+  ],
+  [
+    "2012",
+    "Cambridge Declaration on Consciousness",
+    "Animal consciousness",
+    "milestone",
+    "A group of neuroscientists issued a declaration recognizing that neurological substrates associated with consciousness are not unique to humans. The statement stimulated scientific and ethical discussion about nonhuman experience.",
+    "https://plato.stanford.edu/entries/consciousness-animal/",
+    "118"
   ],
   [
     "2013",
@@ -207,6 +765,33 @@
     "25"
   ],
   [
+    "2014-01",
+    "Hospice patients' end-of-life dreams and visions",
+    "Lucidity",
+    "minor",
+    "A longitudinal hospice study interviewed consenting patients about dream and vision content, frequency, and comfort or distress. It provided empirical evidence about experiences close to the end of life, rather than establishing a supernatural source.",
+    "https://pubmed.ncbi.nlm.nih.gov/24410369/",
+    "119"
+  ],
+  [
+    "2015-01-07",
+    "Blinded mediumship experiment replication",
+    "Survival research",
+    "minor",
+    "A study extended a blinded mediumship-reading protocol. Researchers reported results they interpreted as anomalous information reception, while independent replication and alternative explanations remain important to evaluating such findings.",
+    "https://pubmed.ncbi.nlm.nih.gov/25666383/",
+    "120"
+  ],
+  [
+    "2016-04-26",
+    "Neuroimaging altered conscious states",
+    "Science",
+    "milestone",
+    "Multimodal neuroimaging research investigated brain activity and connectivity in the LSD-associated altered state, using subjective reports alongside physiological measurements.",
+    "https://pubmed.ncbi.nlm.nih.gov/27071089/",
+    "121"
+  ],
+  [
     "2019",
     "Paradoxical lucidity in severe dementia",
     "Lucidity",
@@ -216,6 +801,24 @@
     "26"
   ],
   [
+    "2019-04-06",
+    "Self-consciousness and brain-network connectivity",
+    "Science",
+    "minor",
+    "A controlled study examined changes in self-consciousness and connectivity associated with psilocybin-assisted mindfulness training, contributing to investigations of the neural correlates of altered self-experience.",
+    "https://pubmed.ncbi.nlm.nih.gov/30965131/",
+    "122"
+  ],
+  [
+    "2020-10-25",
+    "Integrative review of experiences of the deceased",
+    "Bereavement & ADC",
+    "milestone",
+    "Researchers synthesized findings across disciplines on sensory and quasi-sensory experiences in bereavement, including perceived presence and other reported sensations. They emphasized heterogeneous experiences and interpretations.",
+    "https://pubmed.ncbi.nlm.nih.gov/33099644/",
+    "123"
+  ],
+  [
     "2021-02",
     "Two-way communication during lucid dreams",
     "Sleep & dreams",
@@ -223,6 +826,24 @@
     "Researchers reported experimental two-way communication with participants during REM sleep, including responses to questions while dreaming.",
     "https://pubmed.ncbi.nlm.nih.gov/33607035/",
     "27"
+  ],
+  [
+    "2021-02",
+    "Sensory features of spontaneous ADC reports",
+    "Bereavement & ADC",
+    "minor",
+    "Researchers examined reported visual, tactile, auditory and olfactory sensations in spontaneous experiences described as after-death communications. The research systematically characterized reports rather than establishing their source.",
+    "https://pubmed.ncbi.nlm.nih.gov/33642208/",
+    "124"
+  ],
+  [
+    "2021-05-21",
+    "Sensory experiences of deceased spouses",
+    "Bereavement & ADC",
+    "minor",
+    "A survey of bereaved older adults explored how often sensory experiences of a deceased spouse were reported and their characteristics, expanding empirical work on continuing bonds.",
+    "https://pubmed.ncbi.nlm.nih.gov/34018434/",
+    "125"
   ],
   [
     "2021-07",
@@ -241,6 +862,15 @@
     "A triple-blind investigation compared the accuracy of readings provided by people claiming mediumistic abilities. Its reported statistical findings require careful interpretation and independent replication; they do not establish the source of information.",
     "https://pubmed.ncbi.nlm.nih.gov/36507932/",
     "29"
+  ],
+  [
+    "2023-03",
+    "EEG and fMRI of DMT-related experience",
+    "Science",
+    "minor",
+    "Researchers combined EEG and functional MRI to investigate how brain activity changes during DMT-associated altered experience in a placebo-controlled design. The study probed neural correlates, not evidence of a separate realm.",
+    "https://pubmed.ncbi.nlm.nih.gov/36940333/",
+    "126"
   ],
   [
     "2023-05-09",
@@ -412,6 +1042,15 @@
     "A study combined neuroimaging and EEG to investigate the role of context in psilocybin-related changes to brain activity across 62 participants.",
     "https://www.nature.com/articles/s41586-026-10910-z",
     "46"
+  ],
+  [
+    "2026-10-15",
+    "New evidence on Neanderthal mortuary behavior",
+    "Archaeology",
+    "minor",
+    "A Scientific Reports paper examined an additional individual from the Shanidar burial cluster, strengthening evidence of potentially meaningful mortuary behavior. It links contemporary archaeological research to long-running questions about our ancestors' relationship with death.",
+    "https://www.nature.com/articles/s41598-026-69193-z",
+    "127"
   ],
   [
     "2026-10-19",
