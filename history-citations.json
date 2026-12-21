@@ -61,7 +61,9 @@
     "pmid": "6854303",
     "doi": "10.1097/00005053-198306000-00007",
     "publication_date": "1983 Jun",
-    "review_status": "Bibliographic citation verified in PubMed; previous timeline summary retained."
+    "review_status": "Abstract reviewed; full text not assessed.",
+    "method": "Psychometric development and reliability testing of questionnaire items from 74 reported NDEs.",
+    "limitations": "A scale identifies report characteristics; it does not establish their underlying cause."
   },
   "13": {
     "url": "https://plato.stanford.edu/entries/consciousness-neuroscience/",
@@ -122,9 +124,9 @@
     "review_status": "Bibliographic citation verified in PubMed; previous timeline summary retained."
   },
   "22": {
-    "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are/",
-    "citation": "University of Virginia — reference for UVA Division of Perceptual Studies.",
-    "review_status": "Previously linked historical or secondary reference; not independently re-reviewed in this update."
+    "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are",
+    "citation": "University of Virginia School of Medicine, Division of Perceptual Studies — institutional history and directors.",
+    "review_status": "Official university history checked."
   },
   "23": {
     "url": "https://pubmed.ncbi.nlm.nih.gov/11755611/",
@@ -704,9 +706,9 @@
     "review_status": "Previously linked historical or secondary reference; not independently re-reviewed in this update."
   },
   "103": {
-    "url": "https://www.cambridge.org/core/books/abs/neardeath-experiences/history-of-the-term-neardeath-experience/17040C1D8477DB929CA8DB7EDF277322",
-    "citation": "Cambridge University Press — reference for Raymond Moody and Life After Life.",
-    "review_status": "Previously linked historical or secondary reference; not independently re-reviewed in this update."
+    "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/recommended-books",
+    "citation": "University of Virginia Division of Perceptual Studies — recommended books, Raymond Moody, Life After Life (original edition, Mockingbird Books, 1975).",
+    "review_status": "University bibliography and IANDS institutional history checked."
   },
   "104": {
     "url": "https://plato.stanford.edu/archives/spr2024/entries/consciousness-animal/index.html",
@@ -1006,5 +1008,206 @@
     "doi": "10.1093/nc/niae033",
     "publication_date": "2024",
     "online_publication": "2024 Aug 30"
+  },
+  "135": {
+    "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are",
+    "citation": "University of Virginia School of Medicine, Division of Perceptual Studies — institutional history.",
+    "review_status": "Institutional or publication record checked."
+  },
+  "136": {
+    "url": "https://iands.org/about/",
+    "citation": "International Association for Near-Death Studies — official organizational history.",
+    "review_status": "Institutional or publication record checked."
+  },
+  "137": {
+    "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/recommended-books",
+    "citation": "Kenneth Ring. Life at Death: A Scientific Investigation of the Near-Death Experience (1980). University of Virginia recommended bibliography.",
+    "review_status": "Institutional or publication record checked.",
+    "limitations": "Published case-based research; not a prospective controlled experiment."
+  },
+  "138": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7365486/",
+    "citation": "E A Rodin. The reality of death experiences. A personal perspective. J Nerv Ment Dis. 1980;168:259–263.",
+    "review_status": "Abstract reviewed; full text not assessed.",
+    "pmid": "7365486",
+    "doi": "10.1097/00005053-198005000-00001",
+    "limitations": "Personal account and proposed explanation, not a controlled test."
+  },
+  "139": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7416264/",
+    "citation": "B Greyson, I Stevenson. The phenomenology of near-death experiences. Am J Psychiatry. 1980;137:1193–1196.",
+    "review_status": "Abstract reviewed; full text not assessed.",
+    "pmid": "7416264",
+    "doi": "10.1176/ajp.137.10.1193",
+    "method": "Retrospective analysis of 78 reports, interviews, questionnaires and records.",
+    "limitations": "Retrospective design cannot determine when experiences occurred."
+  },
+  "140": {
+    "url": "https://iands.org/about/",
+    "citation": "International Association for Near-Death Studies — official organizational history.",
+    "review_status": "Institutional or publication record checked."
+  },
+  "141": {
+    "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/recommended-books",
+    "citation": "Michael B Sabom. Recollections of Death: A Medical Investigation (1982). University of Virginia recommended bibliography.",
+    "review_status": "Institutional or publication record checked.",
+    "limitations": "Book-based case investigations; reported corroboration is not equivalent to controlled verification."
+  },
+  "142": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1978037/",
+    "citation": "J E Owens, E W Cook, I Stevenson. Features of near-death experience in relation to whether or not patients were near death. Lancet. 1990;336:1175–1177.",
+    "review_status": "Abstract reviewed; full text not assessed.",
+    "pmid": "1978037",
+    "doi": "10.1016/0140-6736(90)92780-l",
+    "method": "Retrospective comparison of 28 medically near-death and 30 non-near-death cases.",
+    "limitations": "Cannot establish exact timing or mechanism."
+  },
+  "143": {
+    "url": "https://theassc.org/about-us/",
+    "citation": "Association for the Scientific Study of Consciousness — official history.",
+    "review_status": "Institutional or publication record checked."
+  },
+  "144": {
+    "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/recommended-books",
+    "citation": "Peter Fenwick and Elizabeth Fenwick. The Truth in the Light: An Investigation of Over 300 Near-Death Experiences (1997 US edition). University of Virginia recommended bibliography.",
+    "review_status": "Institutional or publication record checked.",
+    "limitations": "Retrospective accounts; not controlled verification."
+  },
+  "145": {
+    "url": "https://www.nderf.org/pages_about.html",
+    "citation": "Near Death Experience Research Foundation — organizational history.",
+    "review_status": "Institutional or publication record checked.",
+    "limitations": "Voluntarily submitted accounts are a self-selected sample and are not all independently verified."
+  },
+  "146": {
+    "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are",
+    "citation": "University of Virginia School of Medicine — DOPS directors and history.",
+    "review_status": "Institutional or publication record checked."
+  },
+  "147": {
+    "url": "https://www.coma.uliege.be/",
+    "citation": "University of Liège Coma Science Group — official history and mission.",
+    "review_status": "Institutional or publication record checked."
+  },
+  "148": {
+    "url": "https://www.southampton.ac.uk/news/2008/09/worlds-largest-ever-study-of-near-death-experiences.page",
+    "citation": "University of Southampton, study launch announcement, 10 September 2008.",
+    "review_status": "Institutional or publication record checked."
+  },
+  "149": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25357254/",
+    "citation": "A Sleutjes, A Moreira-Almeida, B Greyson. Almost 40 years investigating near-death experiences: an overview of mainstream scientific journals. J Nerv Ment Dis. 2014;202:833–836.",
+    "review_status": "Abstract reviewed; full text not assessed.",
+    "pmid": "25357254",
+    "doi": "10.1097/NMD.0000000000000205",
+    "method": "Bibliographic search of publications from 1945 through 2013.",
+    "limitations": "Database and search criteria limit coverage; publication volume does not measure consensus."
+  },
+  "150": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27922909/",
+    "citation": "J C Daher Jr et al. Research on Experiences Related to the Possibility of Consciousness Beyond the Brain: A Bibliometric Analysis of Global Scientific Output. J Nerv Ment Dis. 2017;205:37–47.",
+    "review_status": "Abstract reviewed; full text not assessed.",
+    "pmid": "27922909",
+    "doi": "10.1097/NMD.0000000000000625",
+    "method": "Five scientific databases; 9,065 retrieved records screened to 1,954 included publications.",
+    "limitations": "Publication growth is not evidence of survival; review articles formed a substantial share."
+  },
+  "151": {
+    "url": "https://nyulangone.org/news/patients-recall-death-experiences-after-cardiac-arrest",
+    "citation": "NYU Langone News. Patients Recall Death Experiences After Cardiac Arrest (14 September 2023), documenting the enrollment period.",
+    "review_status": "Institutional or publication record checked."
+  },
+  "152": {
+    "url": "https://www.templetonworldcharity.org/projects-resources/project-database/0389",
+    "citation": "Templeton World Charity Foundation, grant 0389, project dates and award amount.",
+    "review_status": "Institutional or publication record checked.",
+    "doi": "10.54224/20389"
+  },
+  "153": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31523519/",
+    "citation": "D Kondziella, J P Dreier, M H Olsen. Prevalence of near-death experiences in people with and without REM sleep intrusion. PeerJ. 2019;7:e7585.",
+    "review_status": "Abstract reviewed; full text not assessed.",
+    "pmid": "31523519",
+    "doi": "10.7717/peerj.7585",
+    "method": "Cross-sectional crowdsourced survey.",
+    "limitations": "Nonrepresentative sample; association does not prove mechanism."
+  },
+  "154": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33227590/",
+    "citation": "C Martial et al. The Near-Death Experience Content (NDE-C) scale: Development and psychometric validation. Conscious Cogn. 2020;86:103049.",
+    "review_status": "Abstract reviewed; full text not assessed.",
+    "pmid": "33227590",
+    "doi": "10.1016/j.concog.2020.103049",
+    "method": "Psychometric analysis and scale validation.",
+    "limitations": "Measures characteristics of reports, not an explanation of their origin."
+  },
+  "155": {
+    "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/recommended-books",
+    "citation": "University of Virginia DOPS recommended bibliography, Bruce Greyson, After (2021); UVA NDE research program.",
+    "review_status": "Institutional or publication record checked.",
+    "limitations": "Personal and scientific synthesis rather than a new controlled trial."
+  },
+  "156": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35181885/",
+    "citation": "S Parnia et al. Guidelines and standards for the study of death and recalled experiences of death. Ann N Y Acad Sci. 2022;1511:5–21.",
+    "review_status": "Abstract reviewed; full text not assessed.",
+    "pmid": "35181885",
+    "doi": "10.1111/nyas.14740",
+    "method": "Consensus statement and narrative review.",
+    "limitations": "A participating-author consensus, not universal scientific agreement or proof of survival."
+  },
+  "157": {
+    "url": "https://nyulangone.org/news/patients-recall-death-experiences-after-cardiac-arrest",
+    "citation": "NYU Langone News, 14 September 2023, reports the November 2022 presentation.",
+    "review_status": "Institutional or publication record checked."
+  },
+  "158": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38806961/",
+    "citation": "J G Kovoor et al. Near-death experiences after cardiac arrest: a scoping review. Discov Ment Health. 2024;4:19.",
+    "review_status": "Abstract reviewed; full text not assessed.",
+    "pmid": "38806961",
+    "doi": "10.1007/s44192-024-00072-7",
+    "method": "Scoping review of prospective studies.",
+    "limitations": "Heterogeneous data precluded meta-analysis."
+  },
+  "159": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38996518/",
+    "citation": "J Long, M Woollacott. Long-term transformational effects of near-death experiences. Explore. 2024;20:103030.",
+    "review_status": "Abstract reviewed; full text not assessed.",
+    "pmid": "38996518",
+    "doi": "10.1016/j.explore.2024.103030",
+    "method": "Study of 834 NDE experiencers.",
+    "limitations": "Self-reported outcomes do not establish the cause of the NDE."
+  },
+  "160": {
+    "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are",
+    "citation": "University of Virginia School of Medicine, DOPS institutional history.",
+    "review_status": "Institutional or publication record checked."
+  },
+  "161": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40739712/",
+    "citation": "S Barreto. Near-Death Experiences: A Bibliometric and Systematic Review of Published Literature From 1977 to 2025. Omega. First published online July 30, 2025.",
+    "review_status": "Abstract reviewed; full text not assessed.",
+    "pmid": "40739712",
+    "doi": "10.1177/00302228251363788",
+    "method": "Scopus bibliometric and systematic review; 775 articles.",
+    "limitations": "Different databases and inclusion criteria mean this count cannot be directly compared to earlier reviews as a growth rate."
+  },
+  "162": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14411374/",
+    "citation": "W B Kouwenhoven, J R Jude, G G Knickerbocker. Closed-chest cardiac massage. JAMA. 1960;173:1064–1067.",
+    "review_status": "Publication metadata and historical context checked.",
+    "pmid": "14411374",
+    "doi": "10.1001/jama.1960.03020280004002"
+  },
+  "163": {
+    "url": "https://med.virginia.edu/department-news/personal-annoucement-from-dr-jim-tucker",
+    "citation": "University of Virginia School of Medicine, Jim Tucker’s announcement, October 28, 2024.",
+    "review_status": "Official university history checked."
+  },
+  "164": {
+    "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are",
+    "citation": "University of Virginia School of Medicine — DOPS institutional history and directors.",
+    "review_status": "Official university history checked."
   }
 }

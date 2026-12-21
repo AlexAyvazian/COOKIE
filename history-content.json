@@ -531,6 +531,24 @@
     "17"
   ],
   [
+    "1960-07-09",
+    "Kouwenhoven, Jude and Knickerbocker publish modern closed-chest CPR",
+    "Science",
+    "milestone",
+    "The JAMA report on closed-chest cardiac massage helped establish modern resuscitation practice. The ability to revive people after cardiac arrest created the clinical opportunity to prospectively investigate their recalled experiences.",
+    "https://pubmed.ncbi.nlm.nih.gov/14411374/",
+    "162"
+  ],
+  [
+    "1961",
+    "Stevenson begins investigating children’s past-life reports",
+    "Survival research",
+    "milestone",
+    "Ian Stevenson traveled abroad to investigate accounts from children who described memories attributed to previous lives. The investigations preceded the creation of his research division at UVA.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are",
+    "135"
+  ],
+  [
     "1962",
     "Sperry's split-brain studies challenge unified awareness",
     "Science",
@@ -541,11 +559,11 @@
   ],
   [
     "1967",
-    "Ian Stevenson establishes UVA survival research division",
+    "Ian Stevenson founds UVA Division of Perceptual Studies",
     "Survival research",
     "milestone",
-    "Ian Stevenson established a research division at the University of Virginia for investigating experiences relevant to the mind–brain relationship and possible survival after death. The research program does not establish survival as a fact.",
-    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are/",
+    "Psychiatrist Ian Stevenson left the chair of psychiatry at the University of Virginia to lead a dedicated medical-school research division. Its investigations include unusual experiences, reports of past-life memories and the possible continuation of consciousness after bodily death. Its founding established an institutional home for a question that remained controversial.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are",
     "22"
   ],
   [
@@ -568,12 +586,21 @@
   ],
   [
     "1975",
-    "Moody popularizes near-death experiences in Life After Life",
+    "Raymond Moody publishes Life After Life",
     "Near-death research",
     "milestone",
-    "Moody's popular book collected descriptions of unusual experiences around life-threatening events and popularized the phrase near-death experience. Subsequent researchers developed more standardized methods to examine those reports.",
-    "https://www.cambridge.org/core/books/abs/neardeath-experiences/history-of-the-term-neardeath-experience/17040C1D8477DB929CA8DB7EDF277322",
+    "Physician and philosopher Raymond Moody gathered accounts of people who described unusual experiences near death. His 1975 book helped establish a shared vocabulary for the reports, bringing them to a large public audience and inspiring subsequent systematic investigations. The book is a collection and interpretation of narratives, not a controlled experiment.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/recommended-books",
     "103"
+  ],
+  [
+    "1977-11",
+    "Researchers establish the precursor to IANDS",
+    "Near-death research",
+    "milestone",
+    "John Audette helped create the Association for the Scientific Study of Near-Death Phenomena in Charlottesville. The organization began operating in 1978 and became IANDS in 1981. It formed a network around a subject that had largely been explored through individual reports.",
+    "https://iands.org/about/",
+    "136"
   ],
   [
     "1978",
@@ -585,6 +612,33 @@
     "104"
   ],
   [
+    "1980",
+    "Kenneth Ring publishes a systematic study of over 100 NDE cases",
+    "Near-death research",
+    "milestone",
+    "Ring’s book Life at Death drew on more than 100 cases, adding systematic comparisons to Moody’s popular collection. It helped develop measures of recurring characteristics that influenced later NDE scales.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/recommended-books",
+    "137"
+  ],
+  [
+    "1980-05",
+    "Neurologist Ernst Rodin challenges survival interpretations",
+    "Near-death research",
+    "minor",
+    "Rodin described his own experience during a dangerous medical event and argued that experiences of this kind could have physiological explanations. The paper illustrates the active disagreement that accompanied early medical research on NDEs.",
+    "https://pubmed.ncbi.nlm.nih.gov/7365486/",
+    "138"
+  ],
+  [
+    "1980-10",
+    "Greyson and Stevenson analyze 78 NDEs in a psychiatry journal",
+    "Near-death research",
+    "minor",
+    "A retrospective analysis in the American Journal of Psychiatry compared reported experiences, background traits and subsequent attitudes. The authors argued that their psychological significance and implications for patient care warranted more study.",
+    "https://pubmed.ncbi.nlm.nih.gov/7416264/",
+    "139"
+  ],
+  [
     "1981",
     "Lucid dreamers signal their awareness during REM sleep",
     "Sleep & dreams",
@@ -594,11 +648,29 @@
     "105"
   ],
   [
-    "1983",
-    "Greyson introduces a standardized near-death experience scale",
+    "1981-02",
+    "IANDS becomes an international research association",
     "Near-death research",
     "milestone",
-    "Bruce Greyson published a structured scale for studying features of reported near-death experiences, supporting more consistent research across reports.",
+    "The association relocated to Storrs, Connecticut, and adopted its current name, the International Association for Near-Death Studies. Founders included Kenneth Ring, Bruce Greyson, Raymond Moody, Michael Sabom and John Audette. IANDS supports scholarly publication, conferences, education and experiencer communities.",
+    "https://iands.org/about/",
+    "140"
+  ],
+  [
+    "1982",
+    "Cardiologist Michael Sabom publishes Recollections of Death",
+    "Near-death research",
+    "milestone",
+    "Sabom examined near-death accounts, particularly among his patients, and explored reported perceptions during medical emergencies. His book helped establish the medical investigation of NDEs as a distinct approach alongside philosophy and anecdotal collections.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/recommended-books",
+    "141"
+  ],
+  [
+    "1983-06",
+    "Bruce Greyson validates a 16-item NDE scale",
+    "Near-death research",
+    "milestone",
+    "Psychiatrist Bruce Greyson developed a standardized questionnaire from descriptions of 74 NDEs. The final 16-item instrument showed reliability and discrimination between clearly reported NDEs and less definite claims. This allowed future researchers to compare reports using a common measure.",
     "https://pubmed.ncbi.nlm.nih.gov/6854303/",
     "12"
   ],
@@ -630,6 +702,24 @@
     "107"
   ],
   [
+    "1990-11-10",
+    "UVA researchers compare near-death reports with medical records",
+    "Near-death research",
+    "minor",
+    "Owens, Cook and Stevenson compared 58 cases. Similar experiences were reported by patients who genuinely faced imminent death and patients who did not; the former more often described heightened cognition and light perception. The Lancet publication brought a medical-record comparison to the debate.",
+    "https://pubmed.ncbi.nlm.nih.gov/1978037/",
+    "142"
+  ],
+  [
+    "1994",
+    "Scientists found the Association for the Scientific Study of Consciousness",
+    "Science",
+    "milestone",
+    "The academic association created a dedicated interdisciplinary forum for consciousness research, spanning neuroscience, cognitive science, medicine and philosophy. Its first conference took place in 1997.",
+    "https://theassc.org/about-us/",
+    "143"
+  ],
+  [
     "1995",
     "Chalmers defines the hard problem of consciousness",
     "Philosophy",
@@ -648,6 +738,15 @@
     "48"
   ],
   [
+    "1997",
+    "Peter and Elizabeth Fenwick publish an investigation of over 300 NDEs",
+    "Near-death research",
+    "milestone",
+    "Neuropsychiatrist Peter Fenwick and Elizabeth Fenwick collected accounts from hundreds of experiencers, extending the documentary record and helping stimulate research in the United Kingdom.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/recommended-books",
+    "144"
+  ],
+  [
     "1998",
     "Dehaene and colleagues propose a global neuronal workspace",
     "Science",
@@ -657,11 +756,20 @@
     "14"
   ],
   [
+    "1998",
+    "Oncologist Jeffrey Long founds the Near-Death Experience Research Foundation",
+    "Near-death research",
+    "milestone",
+    "Jeffrey Long established NDERF to gather firsthand NDE accounts through an online archive. Its questionnaire-based collection expanded access to reports across countries and languages; related archives later collected after-death communication and other experiences.",
+    "https://www.nderf.org/pages_about.html",
+    "145"
+  ],
+  [
     "2001-02",
-    "Cardiac arrest survivors report memories in a prospective study",
+    "Sam Parnia begins prospective cardiac-arrest NDE research",
     "Near-death research",
     "minor",
-    "Of 63 cardiac arrest survivors interviewed within a week, 11.1% reported memories; most of these had NDE characteristics.",
+    "Parnia, Waller, Yeates and Fenwick interviewed 63 survivors within a week of cardiac arrest. Seven recalled experiences; most of these met NDE criteria. The work helped move research from self-selected narratives toward prospective hospital-based studies.",
     "https://pubmed.ncbi.nlm.nih.gov/11426476/",
     "109"
   ],
@@ -673,6 +781,15 @@
     "62 participants (18%) described NDEs; 41 (12%) met the study's core-experience definition. Duration of arrest and several tested clinical factors were not associated with reports.",
     "https://pubmed.ncbi.nlm.nih.gov/11755611/",
     "23"
+  ],
+  [
+    "2002",
+    "Bruce Greyson takes leadership of UVA perceptual studies",
+    "Survival research",
+    "milestone",
+    "Greyson succeeded Stevenson as director of the Division of Perceptual Studies, supporting an ongoing academic program investigating NDEs and other unusual experiences. Stevenson remained active in past-life case research.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are",
+    "146"
   ],
   [
     "2002-09-19",
@@ -711,6 +828,15 @@
     "129"
   ],
   [
+    "2006",
+    "Steven Laureys establishes the Liège Coma Science Group",
+    "Science",
+    "milestone",
+    "The group’s institutional history dates its founding to 2006. It applies clinical neurology and brain measurement to disorders of consciousness and also studies NDEs and other altered experiences. The group connects bedside care to research on subjective awareness.",
+    "https://www.coma.uliege.be/",
+    "147"
+  ],
+  [
     "2006-09-08",
     "Owen detects covert task-following through brain imaging",
     "Science",
@@ -736,6 +862,24 @@
     "Tononi proposed that consciousness relates to the organization and integration of information within a system. Its assumptions remain debated.",
     "https://plato.stanford.edu/entries/consciousness/",
     "15"
+  ],
+  [
+    "2008",
+    "UVA perceptual studies expands into new research facilities",
+    "Survival research",
+    "milestone",
+    "Director Jim Tucker later documented the division’s 2008 relocation from a small house to a substantially larger modern facility. The expansion reflects a dedicated program growing beyond the original research setting.",
+    "https://med.virginia.edu/department-news/personal-annoucement-from-dr-jim-tucker",
+    "163"
+  ],
+  [
+    "2008-09-10",
+    "University of Southampton announces the international AWARE study",
+    "Near-death research",
+    "minor",
+    "After a pilot phase, the Human Consciousness Project announced expansion of Sam Parnia’s AWARE study across hospitals in the UK, continental Europe and North America. Parnia worked with Peter Fenwick and clinicians at Southampton to investigate reports of awareness during resuscitation.",
+    "https://www.southampton.ac.uk/news/2008/09/worlds-largest-ever-study-of-near-death-experiences.page",
+    "148"
   ],
   [
     "2009-07",
@@ -810,15 +954,6 @@
     "24"
   ],
   [
-    "2014",
-    "AWARE researchers report one potentially verifiable recall",
-    "Near-death research",
-    "minor",
-    "Study distinguished memory themes, NDE reports and explicit recall of resuscitation. Authors reported one potentially verifiable episode.",
-    "https://pubmed.ncbi.nlm.nih.gov/25301715/",
-    "25"
-  ],
-  [
     "2014-01",
     "Hospice patients report comforting dreams of the deceased",
     "Lucidity",
@@ -826,6 +961,33 @@
     "Of 59 hospice participants in the final sample, most reported at least one dream or vision. Encounters featuring deceased people or pets were rated more comforting than other experiences.",
     "https://pubmed.ncbi.nlm.nih.gov/24410369/",
     "119"
+  ],
+  [
+    "2014-09",
+    "Jim Tucker becomes director of UVA Division of Perceptual Studies",
+    "Survival research",
+    "milestone",
+    "Child psychiatrist Jim Tucker succeeded Bruce Greyson, continuing UVA’s research on reported past-life memories alongside its longstanding studies of near-death and other experiences.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are",
+    "164"
+  ],
+  [
+    "2014-10-07",
+    "AWARE I studies 2,060 cardiac arrests across medical centers",
+    "Near-death research",
+    "milestone",
+    "The study enrolled 2,060 cardiac arrest events across 15 medical centers. Of 101 survivors completing the second interview stage, 9% reported NDEs and 2% described explicit recall of resuscitation events. The authors reported one episode with corroborating details. This made hospital-based investigation of awareness a multicenter clinical research question.",
+    "https://pubmed.ncbi.nlm.nih.gov/25301715/",
+    "25"
+  ],
+  [
+    "2014-11",
+    "Review finds more empirical NDE research after 2000",
+    "Near-death research",
+    "minor",
+    "Sleutjes, Moreira-Almeida and Greyson examined 266 relevant publications indexed in Web of Knowledge. They reported more longitudinal and cross-sectional studies since 2000 and greater geographical diversity, although reviews and descriptions still dominated the literature. This documents a change in research activity rather than acceptance of one explanation.",
+    "https://pubmed.ncbi.nlm.nih.gov/25357254/",
+    "149"
   ],
   [
     "2015-01-07",
@@ -846,6 +1008,24 @@
     "121"
   ],
   [
+    "2017-01",
+    "Bibliometric study documents decades of growth in survival-related research",
+    "Survival research",
+    "milestone",
+    "Daher and colleagues analyzed 1,954 articles, including 598 on NDEs, 565 on mediumship, 244 on reported past-life memories and 56 on end-of-life experiences. They reported rising output across the decades, with a different pattern for mediumship.",
+    "https://pubmed.ncbi.nlm.nih.gov/27922909/",
+    "150"
+  ],
+  [
+    "2017-05",
+    "Parnia Lab begins AWARE II hospital enrollment",
+    "Near-death research",
+    "milestone",
+    "AWARE II began recruiting in May 2017 and followed hospital cardiac arrests through March 2020. The expanded design combined survivor interviews with cerebral oxygenation and EEG measurements, alongside audiovisual stimuli. NYU’s Parnia Lab became a major interdisciplinary clinical research center for these questions.",
+    "https://nyulangone.org/news/patients-recall-death-experiences-after-cardiac-arrest",
+    "151"
+  ],
+  [
     "2019",
     "Researchers propose studying paradoxical lucidity in dementia",
     "Lucidity",
@@ -862,6 +1042,24 @@
     "A controlled study examined changes in self-consciousness and connectivity associated with psilocybin-assisted mindfulness training, contributing to investigations of the neural correlates of altered self-experience.",
     "https://pubmed.ncbi.nlm.nih.gov/30965131/",
     "122"
+  ],
+  [
+    "2019-08-27",
+    "Neurologists study NDE reports across 35 countries",
+    "Near-death research",
+    "minor",
+    "Kondziella, Dreier and Olsen analyzed 1,034 crowdsourced respondents from 35 countries. About 10% met the Greyson scale threshold, and self-reported REM intrusion was associated with NDEs. This extended systematic investigation beyond a single hospital or country.",
+    "https://pubmed.ncbi.nlm.nih.gov/31523519/",
+    "153"
+  ],
+  [
+    "2019-09-01",
+    "Templeton funds a $6 million test of competing consciousness theories",
+    "Science",
+    "milestone",
+    "Templeton World Charity Foundation funded Lucia Melloni’s international adversarial collaboration, with Max Planck as the grantee. Opposing research groups agreed to test predictions of global neuronal workspace and integrated information theories, paving the way for the 2025 published results.",
+    "https://www.templetonworldcharity.org/projects-resources/project-database/0389",
+    "152"
   ],
   [
     "2020-10-25",
@@ -882,6 +1080,15 @@
     "132"
   ],
   [
+    "2020-11-20",
+    "Liège and UVA researchers validate a new NDE content scale",
+    "Near-death research",
+    "milestone",
+    "Charlotte Martial, Bruce Greyson, Steven Laureys and collaborators developed a 20-item instrument named the NDE-C scale to improve measurement of reported NDE content. The authors reported good reliability and validity, updating the research tools first developed in the 1980s.",
+    "https://pubmed.ncbi.nlm.nih.gov/33227590/",
+    "154"
+  ],
+  [
     "2021-02",
     "Lucid dreamers answer questions in real time during REM",
     "Sleep & dreams",
@@ -898,6 +1105,15 @@
     "Researchers examined reported visual, tactile, auditory and olfactory sensations in spontaneous experiences described as after-death communications. The research systematically characterized reports rather than establishing their source.",
     "https://pubmed.ncbi.nlm.nih.gov/33642208/",
     "124"
+  ],
+  [
+    "2021-03",
+    "Bruce Greyson publishes a physician’s account of decades of NDE research",
+    "Near-death research",
+    "milestone",
+    "In After, Greyson describes how clinical encounters and decades of research challenged his initial assumptions and motivated investigations into consciousness and death. The UVA research page reports that he has studied more than 1,000 cases. The book brought his experience to a broader audience.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/recommended-books",
+    "155"
   ],
   [
     "2021-05-21",
@@ -925,6 +1141,24 @@
     "Researchers studied reported after-death communication experiences and attitudes toward them. Their findings concern reported experiences, not independent confirmation of contact.",
     "https://pubmed.ncbi.nlm.nih.gov/34240655/",
     "28"
+  ],
+  [
+    "2022-02-18",
+    "Parnia, Greyson and international colleagues propose NDE research standards",
+    "Near-death research",
+    "minor",
+    "A multidisciplinary group with affiliations including NYU, UVA, Southampton, Harvard and King’s College London proposed terminology, methodological standards and future research priorities for recalled experiences of death. Subsequent published commentaries disputed aspects of the proposal, demonstrating an active methodological debate.",
+    "https://pubmed.ncbi.nlm.nih.gov/35181885/",
+    "156"
+  ],
+  [
+    "2022-11-06",
+    "AWARE II findings reach the American Heart Association scientific meeting",
+    "Near-death research",
+    "minor",
+    "Researchers presented preliminary AWARE II findings at the resuscitation science symposium during the American Heart Association Scientific Sessions. The presentation shows that clinical awareness research was being discussed at a major medical conference, ahead of the 2023 journal publication.",
+    "https://nyulangone.org/news/patients-recall-death-experiences-after-cardiac-arrest",
+    "157"
   ],
   [
     "2022-12-12",
@@ -955,10 +1189,10 @@
   ],
   [
     "2023-07-07",
-    "AWARE II documents recalled experiences during resuscitation",
+    "NYU Parnia Lab publishes AWARE II results from 25 hospitals",
     "Near-death research",
     "milestone",
-    "28 survivors were interviewed; 11 reported relevant memories or perceptions. No participant identified the visual target; one identified the auditory target. Network activity consistent with consciousness was observed during CPR.",
+    "Led by Sam Parnia at NYU Grossman School of Medicine, AWARE II followed 567 in-hospital arrests in the United States and United Kingdom. Of 28 interviewed survivors, 11 recalled experiences suggestive of awareness. None identified the visual stimulus; one identified the auditory stimulus. EEG activity compatible with consciousness sometimes appeared during CPR. The study built on AWARE I by adding physiological measurements and systematic perception tests; it did not establish awareness after irreversible death.",
     "https://pubmed.ncbi.nlm.nih.gov/37423492/",
     "16"
   ],
@@ -970,6 +1204,24 @@
     "Researchers signed a declaration supporting conscious experience in mammals and birds and recognizing a realistic possibility of conscious experience in other animals.",
     "https://sites.google.com/nyu.edu/nydeclaration/declaration",
     "31"
+  ],
+  [
+    "2024-05-28",
+    "Review synthesizes eleven prospective cardiac-arrest NDE studies",
+    "Near-death research",
+    "minor",
+    "Kovoor and colleagues identified 11 prospective studies after screening 60 records. Reported incidence varied considerably across studies, and differences in methods prevented a pooled estimate. Multiple countries were represented, showing growth beyond individual case reports.",
+    "https://pubmed.ncbi.nlm.nih.gov/38806961/",
+    "158"
+  ],
+  [
+    "2024-07-06",
+    "NDERF and University of Oregon study 834 experiencers’ long-term changes",
+    "Near-death research",
+    "milestone",
+    "Jeffrey Long and neuroscientist Marjorie Woollacott collaborated on a study of long-term self-reported changes following NDEs. The published project included 834 experiencers, connecting a large report archive with university-based research.",
+    "https://pubmed.ncbi.nlm.nih.gov/38996518/",
+    "159"
   ],
   [
     "2024-08-14",
@@ -988,6 +1240,15 @@
     "Among 31 adults who reported both experiences, mystical features and some lasting effects overlapped. NDEs involved more disembodiment, whereas psychedelic experiences involved more visual imagery.",
     "https://pubmed.ncbi.nlm.nih.gov/39220326/",
     "134"
+  ],
+  [
+    "2025",
+    "Julie Exline succeeds Jim Tucker as director of UVA DOPS",
+    "Survival research",
+    "minor",
+    "The university’s institutional history records a new director after Jim Tucker retired in January 2025. This marks the continuation of a dedicated research program that began with Ian Stevenson in 1967 and continued under Bruce Greyson and Jim Tucker.",
+    "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/who-we-are",
+    "160"
   ],
   [
     "2025-04-28",
@@ -1015,6 +1276,15 @@
     "A scoping review mapped research on end-of-life dreams and visions and terminal lucidity, identifying questions for further investigation.",
     "https://pubmed.ncbi.nlm.nih.gov/40627515/",
     "35"
+  ],
+  [
+    "2025-07-30",
+    "Bibliometric review maps 775 NDE publications from 1977 to 2025",
+    "Near-death research",
+    "milestone",
+    "Sandra Barreto analyzed 775 articles in Scopus from 1977 to April 2025. The United States, United Kingdom and Belgium led research output in this dataset. The literature spans neurology, psychology and narratives, while no single explanatory theory has attained agreement. This is direct evidence of the expansion and multidisciplinary nature of the subject.",
+    "https://pubmed.ncbi.nlm.nih.gov/40739712/",
+    "161"
   ],
   [
     "2025-08",
