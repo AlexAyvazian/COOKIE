@@ -16,10 +16,18 @@ vec3 encodeSRGB(vec3 linearRGB) {
 void main() {
   vec2 uv = vUv;
   float t = uTime;
-  // Taper the warp at the edges so none of the color centers leave the viewport.
-  vec2 w = vec2(fbm(uv*2.1+t*0.1), fbm(uv*2.1-t*0.1+3.1)) - 0.5;
+  // Radial twist preserves the color fields as it winds their boundaries.
+  // At the edge of the viewport the twist fades back to the original coordinates.
+  vec2 q = uv - vec2(0.5);
+  float radius = length(q);
+  float envelope = 1.0 - smoothstep(0.06, 0.56, radius);
+  float twist = uSwirl * (1.0 + 0.2 * sin(t*0.24)) * envelope;
+  float co = cos(twist), si = sin(twist);
+  vec2 p = vec2(co*q.x - si*q.y, si*q.x + co*q.y) + vec2(0.5);
+  // Add fluid turbulence to soften the spiral and keep it from looking geometric.
+  vec2 w = vec2(fbm(uv*2.3+t*0.1), fbm(uv*2.3-t*0.1+3.1)) - 0.5;
   vec2 edge = sin(uv * 3.14159265);
-  vec2 p = uv + w * uSwirl * 0.22 * edge;
+  p += w * uSwirl * 0.35 * edge;
   float wa=pointWeight(p,colorPoint(0.0,t));
   float wb=pointWeight(p,colorPoint(1.0,t));
   float wc=pointWeight(p,colorPoint(2.0,t));
