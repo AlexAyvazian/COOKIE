@@ -30,6 +30,19 @@ for slug, name in [('sculptural-3d-blob','blob.js'),('shader-mesh-gradient','mes
         b=b.replace('h=new mn.Vector3(0,0,1),u=0,d=0','h=new mn.Vector3(0,0,1),u=e.phase||0,d=0')
         assert b.count('clear:"#0a0a12",tone:!1')==1
         b=b.replace('clear:"#0a0a12",tone:!1','alpha:!0,tone:!1')
+    if name=='mesh.js':
+        # Extend the original four-point mesh with one equally weighted fifth point.
+        # Keep the original noise, time, grain and swirl implementation unchanged.
+        replacements=[
+            ('float wa=1./pow(distance(p,a)', 'vec2 e=vec2(uAspect*(.5+.37*sin(t*.25+2.1)),.5+.37*cos(t*.32+1.7));\n float wa=1./pow(distance(p,a)'),
+            ('wd=1./pow(distance(p,d)+.05,2.);','wd=1./pow(distance(p,d)+.05,2.),we=1./pow(distance(p,e)+.05,2.);'),
+            ('(uC1*wa+uC2*wb+uC3*wc+uC4*wd)/(wa+wb+wc+wd)', '(uC1*wa+uC2*wb+uC3*wc+uC4*wd+uC5*we)/(wa+wb+wc+wd+we)'),
+            ('uC4:{value:t("c4")},uSwirl:', 'uC4:{value:t("c4")},uC5:{value:t("c5")},uSwirl:'),
+            ('["c1","c2","c3","c4"].forEach', '["c1","c2","c3","c4","c5"].forEach'),
+        ]
+        for old,new in replacements:
+            assert b.count(old)==1,old
+            b=b.replace(old,new)
     (ASSETS/name).write_text(b)
     shutil.copy(ROOT/'vendor'/slug/'LICENSE.txt', ASSETS/(name+'.LICENSE.txt'))
 
@@ -43,7 +56,7 @@ def nav(current=''):
     active=' aria-current="page"' if current=="research" else ""
     return f'<header class="topbar"><a class="brand" href="/">Consciousness</a><nav aria-label="Research topics"><a href="/research/"{active}>All topics</a></nav></header>'
 
-params={'c1':'#b1dd8c','c2':'#7c3aed','c3':'#00c7fc','c4':'#fffb00','speed':1.48,'swirl':3,'grain':0}
+params={'c1':'#01efac','c2':'#01cbae','c3':'#2082a6','c4':'#524096','c5':'#5f2a84','speed':1.48,'swirl':3,'grain':0}
 (SITE/'index.html').write_text(head('Consciousness','mesh.js')+f'''<body class="landing"><main class="landing-main"><article class="intro" data-fx="shader-mesh-gradient"><div class="fx-stage mesh-surface" aria-hidden="true"></div>{controls(params)}<h1><a href="/research/" aria-label="Consciousness — enter research">Consciousness</a></h1></article></main></body></html>''')
 research=SITE/'research';research.mkdir(exist_ok=True)
 topics=json.loads((ROOT/'topics.json').read_text())
