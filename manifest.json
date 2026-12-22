@@ -1,7 +1,7 @@
 {
   "/index.html": {
-    "hash": "f9df3c2f6f626873d4df5140c443b8b2",
-    "size": 2227
+    "hash": "913530db57cd7b30e67b9797c8ee1f54",
+    "size": 3342
   },
   "/assets/styles.css": {
     "hash": "a082f3f5b9b6a62546efe8178244a843",
@@ -12,8 +12,8 @@
     "size": 11882
   },
   "/assets/effects/ripple.js": {
-    "hash": "3c1b68629c4e38eab88e5bc3634f0d9f",
-    "size": 7212
+    "hash": "cb60c5e9eaa9e28e522e62055024141e",
+    "size": 4244
   },
   "/assets/effects/blob.js.LICENSE.txt": {
     "hash": "d57ffcc8dd9a32348d30b7a771cb10ef",
@@ -36,8 +36,8 @@
     "size": 11856
   },
   "/assets/nasdaq/1.bundle.js": {
-    "hash": "288b713de6c468d77a7c634ca1a8d6c9",
-    "size": 676586
+    "hash": "a681508a4a5bd3f20f8c224a20b00371",
+    "size": 677103
   },
   "/assets/nasdaq/assets/fonts/b331e9c4660054fa52f8c0939672f627.woff": {
     "hash": "b5f12ad7923f22e145b02ff091b338dd",

@@ -86,6 +86,9 @@ rep("n(\"p\",{staticClass:\"bubble-story__summary\"},[t._v(u.summary)]),u.url?n(
 rep("n(\"CopyBtn\",{staticClass:\"bubble-story__copy\"})],1):t._e()])]),t.$media.size<2?","n(\"CopyBtn\",{staticClass:\"bubble-story__copy\"})],1):t._e()]),u.url?n(\"a\",{staticClass:\"bubble-story__source\",attrs:{href:u.url,target:\"_blank\",rel:\"noopener noreferrer\"}},[t._v(\"Read original source ↗\")]):t._e()]),t.$media.size<2?")
 # Increase only the independent firefly sparkle luminance by 18%.
 rep('vLuminance = .4 + .2*cos(200.0*(aData.z-uCycle));','vLuminance = 1.18 * (.4 + .2*cos(200.0*(aData.z-uCycle)));')
+# Preserve ambient playback position and mute preference across the landing flash.
+rep('this.audioElem.gain.gain.setValueAtTime(0,xe.context.currentTime)},beforeDestroy()','this.audioElem.gain.gain.setValueAtTime(0,xe.context.currentTime);try{const k="consciousness-music-handoff-v1",raw=sessionStorage.getItem(k);sessionStorage.removeItem(k);const h=raw&&JSON.parse(raw);if(h&&Date.now()-h.stamp<15000){this.$store.audio.muted=!!h.muted,xe.setMute(!!h.muted);const el=this.$el,seek=()=>{if(Number.isFinite(el.duration)&&el.duration>0)el.currentTime=Math.max(0,h.time)%el.duration};el.readyState>=1?seek():el.addEventListener("loadedmetadata",seek,{once:!0});this.start(),xe.context.resume().catch(()=>{}),el.play().catch(()=>{})}}catch(e){}},beforeDestroy()')
+rep('this.$el.play(),"story"==this.$router.history.current.name','this.$el.play().catch(()=>{}),"story"==this.$router.history.current.name')
 (N/'1.bundle.js').write_text(b)
 m=(SRC/'main.js').read_text()
 assert m.count('r.p="/"')==1
