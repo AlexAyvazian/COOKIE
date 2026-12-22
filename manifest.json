@@ -1,7 +1,7 @@
 {
   "/index.html": {
-    "hash": "10512695c55963751dde8071798cd7a4",
-    "size": 1300
+    "hash": "f9df3c2f6f626873d4df5140c443b8b2",
+    "size": 2227
   },
   "/assets/styles.css": {
     "hash": "a082f3f5b9b6a62546efe8178244a843",
@@ -2782,5 +2782,13 @@
   "/assets/nasdaq/static/datas/stories/555.json": {
     "hash": "16154f17a0c593ce317fdaeb64d273b0",
     "size": 742
+  },
+  "/assets/effects/fluid-ink.js": {
+    "hash": "0dcc9ec1d86741e9ff067b1a84f125ee",
+    "size": 721858
+  },
+  "/assets/effects/fluid-ink-LICENSE.txt": {
+    "hash": "d57ffcc8dd9a32348d30b7a771cb10ef",
+    "size": 1090
   }
 }
