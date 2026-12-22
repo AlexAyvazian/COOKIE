@@ -1,0 +1,12 @@
+/* Small sound control in the existing topic navigation, no hero layout change. */
+.topic-page .topbar .research-audio-control{
+  display:grid;place-items:center;flex:none;width:42px;height:42px;padding:0;
+  color:#fff;background:#000;border:1px solid #ffffff65;border-radius:50%;
+  cursor:pointer;
+}
+.topic-page .research-audio-control svg{width:21px;height:21px}
+.topic-page .research-audio-control[aria-pressed="false"] .sound-waves,
+.topic-page .research-audio-control[aria-pressed="true"] .sound-slash{display:none}
+.topic-page .research-audio-control:hover{border-color:#fff}
+.topic-page .research-audio-control:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(max-width:720px){.topic-page .topbar .research-audio-control{width:36px;height:36px}}
