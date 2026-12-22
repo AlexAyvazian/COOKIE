@@ -16,11 +16,12 @@ const params={count:140,link:120,mode:'repel',speed:.5,colour:'#93c5fd'};
 function render(now){
   frame=0;
   if(!open||!effect||document.hidden)return;
-  const dt=last?Math.min(.05,(now-last)/1000):0;
+  const delta=last?Math.max(0,(now-last)/1000):0;
+  const dt=Math.min(.05,delta);
   last=now;
-  if(!paused)elapsed+=dt;
+  if(!paused)elapsed+=delta;
   const p=Math.max(0,Math.min(1,(elapsed-HOLD)/FADE));
-  stage.style.opacity=String(1-p*p*(3-2*p));
+  
   effect.frame(elapsed,paused?0:dt,{pointer,paused});
   if(p>=1){motion.textContent='Replay constellation';motion.setAttribute('aria-pressed','false');return}
   if(!paused)frame=requestAnimationFrame(render);
@@ -28,8 +29,11 @@ function render(now){
 function start(){
   if(effect)effect.destroy();
   stage.replaceChildren();
-  stage.style.opacity='1';
-  elapsed=0;last=0;paused=reduced.matches;
+  stage.classList.remove('is-fading','is-paused');
+  void stage.offsetWidth;
+  stage.classList.add('is-fading');
+  elapsed=0;last=performance.now();paused=reduced.matches;
+  stage.classList.toggle('is-paused',paused);
   try{
     effect=create(stage,params);
     // The supplied demo creates its own sample copy; use our actual HTML hero title.
@@ -79,9 +83,14 @@ const observer=new MutationObserver(attach);
 observer.observe(document.body,{childList:true,subtree:true});
 attach();
 back.addEventListener('click',()=>hide());
+stage.addEventListener('animationend',e=>{
+  if(e.animationName!=='connected-constellation-fade'||!open)return;
+  elapsed=HOLD+FADE;cancelAnimationFrame(frame);frame=0;
+  motion.textContent='Replay constellation';motion.setAttribute('aria-pressed','false');
+});
 motion.addEventListener('click',()=>{
-  if(elapsed>=HOLD+FADE){start();if(paused){paused=false;motion.textContent='Pause motion';motion.setAttribute('aria-pressed','false')}return}
-  paused=!paused;last=0;motion.textContent=paused?'Play motion':'Pause motion';motion.setAttribute('aria-pressed',String(paused));
+  if(elapsed>=HOLD+FADE||motion.textContent==='Replay constellation'){start();if(paused){paused=false;stage.classList.remove('is-paused');motion.textContent='Pause motion';motion.setAttribute('aria-pressed','false')}return}
+  paused=!paused;last=performance.now();stage.classList.toggle('is-paused',paused);motion.textContent=paused?'Play motion':'Pause motion';motion.setAttribute('aria-pressed',String(paused));
   cancelAnimationFrame(frame);frame=requestAnimationFrame(render);
 });
 hero.addEventListener('pointermove',e=>{pointer.active=e.pointerType!=='touch';pointer.x=e.clientX/hero.clientWidth;pointer.y=e.clientY/hero.clientHeight});

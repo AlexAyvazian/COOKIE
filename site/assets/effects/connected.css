@@ -9,6 +9,9 @@
 .connected-section{position:fixed;inset:0;z-index:9;background:#000;color:#fff;display:grid;place-items:center;overflow:hidden;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .7s ease,visibility 0s .7s;}
 .connected-section.is-open{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .7s ease,visibility 0s;}
 .connected-stage{position:absolute;inset:0;pointer-events:none;opacity:1}
+.connected-stage.is-fading{animation:connected-constellation-fade 10.5s linear both}
+.connected-stage.is-paused{animation-play-state:paused}
+@keyframes connected-constellation-fade{0%,33.333%{opacity:1}100%{opacity:0}}
 .connected-stage .fx-pn-stage,.connected-stage canvas{position:absolute;inset:0;width:100%;height:100%}
 .connected-title{position:relative;z-index:1;text-align:center;margin:0 5vw;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",sans-serif;font-size:clamp(44px,8.2vw,150px);font-weight:750;line-height:1.03;letter-spacing:-.055em;color:#fff;outline:none;pointer-events:none;text-wrap:balance}
 .connected-motion{position:absolute;right:max(22px,env(safe-area-inset-right));bottom:max(22px,env(safe-area-inset-bottom));z-index:2;color:#fff;background:#0005;border:1px solid #ffffff66;border-radius:999px;padding:8px 14px;font:inherit;font-size:12px;cursor:pointer;}
