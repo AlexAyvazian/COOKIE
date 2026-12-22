@@ -8,8 +8,8 @@
     "size": 5385
   },
   "/research/index.html": {
-    "hash": "46e442789c4ce587ee383240e46aa095",
-    "size": 12503
+    "hash": "737b429b4cd0b44162541278d9fd33c2",
+    "size": 12938
   },
   "/assets/effects/ripple.js": {
     "hash": "fa76c403bdac55a8dafb4d0016260ce6",
@@ -2872,11 +2872,11 @@
     "size": 768
   },
   "/assets/effects/connected.js": {
-    "hash": "1fda5337de94b9e3769088349c81dd50",
-    "size": 4840
+    "hash": "12e4b795bb3496e83b6a3de9085cb1cf",
+    "size": 4814
   },
   "/assets/effects/connected.css": {
-    "hash": "e3d6910ca72e86949e51495f1557a455",
-    "size": 3262
+    "hash": "619dde595124924374e2637aeee9610d",
+    "size": 3952
   }
 }

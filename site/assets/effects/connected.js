@@ -2,64 +2,69 @@
    already hosted at /assets/topic-hero/effects/interactive-particle-field.js. */
 import {create} from '/assets/topic-hero/effects/interactive-particle-field.js';
 
-const hero=document.querySelector('.connected-section');
-const stage=hero.querySelector('.connected-stage');
-const title=hero.querySelector('.connected-title');
-const back=hero.querySelector('.connected-back');
-const motion=hero.querySelector('.connected-motion');
+const page=document.querySelector('.connected-section');
+const hero=page.querySelector('.connected-hero');
+const stage=page.querySelector('.connected-stage');
+const title=page.querySelector('.connected-title');
+const back=page.querySelector('.connected-back');
+const down=page.querySelector('.connected-down');
+const motion=page.querySelector('.connected-motion');
+const findings=page.querySelector('.connected-findings');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-let currentView=null,trigger=null,effect=null,frame=0,elapsed=0,last=0,paused=false,open=false;
+let currentView=null,trigger=null,effect=null,frame=0,elapsed=0,last=0,paused=false,open=false,visible=true;
 const pointer={active:false,x:.5,y:.5};
-const HOLD=3.5,FADE=7;
-const params={count:140,link:120,mode:'repel',speed:.5,colour:'#93c5fd'};
+const params={count:260,link:105,mode:'repel',speed:.5,colour:'#93c5fd'};
+const targetLink=()=>Math.min(168,Math.max(105,hero.clientWidth*.23));
+function sizeNetwork(){params.count=Math.round(Math.max(85,Math.min(340,260*hero.clientWidth*hero.clientHeight/(1363*936))))}
 
 function render(now){
   frame=0;
-  if(!open||!effect||document.hidden)return;
+  if(!open||!effect||document.hidden||!visible)return;
   const delta=last?Math.max(0,(now-last)/1000):0;
   const dt=Math.min(.05,delta);
   last=now;
   if(!paused)elapsed+=delta;
-  const p=Math.max(0,Math.min(1,(elapsed-HOLD)/FADE));
-  
+  const growth=reduced.matches?1:Math.min(1,elapsed/8);
+  const end=targetLink();
+  params.link=end*(.67+.33*growth*growth*(3-2*growth));
   effect.frame(elapsed,paused?0:dt,{pointer,paused});
-  if(p>=1){motion.textContent='Replay constellation';motion.setAttribute('aria-pressed','false');return}
   if(!paused)frame=requestAnimationFrame(render);
+}
+function refresh(){
+  cancelAnimationFrame(frame);frame=0;last=0;
+  if(open&&effect&&visible&&!document.hidden)frame=requestAnimationFrame(render);
 }
 function start(){
   if(effect)effect.destroy();
   stage.replaceChildren();
-  stage.classList.remove('is-fading','is-paused');
-  void stage.offsetWidth;
-  stage.classList.add('is-fading');
-  elapsed=0;last=performance.now();paused=reduced.matches;
-  stage.classList.toggle('is-paused',paused);
+  elapsed=0;last=0;paused=reduced.matches;pointer.active=false;sizeNetwork();
+  params.link=targetLink()*(paused?1:.67);
   try{
     effect=create(stage,params);
-    // The supplied demo creates its own sample copy; use our actual HTML hero title.
+    // Remove the supplied demo's sample copy; the real title remains HTML.
     stage.querySelector('.fx-hero')?.remove();
   }catch(e){effect=null;motion.hidden=true;return}
   motion.hidden=false;
   motion.textContent=paused?'Play motion':'Pause motion';
   motion.setAttribute('aria-pressed',String(paused));
-  cancelAnimationFrame(frame);
-  frame=requestAnimationFrame(render);
+  refresh();
 }
 function show(){
   if(open)return;
-  open=true;
-  hero.inert=false;
-  hero.removeAttribute('aria-hidden');
-  hero.classList.add('is-open');
+  open=true;visible=true;
+  page.inert=false;
+  page.removeAttribute('aria-hidden');
+  page.classList.add('is-open');
   document.body.classList.add('connected-open');
   if(currentView){currentView.inert=true;currentView.setAttribute('aria-hidden','true')}
+  page.scrollTop=0;
   start();
   title.focus({preventScroll:true});
 }
 function hide(restoreFocus=true){
   if(!open)return;
   open=false;cancelAnimationFrame(frame);frame=0;
-  hero.classList.remove('is-open');hero.inert=true;hero.setAttribute('aria-hidden','true');
+  page.classList.remove('is-open');page.inert=true;page.setAttribute('aria-hidden','true');
   document.body.classList.remove('connected-open');
   if(currentView){currentView.inert=false;currentView.removeAttribute('aria-hidden')}
   if(restoreFocus)trigger?.focus({preventScroll:true});
@@ -70,8 +75,7 @@ function attach(){
     if(open)hide(false);
     currentView=view;
   }
-  if(!view)return;
-  if(view.querySelector('.topics-next'))return;
+  if(!view||view.querySelector('.topics-next'))return;
   trigger=document.createElement('button');
   trigger.type='button';trigger.className='topics-next';
   trigger.setAttribute('aria-label','Everything is connected');trigger.title='Everything is connected';
@@ -83,18 +87,24 @@ const observer=new MutationObserver(attach);
 observer.observe(document.body,{childList:true,subtree:true});
 attach();
 back.addEventListener('click',()=>hide());
-stage.addEventListener('animationend',e=>{
-  if(e.animationName!=='connected-constellation-fade'||!open)return;
-  elapsed=HOLD+FADE;cancelAnimationFrame(frame);frame=0;
-  motion.textContent='Replay constellation';motion.setAttribute('aria-pressed','false');
+down.addEventListener('click',()=>{
+  findings.querySelector('h2').focus({preventScroll:true});
+  page.scrollTo({top:findings.offsetTop,behavior:reduced.matches?'instant':'smooth'});
 });
 motion.addEventListener('click',()=>{
-  if(elapsed>=HOLD+FADE||motion.textContent==='Replay constellation'){start();if(paused){paused=false;stage.classList.remove('is-paused');motion.textContent='Pause motion';motion.setAttribute('aria-pressed','false')}return}
-  paused=!paused;last=performance.now();stage.classList.toggle('is-paused',paused);motion.textContent=paused?'Play motion':'Pause motion';motion.setAttribute('aria-pressed',String(paused));
-  cancelAnimationFrame(frame);frame=requestAnimationFrame(render);
+  paused=!paused;motion.textContent=paused?'Play motion':'Pause motion';
+  motion.setAttribute('aria-pressed',String(paused));refresh();
 });
-hero.addEventListener('pointermove',e=>{pointer.active=e.pointerType!=='touch';pointer.x=e.clientX/hero.clientWidth;pointer.y=e.clientY/hero.clientHeight});
+hero.addEventListener('pointermove',e=>{
+  pointer.active=e.pointerType!=='touch';
+  const r=hero.getBoundingClientRect();
+  pointer.x=(e.clientX-r.left)/r.width;pointer.y=(e.clientY-r.top)/r.height;
+});
 hero.addEventListener('pointerleave',()=>{pointer.active=false});
+page.addEventListener('scroll',()=>{
+  const next=page.scrollTop<hero.offsetTop+hero.offsetHeight;
+  if(next!==visible){visible=next;refresh()}
+},{passive:true});
 addEventListener('keydown',e=>{if(open&&e.key==='Escape')hide()});
-addEventListener('resize',()=>{if(open&&effect){effect.resize();if(paused||elapsed>=HOLD+FADE)render(performance.now())}});
-document.addEventListener('visibilitychange',()=>{cancelAnimationFrame(frame);frame=0;last=0;if(open&&!document.hidden&&elapsed<HOLD+FADE)frame=requestAnimationFrame(render)});
+addEventListener('resize',()=>{if(open&&effect){sizeNetwork();effect.resize();refresh()}});
+document.addEventListener('visibilitychange',refresh);
