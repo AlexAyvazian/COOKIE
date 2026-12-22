@@ -1,13 +1,13 @@
 /* Leave room for the next-section arrow without changing the bubble renderer. */
 .topic-view .history-portals{bottom:9vh;grid-auto-rows:min(22.3vh,280px);}
 .topic-view .history-portal{width:min(23vw,22.2vh,278px);height:min(23vw,22.2vh,278px);}
-.topics-next,.connected-back,.connected-down{position:fixed;left:50%;transform:translateX(-50%);display:grid;place-items:center;width:46px;height:46px;box-sizing:border-box;border:1px solid rgba(236,255,255,.7);border-radius:50%;background:transparent;color:#fff;font:300 28px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display",sans-serif;text-shadow:0 0 12px #b7f7ff;cursor:pointer;pointer-events:auto;z-index:8;transition:box-shadow .3s,border-color .3s}
+.topics-next,.connected-back{position:fixed;left:50%;transform:translateX(-50%);display:grid;place-items:center;width:46px;height:46px;box-sizing:border-box;border:1px solid rgba(236,255,255,.7);border-radius:50%;background:transparent;color:#fff;font:300 28px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display",sans-serif;text-shadow:0 0 12px #b7f7ff;cursor:pointer;pointer-events:auto;z-index:8;transition:box-shadow .3s,border-color .3s}
 .topics-next{bottom:max(2vh,env(safe-area-inset-bottom));animation:connected-arrow-in .6s 2.2s both;}
+.topics-next[hidden],body:not(:has(.topic-view)) .topics-next,body.connected-open .topics-next{display:none!important}
 .connected-back{top:3vh;position:fixed;background:#0009;z-index:3}
-.connected-down{position:absolute;bottom:max(3vh,env(safe-area-inset-bottom));z-index:2}
-.topics-next:hover,.topics-next:focus-visible,.connected-back:hover,.connected-back:focus-visible,.connected-down:hover,.connected-down:focus-visible{border-color:#fff;box-shadow:0 0 25px #a8efff66}
+.topics-next:hover,.topics-next:focus-visible,.connected-back:hover,.connected-back:focus-visible{border-color:#fff;box-shadow:0 0 25px #a8efff66}
 @keyframes connected-arrow-in{from{opacity:0}to{opacity:1}}
-.connected-section{position:fixed;inset:0;z-index:9;background:#000;color:#fff;display:block;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .7s ease,visibility 0s .7s;}
+.connected-section{position:fixed;inset:0;z-index:9;background:#000;color:#fff;display:block;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#777 #000;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .7s ease,visibility 0s .7s;}
 .connected-section.is-open{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .7s ease,visibility 0s;}
 .connected-hero{position:relative;display:grid;place-items:center;min-height:100vh;min-height:100dvh;overflow:hidden;background:#000}
 .connected-stage{position:absolute;inset:0;pointer-events:none;opacity:1}

@@ -7,11 +7,10 @@ const hero=page.querySelector('.connected-hero');
 const stage=page.querySelector('.connected-stage');
 const title=page.querySelector('.connected-title');
 const back=page.querySelector('.connected-back');
-const down=page.querySelector('.connected-down');
+const trigger=document.querySelector('.topics-next');
 const motion=page.querySelector('.connected-motion');
-const findings=page.querySelector('.connected-findings');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-let currentView=null,trigger=null,effect=null,frame=0,elapsed=0,last=0,paused=false,open=false,visible=true;
+let currentView=null,effect=null,frame=0,elapsed=0,last=0,paused=false,open=false,visible=true;
 const pointer={active:false,x:.5,y:.5};
 const params={count:260,link:105,mode:'repel',speed:.5,colour:'#93c5fd'};
 const targetLink=()=>Math.min(168,Math.max(105,hero.clientWidth*.23));
@@ -50,8 +49,8 @@ function start(){
   refresh();
 }
 function show(){
-  if(open)return;
-  open=true;visible=true;
+  if(open||!document.querySelector('.topic-view'))return;
+  open=true;visible=true;trigger.hidden=true;
   page.inert=false;
   page.removeAttribute('aria-hidden');
   page.classList.add('is-open');
@@ -67,7 +66,8 @@ function hide(restoreFocus=true){
   page.classList.remove('is-open');page.inert=true;page.setAttribute('aria-hidden','true');
   document.body.classList.remove('connected-open');
   if(currentView){currentView.inert=false;currentView.removeAttribute('aria-hidden')}
-  if(restoreFocus)trigger?.focus({preventScroll:true});
+  trigger.hidden=!document.querySelector('.topic-view');
+  if(restoreFocus&&!trigger.hidden)trigger.focus({preventScroll:true});
 }
 function attach(){
   const view=document.querySelector('.topic-view');
@@ -75,22 +75,14 @@ function attach(){
     if(open)hide(false);
     currentView=view;
   }
-  if(!view||view.querySelector('.topics-next'))return;
-  trigger=document.createElement('button');
-  trigger.type='button';trigger.className='topics-next';
-  trigger.setAttribute('aria-label','Everything is connected');trigger.title='Everything is connected';
-  trigger.setAttribute('aria-controls','everything-connected');trigger.textContent='↓';
-  trigger.addEventListener('click',show);
-  view.appendChild(trigger);
+  // This button is outside Vue's DOM tree, so it cannot be reused on the timeline.
+  trigger.hidden=!view||open;
 }
 const observer=new MutationObserver(attach);
-observer.observe(document.body,{childList:true,subtree:true});
+observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
 attach();
+trigger.addEventListener('click',show);
 back.addEventListener('click',()=>hide());
-down.addEventListener('click',()=>{
-  findings.querySelector('h2').focus({preventScroll:true});
-  page.scrollTo({top:findings.offsetTop,behavior:reduced.matches?'instant':'smooth'});
-});
 motion.addEventListener('click',()=>{
   paused=!paused;motion.textContent=paused?'Play motion':'Pause motion';
   motion.setAttribute('aria-pressed',String(paused));refresh();
