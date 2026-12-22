@@ -8,8 +8,8 @@
     "size": 5385
   },
   "/research/index.html": {
-    "hash": "73462d1193a4aec10642fd817cd2c0d0",
-    "size": 11882
+    "hash": "46e442789c4ce587ee383240e46aa095",
+    "size": 12503
   },
   "/assets/effects/ripple.js": {
     "hash": "fa76c403bdac55a8dafb4d0016260ce6",
@@ -2870,5 +2870,13 @@
   "/assets/topic-hero/topic-music.css": {
     "hash": "4ef22ff1cb410849c578d418a13e5a2f",
     "size": 768
+  },
+  "/assets/effects/connected.js": {
+    "hash": "16a4774f9485ad550bcc48f2b4e5975d",
+    "size": 4296
+  },
+  "/assets/effects/connected.css": {
+    "hash": "a1a3bfb59524f2597f5ff17edf46af5b",
+    "size": 3043
   }
 }
