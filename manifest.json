@@ -28,8 +28,8 @@
     "size": 717500
   },
   "/assets/effects/blob.js": {
-    "hash": "b308528a9f2d0d2ce6456ead511d769a",
-    "size": 716984
+    "hash": "36002a6ff3e1ab06fe50620fb5a3ee6a",
+    "size": 716969
   },
   "/assets/nasdaq/main.js": {
     "hash": "a3bdacc8b8398bbbbfd2dad32884d1df",
@@ -736,20 +736,20 @@
     "size": 1847
   },
   "/research/spiritual-texts/index.html": {
-    "hash": "44bc1100a459a389a9b765c93356d7bd",
-    "size": 1982
+    "hash": "eaf6a7434aed4d8b8f4142fe388768d1",
+    "size": 1981
   },
   "/research/cardiac-arrest/index.html": {
-    "hash": "a7441bd8fa1a1b0ef07db1fdc6c65ac8",
-    "size": 1992
+    "hash": "2142fb2a6a8811e49d0718775f4745f1",
+    "size": 1984
   },
   "/research/deathbed-visions/index.html": {
-    "hash": "ba7582e5b00075709e330b66ba3492d4",
-    "size": 1783
+    "hash": "ef5749b6e58b89ad177122bdd10b2c01",
+    "size": 1776
   },
   "/research/scientific-research/index.html": {
-    "hash": "b857995da27e90b4504cbff62df9440e",
-    "size": 1960
+    "hash": "65eabc62b5a4595792e5efc6714a7598",
+    "size": 1957
   },
   "/research/terminal-lucidity/index.html": {
     "hash": "a476c54b307cce52ec770f954f02a3e9",
@@ -2800,8 +2800,8 @@
     "size": 1090
   },
   "/assets/topic-hero/topic-hero.css": {
-    "hash": "50cc992785b160e873f44199f327d988",
-    "size": 3984
+    "hash": "a77cc01f1d32c129caa37348bc203041",
+    "size": 2921
   },
   "/assets/topic-hero/kit/shell.js": {
     "hash": "72b700803c01af3613f58c4030d478c1",
@@ -2858,5 +2858,9 @@
   "/assets/topic-hero/effects/aurora-borealis-sky-shader.js": {
     "hash": "8600d5153c51ff1ba107c8ba13501aa5",
     "size": 8303
+  },
+  "/assets/topic-hero/effects/interactive-particle-field.js": {
+    "hash": "0ab8870d81457cb45b0de7003dc10707",
+    "size": 6311
   }
 }
