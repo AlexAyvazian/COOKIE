@@ -32,7 +32,7 @@ html:has(body.topic-page),body.topic-page{background:#000;color:#fff;color-schem
   flex:0 0 auto;z-index:1;pointer-events:auto;
 }
 .topic-page .topic-hero[data-fx="sculptural-3d-blob"] .hero-content{
-  flex:0 0 auto;margin-top:-42px;z-index:2;
+  flex:0 0 auto;margin-top:-50px;z-index:2;
 }
 @media(max-width:720px){
   .topic-page .topic-hero[data-fx="sculptural-3d-blob"]{padding:68px 0 70px}
