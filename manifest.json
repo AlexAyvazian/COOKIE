@@ -716,52 +716,52 @@
     "size": 1199
   },
   "/research/animal-consciousness/index.html": {
-    "hash": "94bed66924711948c535729aa9d3fc35",
-    "size": 1898
+    "hash": "b6bdeffcc1d76552b6853c4f39f19560",
+    "size": 1687
   },
   "/research/adc/index.html": {
-    "hash": "4c86f26d0ab5f39718dc826f9f2247b3",
-    "size": 1894
+    "hash": "50ced0dcb4630873c9ffbc9f4d6cf2ff",
+    "size": 1764
   },
   "/research/mediumship/index.html": {
-    "hash": "ed027427fd6f6b374b00a68bf93b0ffe",
-    "size": 1878
+    "hash": "19a867426f7b2232b710c518cb2bdd71",
+    "size": 1767
   },
   "/research/animal-communications/index.html": {
-    "hash": "ced4a61b0b078e3a33eba0af32ed8905",
-    "size": 1943
+    "hash": "284533d103daacdf9f6ce7df6a6f8952",
+    "size": 1804
   },
   "/research/nde/index.html": {
-    "hash": "22d6ece067a6b785bd854d5992e47aad",
-    "size": 1873
+    "hash": "9cdb0f0fc468ee28600d0c2269f075fa",
+    "size": 1847
   },
   "/research/spiritual-texts/index.html": {
-    "hash": "2bb13410a8b7c1f2a906a66ee6db6997",
-    "size": 1919
+    "hash": "44bc1100a459a389a9b765c93356d7bd",
+    "size": 1982
   },
   "/research/cardiac-arrest/index.html": {
-    "hash": "c3463c35c67773300ae45cac1db03bd7",
-    "size": 1929
+    "hash": "a7441bd8fa1a1b0ef07db1fdc6c65ac8",
+    "size": 1992
   },
   "/research/deathbed-visions/index.html": {
-    "hash": "39c91edb6595de0375f419c3f84def10",
-    "size": 1882
+    "hash": "ba7582e5b00075709e330b66ba3492d4",
+    "size": 1783
   },
   "/research/scientific-research/index.html": {
-    "hash": "133ddbf543f985b3c9b942e5ade4453c",
-    "size": 1897
+    "hash": "b857995da27e90b4504cbff62df9440e",
+    "size": 1960
   },
   "/research/terminal-lucidity/index.html": {
-    "hash": "b12fed9a3cd5845d41210e308103a6ac",
-    "size": 1926
+    "hash": "a476c54b307cce52ec770f954f02a3e9",
+    "size": 1714
   },
   "/research/out-of-body/index.html": {
-    "hash": "140dc648211b648207035f19264ed5b7",
-    "size": 1888
+    "hash": "a1bbd0c7b1731bbea8c6a2734d9835e1",
+    "size": 1679
   },
   "/research/past-life-memories/index.html": {
-    "hash": "e04f82893b59b5dcfa32a73a5c45a45d",
-    "size": 1900
+    "hash": "43c2ad43c1f9a7840abc71db2b7731f2",
+    "size": 1761
   },
   "/assets/nasdaq/static/datas/stories/135.json": {
     "hash": "7c0a78aa63056633b45aa9cd140c874a",
@@ -2790,5 +2790,73 @@
   "/assets/effects/fluid-ink-LICENSE.txt": {
     "hash": "d57ffcc8dd9a32348d30b7a771cb10ef",
     "size": 1090
+  },
+  "/assets/topic-hero/entry.js": {
+    "hash": "e1cd5361c19d7030a3e6f88053b233ce",
+    "size": 377
+  },
+  "/assets/topic-hero/LICENSE.txt": {
+    "hash": "08b247585573df768c4733fcd2811704",
+    "size": 1090
+  },
+  "/assets/topic-hero/topic-hero.css": {
+    "hash": "50cc992785b160e873f44199f327d988",
+    "size": 3984
+  },
+  "/assets/topic-hero/kit/shell.js": {
+    "hash": "72b700803c01af3613f58c4030d478c1",
+    "size": 10621
+  },
+  "/assets/topic-hero/kit/three-kit.js": {
+    "hash": "3ca00897210dfcc47282f4baf71e55a6",
+    "size": 4306
+  },
+  "/assets/topic-hero/kit/three.js": {
+    "hash": "e927f736b6343d60725f166a569c771f",
+    "size": 701121
+  },
+  "/assets/topic-hero/kit/dom.js": {
+    "hash": "ec031c1298981661971bdbdd8644a314",
+    "size": 2780
+  },
+  "/assets/topic-hero/kit/hero.js": {
+    "hash": "adb43221a2bd0826587d2f071ede82e3",
+    "size": 495
+  },
+  "/assets/topic-hero/effects/voronoi-caustics-surface.js": {
+    "hash": "e075184ac24b9a5c5d621debf3c6f54e",
+    "size": 8424
+  },
+  "/assets/topic-hero/effects/shooting-star-scene.js": {
+    "hash": "038cc6b0015dd5fdad6961b328e658ec",
+    "size": 5652
+  },
+  "/assets/topic-hero/effects/retro-crt-plasma-waves.js": {
+    "hash": "9e72c0451fd13d4a3c3c4e2439493938",
+    "size": 7159
+  },
+  "/assets/topic-hero/effects/floating-3d-particles.js": {
+    "hash": "0540619569878184ba9ab2bf13a75aef",
+    "size": 6647
+  },
+  "/assets/topic-hero/effects/light-rays.js": {
+    "hash": "8f8337b9c8906e667f461e7fffb8d999",
+    "size": 4935
+  },
+  "/assets/topic-hero/effects/procedural-black-hole-lens.js": {
+    "hash": "a16cf31a599183ee2016324c43fd3996",
+    "size": 9715
+  },
+  "/assets/topic-hero/effects/mirrored-display-text.js": {
+    "hash": "54ce15abd2f71ffbb261b5bcb9e7f641",
+    "size": 5559
+  },
+  "/assets/topic-hero/effects/moving-colour-field.js": {
+    "hash": "f5da861bc6988743546c901d57aa40fb",
+    "size": 4809
+  },
+  "/assets/topic-hero/effects/aurora-borealis-sky-shader.js": {
+    "hash": "8600d5153c51ff1ba107c8ba13501aa5",
+    "size": 8303
   }
 }
